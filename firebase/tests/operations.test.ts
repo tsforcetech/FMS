@@ -295,7 +295,7 @@ it('rejects legacy site ownership input and cross-site facility references', asy
       locationId: r.location,
       typeId: r.type,
     }),
-  ).rejects.toThrow('this site');
+  ).rejects.toThrow('this business center');
 });
 it('does not permit fabricated counters or changing facility site', async () => {
   const r = await setup();
@@ -315,7 +315,7 @@ it('does not permit fabricated counters or changing facility site', async () => 
     }),
     site = await create('sites');
   await expect(edit('facilities', facility, { siteId: site })).rejects.toThrow(
-    'between sites',
+    'another business center',
   );
 });
 it('detects stale edits and paginates sorted results', async () => {
@@ -598,7 +598,7 @@ it('validates activation, allocation identity, dates and tenant/location scope',
   const site = await create('sites');
   await expect(
     create('contractAllocations', { ...r.values, siteId: site }),
-  ).rejects.toThrow('this site');
+  ).rejects.toThrow('this business center');
   await assertFails(
     getDoc(
       doc(

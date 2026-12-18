@@ -251,7 +251,7 @@ async function writeCase(
       s.data().status === 'archived'
     )
       throw new UserError(
-        `The selected ${k.slice(0, -1)} must be active and in this business center.`,
+        `The selected ${k === 'locations' ? 'area' : k.slice(0, -1)} must be active and in this business center.`,
       );
   }
   const planned = input.plannedDate ? new Date(input.plannedDate) : null;

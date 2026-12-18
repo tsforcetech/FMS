@@ -305,7 +305,7 @@ describe('task creation and references', () => {
     ).rejects.toThrow('published');
     await expect(
       createTask(db, 'a', 'owner-a', input(w, { siteId: other })),
-    ).rejects.toThrow('in this site');
+    ).rejects.toThrow('in this business center');
     await expect(
       createTask(db, 'a', 'owner-a', input(w, { assigneeIds: ['ghost'] })),
     ).rejects.toThrow('active employees');

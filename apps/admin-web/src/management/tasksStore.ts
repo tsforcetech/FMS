@@ -341,7 +341,7 @@ export async function createTask(
         s.data().status === 'archived'
       )
         throw new UserError(
-          `The selected ${kind.slice(0, -1)} must be active and in this business center.`,
+          `The selected ${kind === 'locations' ? 'area' : kind.slice(0, -1)} must be active and in this business center.`,
         );
     }
     for (const e of input.assigneeIds) {
