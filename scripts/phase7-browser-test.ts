@@ -304,7 +304,7 @@ try {
     ['/management', 'Operations at a glance'],
     ['/report-tasks', 'Task performance'],
     ['/report-staff', 'Staff productivity'],
-    ['/report-sites', 'Site performance'],
+    ['/report-sites', 'Business Center performance'],
     ['/report-maintenance', 'Recorded costs'],
     ['/report-assets', 'By asset'],
     ['/report-inventory', 'Stock reconciliation'],
