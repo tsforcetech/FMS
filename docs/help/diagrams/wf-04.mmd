@@ -8,7 +8,7 @@ flowchart TD
   C --> D{"Member role is customer<br/>and client active?"}
   D -- No --> E1["Refused: staff or admin<br/>cannot be customers"]:::stop --> X([End])
   D -- Yes --> E{"Client has allocations?"}
-  E -- No --> E2["Allocate a site or space<br/>to a contract first"]:::stop --> X
+  E -- No --> E2["Allocate a business center or space<br/>to a contract first"]:::stop --> X
   E -- Yes --> F["[System] Link saved with<br/>snapshot of allowed places"]:::system
   F --> G["[Customer] Signs in to<br/>customer portal"]:::customer
   G --> H["Sees only linked places<br/>and own client's requests"]:::customer

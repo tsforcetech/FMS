@@ -1,11 +1,11 @@
-%% title: Shared site / multiple client occupancy
+%% title: Shared business center / multiple client occupancy
 %% articles: clients.allocations,customer.locations
 %% sources: packages/shared/src/allocations.ts,apps/admin-web/src/management/store.ts,apps/admin-web/src/management/customerStore.ts,firebase/firestore.rules
 flowchart TD
-  S([Start]) --> A["One site, several spaces"]:::system
+  S([Start]) --> A["One business center, several spaces"]:::system
   A --> B["[Admin] Client A: exclusive<br/>allocation of Office 201"]:::admin
   A --> C["[Admin] Client B: exclusive<br/>allocation of Office 202"]:::admin
-  A --> D["[Admin] Service coverage for<br/>whole site (no space)"]:::admin
+  A --> D["[Admin] Service coverage for<br/>whole business center (no space)"]:::admin
   B --> E{"Another occupancy of Office 201<br/>overlapping dates?"}
   E -- Yes --> F["Refused: an exclusive<br/>allocation cannot overlap"]:::stop
   E -- No --> G["Allowed; two shared<br/>allocations may overlap"]:::system

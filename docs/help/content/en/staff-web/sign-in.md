@@ -65,7 +65,7 @@ your own account: your administrator creates it and links it to your employee re
 
 ## Expected result
 
-You see **Today's work** with your tasks for today. Your name, company and sites come from your
+You see **Today's work** with your tasks for today. Your name, company and business centers come from your
 employee record — you never choose who you are.
 
 ## Forgot your password

@@ -52,7 +52,7 @@ You can answer "who did what, and when" for any task without asking the team.
 
 ## Troubleshooting
 
-- **Changes to other records** (sites, employees, settings) are not task events. Use the company
+- **Changes to other records** (business centers, employees, settings) are not task events. Use the company
   [audit history](article:setup.audit).
 - **Counts over a period** (completed, overdue, rework) are in [Task performance](article:reports.tasks).
 - **Working on issues** (acknowledge, close, create a work order, escalate) is done on

@@ -55,6 +55,6 @@ and browser.
 
 ## Troubleshooting
 
-- Names of tasks, sites and checklist questions are written by your company and are not translated.
+- Names of tasks, business centers and checklist questions are written by your company and are not translated.
 - The **Profile** page in the mobile app also has links to **Attendance**, **Sync status**, **My
   work orders**, **Calendar**, **History**, **Notifications** and, for supervisors, **Approvals**.

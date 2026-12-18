@@ -243,7 +243,7 @@ export function belowReorder(
  */
 export const permissionAreas = [
   'Company settings',
-  'Sites, locations & facilities',
+  'Business Centers, areas & facilities',
   'Clients & contracts',
   'People & teams',
   'Assets & transfers',
@@ -276,10 +276,10 @@ export const rolePermissions: Record<
     ),
   },
   site_manager: {
-    scope: 'Assigned sites',
+    scope: 'Assigned business centers',
     enforced: false,
     access: {
-      'Sites, locations & facilities': 'Manage assigned',
+      'Business Centers, areas & facilities': 'Manage assigned',
       'People & teams': 'View assigned',
       'Assets & transfers': 'Manage assigned',
       'Stock transactions': 'Post assigned',
@@ -294,7 +294,7 @@ export const rolePermissions: Record<
     },
   },
   supervisor: {
-    scope: 'Team / site',
+    scope: 'Team / business center',
     enforced: false,
     access: { 'People & teams': 'View team', 'Stock transactions': 'Request' },
   },

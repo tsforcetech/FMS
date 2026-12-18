@@ -243,7 +243,7 @@ describe('import engine', () => {
       'invalid',
     ]);
     expect(out[0].values).toMatchObject({ code: 'DEP-NEW', siteId: 's1' });
-    expect(out[2].errors.join()).toMatch(/no site with code/);
+    expect(out[2].errors.join()).toMatch(/no business center with code/);
     expect(out[5].errors.join()).toMatch(/Name/);
     expect(out[0].row).toBe(2);
     const c2 = ctx();

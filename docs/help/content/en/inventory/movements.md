@@ -73,7 +73,7 @@ Set up [materials and stores](article:inventory.materials). Quantities follow th
    the **Quantity**. The **Current balance** of the store is shown.
 5. Under **3 Details**, enter the **Date** and, optionally, a **Reference** (GRN, delivery note or
    request number). For an issue you can record the **Issued to employee** and the
-   **Used at location**. Enter the **Reason** (required for adjustments) and **Notes**.
+   **Used at area**. Enter the **Reason** (required for adjustments) and **Notes**.
 6. Select the post button (for example **Post receipt**). The message _Receipt posted._ appears.
 
 ![The stock ledger](screens/phase4-05-stock-ledger.png)

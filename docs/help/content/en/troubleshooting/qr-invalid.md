@@ -31,31 +31,31 @@ keywords:
 
 ## Symptom
 
-| Message                                                       | Meaning                                                                           |
-| ------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| _This is not a FacilityOS code._                              | The QR code was not printed by FacilityOS.                                        |
-| _This code does not match any record you can access._         | The record does not exist (deleted, or another company) or is outside your sites. |
-| _You are not authorized for this asset or location._          | The record is at a site not linked to you.                                        |
-| _This code does not belong to this task’s asset or location._ | During a task you scanned a different place.                                      |
+| Message                                                   | Meaning                                                                                      |
+| --------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| _This is not a FacilityOS code._                          | The QR code was not printed by FacilityOS.                                                   |
+| _This code does not match any record you can access._     | The record does not exist (deleted, or another company) or is outside your business centers. |
+| _You are not authorized for this asset or area._          | The record is at a business center not linked to you.                                        |
+| _This code does not belong to this task’s asset or area._ | During a task you scanned a different place.                                                 |
 
 ![The scanner (Chromium runtime test)](screens/phase6-03-scanner.png)
 
 ## Likely cause
 
-Wrong label, a reprinted or old label, a damaged label, or a site not linked to you. Offline, a code
+Wrong label, a reprinted or old label, a damaged label, or a business center not linked to you. Offline, a code
 not seen before cannot be looked up and the app shows the offline message.
 
 ## How to check
 
 1. Read the code printed under the QR and type it under **Or type the code**.
-2. Check that you are at the asset or location named in the task.
-3. An admin opens the asset or location in the admin app and compares its QR label.
+2. Check that you are at the asset or area named in the task.
+3. An admin opens the asset or area in the admin app and compares its QR label.
 
 ## Resolution
 
 - Scan the correct label, or type the code.
-- Damaged or wrong label: the admin prints a new label from the asset or location page.
-- Site not linked: see [Wrong site](article:ts.wrong-site).
+- Damaged or wrong label: the admin prints a new label from the asset or area page.
+- Business Center not linked: see [Wrong business center](article:ts.wrong-site).
 
 ![Printing an asset QR label in the admin app](screens/phase4-04-asset-qr.png)
 
@@ -63,7 +63,7 @@ not seen before cannot be looked up and the app shows the offline message.
 
 ## Who can fix it
 
-**Staff** (rescan, go online); **admin** (labels, site links).
+**Staff** (rescan, go online); **admin** (labels, business center links).
 
 ## Related
 

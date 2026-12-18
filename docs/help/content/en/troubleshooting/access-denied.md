@@ -52,10 +52,10 @@ One of these messages appears:
 ## Likely cause
 
 Every read and write is checked by the server's security rules against your role, your company and,
-for staff, your linked sites. Common reasons:
+for staff, your linked business centers. Common reasons:
 
 - Your role does not include this action (for example a **viewer** trying to edit).
-- The record belongs to a site you are not linked to.
+- The record belongs to a business center you are not linked to.
 - Your membership or link was changed or removed.
 - The company subscription is read-only (see [Read-only subscription](article:ts.read-only)).
 - Someone else changed the record at the same time.
@@ -64,20 +64,20 @@ for staff, your linked sites. Common reasons:
 
 1. Refresh the page and try once more.
 2. Admin users: ask an owner to check your role in **Administration → User access**.
-3. Staff: ask an admin to check your sites in **Administration → Staff access**.
+3. Staff: ask an admin to check your business centers in **Administration → Staff access**.
 4. Customers: ask the facility provider to check **Administration → Customer access**.
 
 ## Resolution
 
-Give the person the **smallest role or site link** that covers the work, then have them sign out and
+Give the person the **smallest role or business center link** that covers the work, then have them sign out and
 in again.
 
-![Staff access page where logins are linked to employees and sites](screens/phase5-01-admin-link-login.png)
+![Staff access page where logins are linked to employees and business centers](screens/phase5-01-admin-link-login.png)
 
-![Customer access page where customer logins are linked to locations](screens/phase7-01-admin-link-customer.png)
+![Customer access page where customer logins are linked to areas](screens/phase7-01-admin-link-customer.png)
 
 > **Warning:** Do not try to fix access errors by changing the security rules or by giving everyone
-> the owner or admin role. The rules are what keep companies, sites and customers apart.
+> the owner or admin role. The rules are what keep companies, business centers and customers apart.
 
 ## Who can fix it
 
@@ -85,5 +85,5 @@ Company **owner** or **admin** (roles and links). Sharaco support only for read-
 
 ## Related
 
-[Roles and permissions](article:gs.roles) · [Wrong site](article:ts.wrong-site) ·
+[Roles and permissions](article:gs.roles) · [Wrong business center](article:ts.wrong-site) ·
 [Account revoked](article:ts.account-revoked)

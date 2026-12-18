@@ -14,7 +14,7 @@ routes: [/assets]
 prerequisites:
   - A registered asset that is not archived
 permissions:
-  - Company owner or admin to print labels; any signed-in user with access to the asset's site to open it
+  - Company owner or admin to print labels; any signed-in user with access to the asset's business center to open it
 screenshots:
   [
     phase4-04-asset-qr.png,
@@ -46,7 +46,7 @@ credentials**: scanning opens the asset only after an authorised FacilityOS sign
 ## Before you start
 
 - Register the asset (see [Asset register](article:assets.register)).
-- Use durable label stock suitable for the location (outdoor, plant room, kitchen).
+- Use durable label stock suitable for the area (outdoor, plant room, kitchen).
 
 ## Steps
 
@@ -64,8 +64,8 @@ credentials**: scanning opens the asset only after an authorised FacilityOS sign
 ### Scan a label
 
 1. In the mobile app, open **Scan** and point the camera at the label (_Point the camera at the
-   QR label on the asset or location._). You can also type the code (_Or type the code_).
-2. FacilityOS checks your access to the asset's site and shows the asset with
+   QR label on the asset or area._). You can also type the code (_Or type the code_).
+2. FacilityOS checks your access to the asset's business center and shows the asset with
    **My open tasks here** and a way to report a problem.
 3. Any other phone camera opens the asset page in the browser, which still requires an authorised
    sign-in.
@@ -77,17 +77,17 @@ credentials**: scanning opens the asset only after an authorised FacilityOS sign
 ## Expected result
 
 The person who scans sees the asset, their open tasks for it and can report an issue — only if
-their staff link covers the asset's site.
+their staff link covers the asset's business center.
 
 ![Scan result with open tasks](screens/phase6-08-scan-result.png)
 
 ## Common errors
 
-| Message                                               | Why                                                                          | What to do                                                |
-| ----------------------------------------------------- | ---------------------------------------------------------------------------- | --------------------------------------------------------- |
-| _This is not a FacilityOS code._                      | The QR code was not created by FacilityOS.                                   | Scan the FacilityOS label, or type the code.              |
-| _This code does not match any record you can access._ | The asset does not exist, is archived or disposed, or is not visible to you. | Check the asset status with an administrator.             |
-| _You are not authorized for this asset or location._  | Your staff link does not include the asset's site.                           | Ask an administrator to add the site in **Staff access**. |
+| Message                                               | Why                                                                          | What to do                                                           |
+| ----------------------------------------------------- | ---------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| _This is not a FacilityOS code._                      | The QR code was not created by FacilityOS.                                   | Scan the FacilityOS label, or type the code.                         |
+| _This code does not match any record you can access._ | The asset does not exist, is archived or disposed, or is not visible to you. | Check the asset status with an administrator.                        |
+| _You are not authorized for this asset or area._      | Your staff link does not include the asset's business center.                | Ask an administrator to add the business center in **Staff access**. |
 
 ## Troubleshooting
 

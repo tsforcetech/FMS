@@ -70,7 +70,7 @@ self-service is not available yet.
 
 1. Choose the **Holidays** tab and select **Add holiday**.
 2. Enter the **Code**, **Name** and **Date**.
-3. Choose a **Site**, or leave it empty to apply the holiday to all sites.
+3. Choose a **Business Center**, or leave it empty to apply the holiday to all business centers.
 4. Select **Save holiday**.
 
 ![Leave & holidays](screens/admin-leave.png)
@@ -97,4 +97,4 @@ self-service is not available yet.
   a task is generated, so check tasks that already existed before the leave was approved and
   reassign them in **Task management → Task assignments** if needed.
 - **A holiday did not skip work:** the schedule's holiday rule may be _Generate anyway_, or the
-  holiday is for another site. See [Recurring tasks](article:scheduling.recurring).
+  holiday is for another business center. See [Recurring tasks](article:scheduling.recurring).

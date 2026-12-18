@@ -382,7 +382,7 @@ export async function recordCost(
     incurredDate: string;
   },
 ) {
-  if (!input.siteId) throw new UserError('Choose the site.');
+  if (!input.siteId) throw new UserError('Choose the business center.');
   if (!(costTypes as readonly string[]).includes(input.type))
     throw new UserError('Choose a cost type.');
   if (!Number.isFinite(input.amount) || input.amount < 0)
@@ -442,7 +442,7 @@ export async function listCompliance(db: Firestore, c: string) {
 function checkCompliance(x: ComplianceInput) {
   if (!x.title.trim()) throw new UserError('Enter a title.');
   if (!x.category) throw new UserError('Choose a category.');
-  if (!x.siteId) throw new UserError('Choose the site.');
+  if (!x.siteId) throw new UserError('Choose the business center.');
   if (x.expiryDate && x.issuedDate && x.expiryDate < x.issuedDate)
     throw new UserError('The expiry date must be after the issue date.');
   if (x.verified && !x.evidenceRef.trim())

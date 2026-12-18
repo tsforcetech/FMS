@@ -234,20 +234,20 @@ export function TransferDrawer({
             <span className="num">2</span>To
           </h3>
           <div className="form-grid">
-            <Field label="Destination site" required>
+            <Field label="Destination business center" required>
               <Picker
                 context={context}
                 kind="sites"
-                label="Destination site"
+                label="Destination business center"
                 value={v.toSiteId}
                 onChange={(x) => setV({ ...v, toSiteId: x, toLocationId: '' })}
               />
             </Field>
-            <Field label="Destination location" required>
+            <Field label="Destination area" required>
               <Picker
                 context={context}
                 kind="locations"
-                label="Destination location"
+                label="Destination area"
                 value={v.toLocationId}
                 disabled={!v.toSiteId}
                 filter={{ key: 'siteId', value: v.toSiteId }}
@@ -1209,11 +1209,11 @@ export function PostMovementDrawer({
                     onChange={(x) => setV({ ...v, issuedToEmployeeId: x })}
                   />
                 </Field>
-                <Field label="Used at location">
+                <Field label="Used at area">
                   <Picker
                     context={context}
                     kind="locations"
-                    label="Location"
+                    label="Area"
                     value={v.issuedToLocationId}
                     onChange={(x) => setV({ ...v, issuedToLocationId: x })}
                   />

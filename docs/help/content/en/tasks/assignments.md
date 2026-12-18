@@ -56,7 +56,7 @@ finds nobody eligible on that day.
 
 ![The Task management → Staff workload screen](screens/admin-staff-workload.png)
 
-![The Task management → Site & team view screen](screens/admin-site-team-view.png)
+![The Task management → Business Center & team view screen](screens/admin-site-team-view.png)
 
 ## Before you start
 
@@ -84,9 +84,9 @@ To see what one person already has, choose **Workload by employee** and pick the
 
 ![Staff workload by week with planned minutes, shift hours and leave](screens/phase4-15-staff-workload.png)
 
-### See totals by site, department or team
+### See totals by business center, department or team
 
-Open **Task management → Site & team view** and choose **Group by** _Site_, _Department_ or _Team_.
+Open **Task management → Business Center & team view** and choose **Group by** _Site_, _Department_ or _Team_.
 Each row shows **Total**, **Pending / assigned**, **In progress**, **Awaiting approval**,
 **Completed**, **Overdue** and **Completion**.
 

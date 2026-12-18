@@ -15,7 +15,7 @@ flowchart TD
   H -- Yes --> H2{"Signed in with the<br/>invited email?"}
   H2 -- No --> E5["Sign in with invited email"]:::stop --> F
   H2 -- Yes --> I["[System] Membership created<br/>with exactly the invited role"]:::system
-  I --> J["[Admin] Staff access:<br/>link login to employee + sites"]:::admin
+  I --> J["[Admin] Staff access:<br/>link login to employee + business centers"]:::admin
   J --> K{"Active non-customer member,<br/>active employee, neither linked<br/>elsewhere, within plan limit?"}
   K -- No --> E4["Link refused"]:::stop --> J
   K -- Yes --> L([Staff can use staff web / mobile])

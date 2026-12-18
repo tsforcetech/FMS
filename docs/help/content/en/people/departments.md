@@ -43,7 +43,7 @@ keywords:
 
 ## Before you start
 
-- Decide whether a department is company-wide or belongs to one site.
+- Decide whether a department is company-wide or belongs to one business center.
 - Only one level of hierarchy is supported: a department can have sub-departments, but a
   sub-department cannot have its own.
 - A starter pack in **Company setup** can create typical departments and designations for your
@@ -56,7 +56,7 @@ keywords:
 1. Open **People & teams → Departments** and select **Add department**.
 2. Enter the **Code** (for example `HK`) and **Name**.
 3. Optionally choose a **Parent department** (_Only top-level departments can be parents._).
-4. Optionally choose the **Site** — leave it empty for a company-wide department.
+4. Optionally choose the **Business Center** — leave it empty for a company-wide department.
 5. Optionally choose the **Department manager** (an employee) and add a **Description**.
 6. Select **Save department** (_Department created._).
 

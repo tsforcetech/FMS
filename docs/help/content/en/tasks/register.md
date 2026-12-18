@@ -13,7 +13,7 @@ description: Create a one-off task from a published template, assign it, and fin
 routes: [/tasks]
 prerequisites:
   - A task template with a published checklist version
-  - An active site (and location, facility or asset if the work is for one)
+  - An active business center (and area, facility or asset if the work is for one)
   - Active employees to assign
 permissions:
   - Company owner or admin
@@ -47,11 +47,11 @@ keywords:
 ---
 
 The **task register** lists every task in the company — manual, recurring and preventive maintenance —
-and is where you create a one-off task. Each task is a copy of a published checklist with its own site,
+and is where you create a one-off task. Each task is a copy of a published checklist with its own business center,
 due time, assignees and history. Task references look like `TSK-261115-1CX3EL`.
 
-> **Note:** Tasks belong to physical sites, never to a client. Contracts and allocations decide which
-> client a site serves; the task itself is always tied to the site.
+> **Note:** Tasks belong to physical business centers, never to a client. Contracts and allocations decide which
+> client a business center serves; the task itself is always tied to the business center.
 
 ![The Task management → Task register screen](screens/admin-tasks.png)
 
@@ -59,14 +59,14 @@ due time, assignees and history. Task references look like `TSK-261115-1CX3EL`.
 
 - Publish the checklist you want to use (see [Publish a checklist version](article:templates.publish)).
   Templates without a published version are not offered.
-- Check that the site, and any location, facility or asset you want to choose, is active.
+- Check that the business center, and any area, facility or asset you want to choose, is active.
 
 ## Steps
 
 1. Open **Task management → Task register** and select **New task**.
 2. Choose the **Task template**. The task title, priority, instructions and checklist come from the
    published version.
-3. Choose the **Site**. Optionally choose a **Location**, **Facility** or **Asset** inside that site and
+3. Choose the **Business Center**. Optionally choose a **Area**, **Facility** or **Asset** inside that business center and
    a **Responsible department**.
 4. Set the **Priority**, the **Planned start** and the **due** time. The due time must be after the
    planned start.
@@ -102,22 +102,22 @@ staff who are linked to a login receive an in-app notification and see the task 
 
 ## Common errors
 
-| Message                                                                                     | Why                                               | What to do                                      |
-| ------------------------------------------------------------------------------------------- | ------------------------------------------------- | ----------------------------------------------- |
-| _Choose a published template version._                                                      | The template has no published version.            | Publish the template first.                     |
-| _Choose an active site._                                                                    | The site is archived or inactive.                 | Choose another site or reactivate it.           |
-| _The selected location/facility/asset must be active and in this site._                     | The place belongs to another site or is archived. | Pick a place from the chosen site.              |
-| _Assign at most 10 employees._                                                              | More than 10 people selected.                     | Remove some assignees.                          |
-| _Assign active employees only._                                                             | An employee is inactive or archived.              | Choose active employees.                        |
-| _The due time must be after the planned start._                                             | The due time is before the start.                 | Correct the times.                              |
-| _Enter a valid date and time._                                                              | A date field is empty or invalid.                 | Fill in both dates.                             |
-| _Enter a reason for cancelling._                                                            | Cancel was confirmed without a reason.            | Type a reason.                                  |
-| _This task was updated by someone else. It has been reloaded; please review and try again._ | Another person changed the task at the same time. | Check the reloaded task and repeat your action. |
+| Message                                                                                     | Why                                                          | What to do                                       |
+| ------------------------------------------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------ |
+| _Choose a published template version._                                                      | The template has no published version.                       | Publish the template first.                      |
+| _Choose an active business center._                                                         | The business center is archived or inactive.                 | Choose another business center or reactivate it. |
+| _The selected location/facility/asset must be active and in this business center._          | The place belongs to another business center or is archived. | Pick a place from the chosen business center.    |
+| _Assign at most 10 employees._                                                              | More than 10 people selected.                                | Remove some assignees.                           |
+| _Assign active employees only._                                                             | An employee is inactive or archived.                         | Choose active employees.                         |
+| _The due time must be after the planned start._                                             | The due time is before the start.                            | Correct the times.                               |
+| _Enter a valid date and time._                                                              | A date field is empty or invalid.                            | Fill in both dates.                              |
+| _Enter a reason for cancelling._                                                            | Cancel was confirmed without a reason.                       | Type a reason.                                   |
+| _This task was updated by someone else. It has been reloaded; please review and try again._ | Another person changed the task at the same time.            | Check the reloaded task and repeat your action.  |
 
 ## Troubleshooting
 
 - **Staff cannot see the task:** the employee must be linked to a staff login and assigned to the
-  task's site (see [Staff access](article:setup.staff-access)).
+  task's business center (see [Staff access](article:setup.staff-access)).
 - **No tasks at all:** see [No tasks appear](article:ts.no-tasks).
 - **Repeating work:** create a [recurring task](article:scheduling.recurring) instead of copying tasks
   by hand.

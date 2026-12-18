@@ -45,7 +45,7 @@ finished or submitted.
    - **Rework** — tasks your supervisor returned for correction.
    - **Completed** — tasks you finished.
 3. To narrow the list, type in **Search tasks**, choose a priority (**Any priority**) or, if you
-   work at more than one site, a site (**All my sites**).
+   work at more than one business center, a business center (**All my business centers**).
 4. Select a task to open it. The task page shows **Instructions**, the checklist and **Task history**.
 5. To see older work, open **History**. It lists completed, rejected, cancelled and _Waiting for
    approval_ tasks.
@@ -61,10 +61,10 @@ The task opens with buttons that match its status — for example **Start task**
 
 ## Common errors
 
-| Message                                                     | Why                                                                    | What to do                                                   |
-| ----------------------------------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------ |
-| Empty list                                                  | No task matches the tab, search or filters.                            | Clear the search, set **Any priority** and **All my sites**. |
-| _You do not have permission for this. Ask your supervisor._ | The task is not assigned to you or is at a site you are not linked to. | Ask your supervisor to assign it to you.                     |
+| Message                                                     | Why                                                                               | What to do                                                              |
+| ----------------------------------------------------------- | --------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| Empty list                                                  | No task matches the tab, search or filters.                                       | Clear the search, set **Any priority** and **All my business centers**. |
+| _You do not have permission for this. Ask your supervisor._ | The task is not assigned to you or is at a business center you are not linked to. | Ask your supervisor to assign it to you.                                |
 
 ## Troubleshooting
 

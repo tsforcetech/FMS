@@ -9,7 +9,7 @@ roles: [owner, admin]
 version: '0.8'
 reviewed: '2026-11-15'
 owner: People
-description: Create working teams with a leader, department and home site, and add or end effective-dated team memberships.
+description: Create working teams with a leader, department and home business center, and add or end effective-dated team memberships.
 routes: [/teams]
 prerequisites:
   - Employees exist
@@ -45,7 +45,7 @@ Create the employees who will lead and join the team.
 
 1. Open **People & teams → Teams** and select **Add team**.
 2. Enter the **Code** and **Name**.
-3. Optionally choose the **Department**, the **Home site** and the **Team leader**, and add a
+3. Optionally choose the **Department**, the **Home business center** and the **Team leader**, and add a
    **Description**.
 4. Select **Save team** (_Team created._).
 5. Add members: open the team, choose the **Members** tab and select **Add team membership**

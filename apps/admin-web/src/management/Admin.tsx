@@ -193,10 +193,10 @@ export function RolesPage() {
       <Banner tone="blue" title="How access works">
         Owners and administrators manage the whole company today, and every
         change is checked by the database security rules, not only the screen.
-        The other roles are the prepared site- and department-scoped model; they
-        stay without portal access until their permissions are tested and
-        released. Roles are granted only by trusted provisioning, so nobody can
-        promote themselves.
+        The other roles are the prepared business center- and department-scoped
+        model; they stay without portal access until their permissions are
+        tested and released. Roles are granted only by trusted provisioning, so
+        nobody can promote themselves.
       </Banner>
       <div className="table-wrap" style={{ marginTop: 14 }}>
         <table className="data matrix">

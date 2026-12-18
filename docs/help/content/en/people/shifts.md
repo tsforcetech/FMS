@@ -9,10 +9,10 @@ roles: [owner, admin]
 version: '0.8'
 reviewed: '2026-11-15'
 owner: People
-description: Create working-time patterns in a site's time zone, including overnight shifts, and put employees on a shift rota.
+description: Create working-time patterns in a business center's time zone, including overnight shifts, and put employees on a shift rota.
 routes: [/shifts]
 prerequisites:
-  - The site exists with the right time zone
+  - The business center exists with the right time zone
   - Employees exist
 permissions:
   - Company owner or admin
@@ -44,14 +44,14 @@ keywords:
   ]
 ---
 
-A **shift** is a working-time pattern at a site, for example _Morning 07:00–15:00, Sun–Thu_.
+A **shift** is a working-time pattern at a business center, for example _Morning 07:00–15:00, Sun–Thu_.
 **Shift assignments** put employees on a shift for a period. Schedules that assign work by shift
 use them, and an employee whose shift does not cover a day is not eligible for automatic
 assignment that day.
 
 ## Before you start
 
-- Check the site's **Time zone**. _Shift times use this site's time zone._
+- Check the business center's **Time zone**. _Shift times use this business center's time zone._
 - An end time earlier than the start time is an overnight shift (for example 22:00–06:00).
 
 ## Steps
@@ -60,7 +60,7 @@ assignment that day.
 
 1. Open **People & teams → Shifts** and select **Add shift**.
 2. Enter the **Code** and **Name**.
-3. Choose the **Site**. It cannot be changed later.
+3. Choose the **Business Center**. It cannot be changed later.
 4. Enter the **Start time**, **End time** and **Break** in minutes (0–600).
 5. Tick the **Working days** and optionally add a **Description**.
 6. Select **Save shift** (_Shift created._).
@@ -88,7 +88,7 @@ assignment that day.
 | ----------------------------------------------------------------- | -------------------------------------------------- | ------------------------------------------------------------------------ |
 | _End time must differ from start time_                            | Start and end are the same.                        | Change one of the times. Use an earlier end time for an overnight shift. |
 | _Select valid working days_                                       | No valid working day is ticked.                    | Tick at least one day.                                                   |
-| _Site cannot change after creation. Create a new record instead._ | You changed the site of a saved shift.             | Create a new shift at the other site.                                    |
+| _Site cannot change after creation. Create a new record instead._ | You changed the business center of a saved shift.  | Create a new shift at the other business center.                         |
 | _End date must follow start date_                                 | The assignment ends before it starts.              | Correct the dates.                                                       |
 | _Ended assignments cannot be reopened. Create a new assignment._  | You tried to reactivate an ended shift assignment. | Create a new assignment.                                                 |
 
@@ -96,5 +96,5 @@ assignment that day.
 
 - **Tasks unassigned on some days:** the eligible employees have no shift covering that weekday —
   see [No eligible staff](article:ts.no-eligible-staff).
-- **Shift times look an hour off:** check the site time zone; daylight-saving changes are handled
+- **Shift times look an hour off:** check the business center time zone; daylight-saving changes are handled
   from it.

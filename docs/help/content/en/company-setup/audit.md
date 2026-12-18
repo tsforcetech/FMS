@@ -9,7 +9,7 @@ roles: [owner, admin]
 version: '0.8'
 reviewed: '2026-11-15'
 owner: Security
-description: See who changed tasks, work orders, complaints, escalations, stock and asset locations, and when — and understand how the history is protected.
+description: See who changed tasks, work orders, complaints, escalations, stock and asset areas, and when — and understand how the history is protected.
 routes: [/audit]
 permissions:
   - Company owner or admin
@@ -47,7 +47,7 @@ stock movements and asset transfers.
 ## Before you start
 
 Events are written in the same transaction as the change itself, so every recorded change has an
-event. Master-data edits (for example renaming a site) are not part of this page.
+event. Master-data edits (for example renaming a business center) are not part of this page.
 
 ## Steps
 

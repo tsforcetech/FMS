@@ -41,7 +41,7 @@ keywords:
 ---
 
 The admin app has a menu on the left, a top bar with the current page, notifications and your
-company, and the page content in the middle. Every master-data page (sites, employees, assets and
+company, and the page content in the middle. Every master-data page (business centers, employees, assets and
 so on) works the same way, so once you know one list you know them all.
 
 ![The Home screen](screens/admin-home.png)
@@ -61,14 +61,14 @@ Sign in as an owner or admin (see [Signing in](article:gs.sign-in)).
    _Property › Sites_), a search button that returns to the **Overview**, the notification bell,
    the **Current company** selector and your profile menu with **Sign out**.
 3. **Work with a list.** A record list offers:
-   - **Add <record>** (for example **Add site**) to open the form.
+   - **Add <record>** (for example **Add business center**) to open the form.
    - A search box that filters by name, and an **All statuses** filter.
    - A refresh button and an **Export** menu for Excel/PDF (see
      [Exports](article:exports.overview)).
    - Selecting a row opens the record page.
 4. **Work with a record page.** The header shows the name, the **Code**, the status and, when
    other active records refer to it, a pill such as _3 active links_. Buttons on the right are
-   **Edit**, **Archive** and record-specific actions (for example **Add child location**,
+   **Edit**, **Archive** and record-specific actions (for example **Add child area**,
    **QR label** or **Transfer**). Tabs below show related records and history.
 5. **Save forms.** A form shows **New <record>** or **Edit <record>**. Required fields are marked.
    After saving you see a confirmation such as _Site created._ If you close a form with unsaved

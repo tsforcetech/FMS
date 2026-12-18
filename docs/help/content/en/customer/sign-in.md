@@ -12,7 +12,7 @@ owner: Customer Portal
 description: Sign in to the customer portal, read the Overview and understand what you can and cannot see.
 routes: [/, /profile]
 prerequisites:
-  - Your facility provider has created your login and linked it to your organisation and locations
+  - Your facility provider has created your login and linked it to your organisation and areas
 screenshots:
   [phase7-02-customer-overview.png, customer-home.png, customer-profile.png]
 diagrams: [wf-04]
@@ -48,7 +48,7 @@ progress_.
 
 ## What you can see
 
-- Only the **locations your agreement covers** (shared with your login by the facility provider).
+- Only the **areas your agreement covers** (shared with your login by the facility provider).
 - Your organisation's own **service requests**, their progress and the team's replies.
 
 You never see the provider's internal notes, staff names, work orders, costs or any other

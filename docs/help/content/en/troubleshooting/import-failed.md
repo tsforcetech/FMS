@@ -61,7 +61,7 @@ keywords:
 ## Likely cause
 
 The file is not in the template format, has formulas, duplicates, or refers to codes that do not
-exist yet (for example locations before their site).
+exist yet (for example areas before their business center).
 
 ## How to check
 
@@ -72,7 +72,7 @@ report** for the full list.
 
 1. Start from the **Excel template** or CSV template of the module.
 2. Paste values only (no formulas). Save as .xlsx or .csv.
-3. Import parent records first (sites before locations, materials before opening stock).
+3. Import parent records first (business centers before areas, materials before opening stock).
 4. Fix the rows and upload the **same file** again. _An earlier import of this file did not finish.
    Validate and import again to resume — finished rows are skipped._
 

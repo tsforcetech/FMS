@@ -53,7 +53,7 @@ keywords:
 ---
 
 **Company owner** and **Company admin** are the only roles that can open the **FacilityOS admin
-app**. They set up and run the company: sites, people, assets, inventory, templates, schedules,
+app**. They set up and run the company: business centers, people, assets, inventory, templates, schedules,
 maintenance, cases, reports, exports, imports, invitations and access. Owners and admins can also use
 the Staff web and mobile app (with **Approvals**) once their login is linked to an employee record.
 
@@ -79,7 +79,7 @@ the company is registered.
 
 ## Responsibilities
 
-- Complete **Administration → Company setup** (company information, logo, sites, locations,
+- Complete **Administration → Company setup** (company information, logo, business centers, areas,
   departments, employees, roles, assets, templates, schedules, staff access).
 - Invite people and link logins to employee records (**Staff access**) or client records
   (**Customer access**).
@@ -117,18 +117,18 @@ the company is registered.
 
 ## Escalation
 
-| Problem                                          | Escalate to                                                              |
-| ------------------------------------------------ | ------------------------------------------------------------------------ |
-| Plan limit, read-only subscription, billing      | Sharaco account contact ([Plan & usage](article:saas.plan-usage))        |
-| Something in the app does not work as documented | Sharaco support (approve support access only if asked)                   |
-| Data loss or wrong data                          | Sharaco support — operators hold manual backups                          |
-| Operational issue at a site                      | The site manager or the responsible department, using an escalation case |
+| Problem                                          | Escalate to                                                                         |
+| ------------------------------------------------ | ----------------------------------------------------------------------------------- |
+| Plan limit, read-only subscription, billing      | Sharaco account contact ([Plan & usage](article:saas.plan-usage))                   |
+| Something in the app does not work as documented | Sharaco support (approve support access only if asked)                              |
+| Data loss or wrong data                          | Sharaco support — operators hold manual backups                                     |
+| Operational issue at a business center           | The business center manager or the responsible department, using an escalation case |
 
 ## FAQs
 
-- **Can a site manager use the admin app?** No. Only owners and admins can; site managers use the
+- **Can a business center manager use the admin app?** No. Only owners and admins can; business center managers use the
   Staff web and mobile app.
-- **Can I give someone "admin for one site only"?** Not today. The **Roles & permissions** page shows
-  the planned site and department scopes, but they are not enforced yet.
-- **Who approves tasks?** Owners, admins, supervisors, site managers and department supervisors — by
+- **Can I give someone "admin for one business center only"?** Not today. The **Roles & permissions** page shows
+  the planned business center and department scopes, but they are not enforced yet.
+- **Who approves tasks?** Owners, admins, supervisors, business center managers and department supervisors — by
   role, not by RACI letters. See [RACI matrix](article:ref.raci-matrix).

@@ -237,7 +237,7 @@ async function writeCase(
   const def = caseDefinitions[kind];
   const site = await tx.get(ref(db, c, 'sites', input.siteId));
   if (!site.exists() || site.data().status === 'archived')
-    throw new UserError('Choose an active site.');
+    throw new UserError('Choose an active business center.');
   for (const [k, key] of [
     ['locations', 'locationId'],
     ['facilities', 'facilityId'],
@@ -251,7 +251,7 @@ async function writeCase(
       s.data().status === 'archived'
     )
       throw new UserError(
-        `The selected ${k.slice(0, -1)} must be active and in this site.`,
+        `The selected ${k.slice(0, -1)} must be active and in this business center.`,
       );
   }
   const planned = input.plannedDate ? new Date(input.plannedDate) : null;
@@ -355,7 +355,7 @@ export async function createCase(
   opts: { linkedSuffix?: string; now?: Date } = {},
 ) {
   if (!input.title.trim()) throw new UserError('Enter a title.');
-  if (!input.siteId) throw new UserError('Choose a site.');
+  if (!input.siteId) throw new UserError('Choose a business center.');
   if (kind === 'escalations' && !input.targetDepartmentId)
     throw new UserError('Choose the department to escalate to.');
   const linked = !!input.sourceId && input.sourceType !== 'manual';

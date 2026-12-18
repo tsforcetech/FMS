@@ -3,7 +3,7 @@
 %% sources: apps/admin-web/src/management/Schedules.tsx,apps/admin-web/src/management/scheduling.ts,packages/shared/src/schedule.ts
 flowchart TD
   S([Start]) --> A["[Admin] Recurring tasks<br/>New recurring task"]:::admin
-  A --> B["Code, name, published template,<br/>site, location"]:::admin
+  A --> B["Code, name, published template,<br/>business center, area"]:::admin
   B --> C["Repeat pattern, start/end,<br/>time, duration, time zone"]:::admin
   C --> D["Holiday rule: skip, next<br/>working day, generate anyway"]:::admin
   D --> E["Assignment: unassigned queue,<br/>fixed, round-robin or<br/>least workload + pool"]:::admin

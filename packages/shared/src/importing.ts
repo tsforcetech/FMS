@@ -242,7 +242,15 @@ export function autoMap(module: ImportModule, headers: string[]) {
   const map: Record<string, number> = {};
   headers.forEach((h, i) => {
     const n = norm(h);
-    const c = cols.find((c) => norm(c.label) === n || norm(c.key) === n);
+    // Files made from templates before the "Business Center" wording used "Site".
+    const legacy = (l: string) =>
+      l.replace(/Business Centers?/g, (m) =>
+        m.endsWith('s') ? 'Sites' : 'Site',
+      );
+    const c = cols.find(
+      (c) =>
+        norm(c.label) === n || norm(legacy(c.label)) === n || norm(c.key) === n,
+    );
     if (c && map[c.key] === undefined) map[c.key] = i;
   });
   return map;

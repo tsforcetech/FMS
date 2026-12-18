@@ -49,7 +49,7 @@ was created** — later policy changes never rewrite history.
 ## Steps
 
 1. Open **Reports & analytics → SLA performance**.
-2. Choose the period and optionally a site.
+2. Choose the period and optionally a business center.
 3. Read **Cases**, **With SLA targets**, **Within SLA**, **Response breached**, **Resolution breached**,
    **Avg response**, **Avg resolution** and **Reopened complaints**.
 4. **By record type** splits the figures for work orders, complaints and escalations, with **Open

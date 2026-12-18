@@ -41,7 +41,7 @@ take photos and work offline.
 ## What you can access
 
 - **Home / My tasks** — your patrol and inspection rounds.
-- **Scan** (mobile) — scan a QR label at a location or asset to open your tasks there or verify a
+- **Scan** (mobile) — scan a QR label at an area or asset to open your tasks there or verify a
   checkpoint (**Verify for task**).
 - **Report** — report incidents and faults (Problem type _Security_, _Fire & safety_, etc.).
 - **Attendance** (mobile) — **Check in** / **Check out**.
@@ -70,7 +70,7 @@ take photos and work offline.
 
 ## Escalation
 
-> **Warning:** For fire, intrusion, injury or any emergency, follow your site's emergency procedure
+> **Warning:** For fire, intrusion, injury or any emergency, follow your business center's emergency procedure
 > and call emergency services first. FacilityOS records the event afterwards; it does not raise
 > alarms.
 
@@ -78,7 +78,7 @@ Then inform your supervisor and report it in the app.
 
 ## FAQs
 
-- **The scan says _You are not authorized for this asset or location_.** The checkpoint is on a site not
-  linked to your login — tell your supervisor ([Wrong site](article:ts.wrong-site)).
+- **The scan says _You are not authorized for this asset or location_.** The checkpoint is on a business center not
+  linked to your login — tell your supervisor ([Wrong business center](article:ts.wrong-site)).
 - **No signal on the roof.** Keep working; the app queues your answers and syncs later
   ([Offline work](article:mobile.offline)).

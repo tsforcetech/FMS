@@ -69,5 +69,5 @@ You can see at a glance which materials need reordering in which store.
 
 - **No _Reorder_ flag although stock is low:** the material has no **Reorder level**. Set it on
   the material.
-- **Balance per site:** use **By store**; each store belongs to one site.
+- **Balance per business center:** use **By store**; each store belongs to one business center.
 - **Trends and consumption:** see [Inventory report](article:reports.inventory).

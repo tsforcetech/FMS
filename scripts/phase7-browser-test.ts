@@ -343,7 +343,7 @@ try {
   await ap.goto(adminUrl + '/report-maintenance');
   await ap.getByRole('button', { name: 'Record cost' }).click();
   const cd = ap.getByRole('dialog');
-  await cd.getByLabel(/^Site/).click();
+  await cd.getByLabel(/^Business Center/).click();
   await ap
     .locator('.picker-panel [role=option]', {
       hasText: 'Muteena Business Centre',

@@ -71,7 +71,7 @@ can leave and come back at any time.
 ## Before you start
 
 - Sign in as the owner or an admin.
-- A client or contract is not needed to start: sites are properties in their own right.
+- A client or contract is not needed to start: business centers are properties in their own right.
 
 ## Steps
 
@@ -84,8 +84,8 @@ can leave and come back at any time.
    | -------------------------------- | ---------------------------------------------------------- |
    | Company information              | **Company settings** — name, contact details and time zone |
    | Logo & preferences               | The branding form inside the wizard                        |
-   | First site                       | **Property → Sites**                                       |
-   | Buildings, floors & rooms        | **Property → Locations**                                   |
+   | First business center            | **Property → Business Centers**                            |
+   | Buildings, floors & rooms        | **Property → Areas**                                       |
    | Departments                      | **People & teams → Departments**                           |
    | Employees                        | **People & teams → Employees**                             |
    | Roles & permissions _(optional)_ | **People & teams → Roles & permissions**                   |
@@ -128,7 +128,7 @@ can leave and come back at any time.
 ## Troubleshooting
 
 - **A step stays _To do_ although I added data:** each step checks that at least one record of
-  that type exists (for example a site, an asset or facility, a task template or a staff link).
+  that type exists (for example a business center, an asset or facility, a task template or a staff link).
   The _Company information_ step also needs the name, time zone and contact email. Reload the
   page after adding the record.
 - **Starter tasks never appear for staff:** starter templates are drafts. Publish them and create a

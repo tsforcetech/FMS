@@ -3,8 +3,8 @@
 %% sources: apps/admin-web/src/management/store.ts,firebase/firestore.rules
 flowchart TD
   S([Start]) --> A["[Admin] Asset transfers or<br/>asset details: Transfer"]:::admin
-  A --> B["Destination site and location,<br/>date, reason"]:::admin
-  B --> C{"Asset archived or same<br/>location?"}
+  A --> B["Destination business center and area,<br/>date, reason"]:::admin
+  B --> C{"Asset archived or same<br/>area?"}
   C -- Yes --> E1["Refused"]:::stop --> X([End])
   C -- No --> D["[System] One transaction:<br/>transfer record + asset move<br/>+ reference counters"]:::system
   D --> F["History kept in<br/>Asset transfers"]:::system --> X

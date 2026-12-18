@@ -53,7 +53,7 @@ version. **No prices are assumed**: the list price is optional and only what you
 2. In **Start from example** choose _Trial_, _Starter_, _Professional_ or _Enterprise_. The examples
    are editable starting points, not commercial offers.
 3. Enter the **Code** (short upper-case code such as `STARTER`), **Name** and **Description**.
-4. Set the limits — **Sites**, **Employees**, **Assets**, **Recurring schedules**, **Staff logins**.
+4. Set the limits — **Business Centers**, **Employees**, **Assets**, **Recurring schedules**, **Staff logins**.
    Enter **−1** for unlimited.
 5. Tick the **Features**: _Customer portal_, _Mobile app_, _Advanced reports_, _Excel/PDF export_,
    _Bulk import_.

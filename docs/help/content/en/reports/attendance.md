@@ -9,7 +9,7 @@ roles: [owner, admin]
 version: '0.7'
 reviewed: '2026-11-15'
 owner: Reporting
-description: See check-ins and check-outs by site local time, lateness, missed check-outs and supervisor corrections.
+description: See check-ins and check-outs by business center local time, lateness, missed check-outs and supervisor corrections.
 routes: [/report-attendance]
 permissions:
   - Company owner or admin
@@ -35,7 +35,7 @@ keywords:
 
 Staff check in and out with the **mobile app** (see [Mobile attendance](article:mobile.attendance)).
 The **Attendance** report shows those records for a period. Times are server timestamps shown in the
-site's local time.
+business center's local time.
 
 > **Note:** Location coordinates are never shown in reports. The export shows only whether location
 > evidence exists.
@@ -45,7 +45,7 @@ site's local time.
 ## Steps
 
 1. Open **Reports & analytics → Attendance**.
-2. Choose the period and optionally a site.
+2. Choose the period and optionally a business center.
 3. Read the totals — **Check-ins**, **Late**, **Missed check-out**, **Corrected** — and the table **By
    employee** with **Late minutes**, **Missed check-out** and **Corrected**.
 4. Use **Export** for Excel or PDF.
@@ -64,9 +64,9 @@ site's local time.
 
 ## Common errors
 
-| Message          | Why                      | What to do                            |
-| ---------------- | ------------------------ | ------------------------------------- |
-| _Partial period_ | More than 3,000 records. | Narrow the period or site, or export. |
+| Message          | Why                      | What to do                                       |
+| ---------------- | ------------------------ | ------------------------------------------------ |
+| _Partial period_ | More than 3,000 records. | Narrow the period or business center, or export. |
 
 ## Troubleshooting
 

@@ -3,7 +3,7 @@
 %% sources: packages/shared/src/reports.ts,apps/admin-web/src/management/Reports.tsx,apps/admin-web/src/management/reportsStore.ts
 flowchart TD
   S([Start]) --> A["[Admin] Reports & analytics"]:::admin
-  A --> B["Choose period and site"]:::admin
+  A --> B["Choose period and business center"]:::admin
   B --> C["[System] Counts from server<br/>aggregates; details in<br/>bounded pages"]:::system
   C --> D{"More than 3,000 rows?"}
   D -- Yes --> E["Partial period warning"]:::stop

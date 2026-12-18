@@ -219,7 +219,7 @@ export async function saveCustomerLink(
   const places = await clientPlaces(db, c, input.clientId, input.allocationIds);
   if (!places.length)
     throw new UserError(
-      'This client has no allocations to show. Allocate a site or space to one of its contracts first.',
+      'This client has no allocations to show. Allocate a business center or space to one of its contracts first.',
     );
   await runTransaction(db, async (tx) => {
     const existing = await tx.get(ref(db, c, 'customerLinks', uid));
@@ -524,10 +524,10 @@ export async function createServiceRequest(
   opts: { todayLocal: string; existing?: ServiceRequest[] },
 ) {
   const place = link.places.find((p) => p.allocationId === input.allocationId);
-  if (!place) throw new UserError('Choose one of your locations.');
+  if (!place) throw new UserError('Choose one of your areas.');
   if (!placeActive(place, opts.todayLocal))
     throw new UserError(
-      'This location’s service period has ended. Contact your facility team.',
+      'This area’s service period has ended. Contact your facility team.',
     );
   const description = input.description.trim();
   if (!input.category) throw new UserError('Choose a category.');

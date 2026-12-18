@@ -24,7 +24,7 @@ keywords: [download, excel, pdf, csv, spreadsheet, export]
 ---
 
 1. Open the list or report, for example **Task management → Task register**.
-2. Set the filters (site, status, period).
+2. Set the filters (business center, status, period).
 3. Select **Export**.
 4. Choose the **Format**: _Excel (.xlsx)_, _PDF_ or _CSV_.
 5. Choose the **Scope**: _On screen_ or _All matching records_.

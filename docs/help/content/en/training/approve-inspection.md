@@ -12,7 +12,7 @@ owner: Training
 description: Review a submitted inspection checklist and approve it, return it for correction or reject it.
 routes: [/approvals]
 permissions:
-  - Supervisor, site manager or department supervisor (Staff/mobile app), or owner/admin
+  - Supervisor, business center manager or department supervisor (Staff/mobile app), or owner/admin
 screenshots: [phase5-11-rework.png, admin-approvals.png]
 diagrams: [wf-29, wf-30]
 related: [staff.supervisor, tasks.approvals, staff.rework, ref.raci-matrix]
@@ -35,8 +35,8 @@ keywords:
 
 **In the Staff or mobile app (supervisors):**
 
-1. Tap **More → Approvals** (shown only to supervisors, site managers, department supervisors and
-   owners/admins). Tasks from your linked sites are listed.
+1. Tap **More → Approvals** (shown only to supervisors, business center managers, department supervisors and
+   owners/admins). Tasks from your linked business centers are listed.
 2. Open a task and read the answers, **Failed checks** and remarks.
 3. Choose one:
    - **Approve** — the task is finished.

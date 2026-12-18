@@ -223,7 +223,7 @@ export function validateSchedule(v: ScheduleInput) {
     return 'Enter a code using capital letters, numbers, - or _ (max 40).';
   if (!v.name.trim()) return 'Enter a schedule name.';
   if (!v.templateId || !v.versionId) return 'Choose a published template.';
-  if (!v.siteId) return 'Choose a site.';
+  if (!v.siteId) return 'Choose a business center.';
   if (!ruleSchema.safeParse(v.rule).success) return 'Check the repeat rule.';
   if (v.rule.type === 'weekly' && !v.rule.weekdays.length)
     return 'Choose at least one weekday.';

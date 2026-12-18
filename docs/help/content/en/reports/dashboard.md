@@ -9,7 +9,7 @@ roles: [owner, admin]
 version: '0.7'
 reviewed: '2026-11-15'
 owner: Reporting
-description: See open, overdue and completed work, on-time rate, rework, critical cases and sites needing attention for a chosen period.
+description: See open, overdue and completed work, on-time rate, rework, critical cases and business centers needing attention for a chosen period.
 routes: [/management]
 permissions:
   - Company owner or admin
@@ -51,13 +51,13 @@ detailed reports.
 ## Steps
 
 1. Open **Reports & analytics → Management dashboard**.
-2. Choose the period — **7 days**, **30 days**, **This month** or **Custom** — and optionally a **Site**.
+2. Choose the period — **7 days**, **30 days**, **This month** or **Custom** — and optionally a **Business Center**.
 3. Read **Operations at a glance**:
    - **Open tasks**, **Overdue now**, **Awaiting approval**, **Completed**;
    - **On-time completion** — completed no later than the due time;
    - **Rework (extra attempts)** — submissions that had to be redone;
    - **Open critical cases** — critical work orders, complaints and escalations still open.
-4. **Sites needing attention** lists sites with their **Tasks**, **Completed** and **Overdue**.
+4. **Business Centers needing attention** lists business centers with their **Tasks**, **Completed** and **Overdue**.
 5. **Cases raised in period** counts **Work orders**, **Complaints** (and how many came **From customer
    portal**) and **Escalations**.
 6. Use **Export** to download the summary as Excel or PDF.
@@ -76,9 +76,9 @@ detailed reports.
 
 ## Common errors
 
-| Message          | Why                                                                           | What to do                                                    |
-| ---------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------- |
-| _Partial period_ | The period has more records than an interactive report reads at once (3,000). | Narrow the dates or choose a site. Exports read every record. |
+| Message          | Why                                                                           | What to do                                                               |
+| ---------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| _Partial period_ | The period has more records than an interactive report reads at once (3,000). | Narrow the dates or choose a business center. Exports read every record. |
 
 ## Troubleshooting
 

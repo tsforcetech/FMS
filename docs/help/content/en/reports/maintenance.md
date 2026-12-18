@@ -61,16 +61,16 @@ a period, with response and resolution times and the **costs** you record.
 ### Read the report
 
 1. Open **Reports & analytics → Maintenance & costs** (or **Asset performance**).
-2. Choose the period and optionally a site.
+2. Choose the period and optionally a business center.
 3. Read **Work orders**, **Preventive**, **Corrective**, **Open**, **Avg resolution** and **Recorded
    cost**, the cost split by type, **By asset** (work orders and recorded cost) and **Recorded costs**
-   (date, site, type, description, amount).
+   (date, business center, type, description, amount).
 4. Use **Export** for Excel or PDF.
 
 ### Record a cost
 
 1. Select **Record cost**.
-2. Choose the **Site**, optionally the **Asset (optional)**, the **Type** (_labor_, _vendor_,
+2. Choose the **Business Center**, optionally the **Asset (optional)**, the **Type** (_labor_, _vendor_,
    _material_ or _other_), the **Date**, **Amount**, **Currency** (three letters, for example AED) and a
    **Description**.
 3. Save. Costs are **append-only**: to correct one, record an adjusting entry.
@@ -87,7 +87,7 @@ Totals include only costs recorded here. Asset purchase value is never included.
 
 | Message                                       | Why                                                                                       | What to do                                                 |
 | --------------------------------------------- | ----------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
-| _Choose the site._                            | No site selected.                                                                         | Choose one.                                                |
+| _Choose the business center._                 | No business center selected.                                                              | Choose one.                                                |
 | _Choose a cost type._                         | Type missing.                                                                             | Choose a type.                                             |
 | _Enter a cost of zero or more._               | Negative or empty amount.                                                                 | Enter the amount; correct with an adjusting entry.         |
 | _Use a three-letter currency code, e.g. AED._ | Currency invalid.                                                                         | Enter a code such as AED.                                  |

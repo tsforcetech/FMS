@@ -14,7 +14,7 @@ export const limitKeys = [
 ] as const;
 export type LimitKey = (typeof limitKeys)[number];
 export const limitLabels: Record<LimitKey, string> = {
-  sites: 'Sites',
+  sites: 'Business Centers',
   employees: 'Employees',
   assets: 'Assets',
   recurringSchedules: 'Recurring schedules',

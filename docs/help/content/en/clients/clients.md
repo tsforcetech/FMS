@@ -9,7 +9,7 @@ roles: [owner, admin]
 version: '0.8'
 reviewed: '2026-11-15'
 owner: Commercial
-description: Record the individuals and companies you serve, with contact and tax details. Clients connect to sites only through contract allocations.
+description: Record the individuals and companies you serve, with contact and tax details. Clients connect to business centers only through contract allocations.
 routes: [/clients]
 permissions:
   - Company owner or admin
@@ -41,7 +41,7 @@ keywords:
 ---
 
 A **client** is a person or company you provide services to — a tenant, an owner association, a
-corporate customer. Clients hold contracts; they connect to sites and spaces **only through
+corporate customer. Clients hold contracts; they connect to business centers and spaces **only through
 contract allocations**, never directly.
 
 ## Before you start

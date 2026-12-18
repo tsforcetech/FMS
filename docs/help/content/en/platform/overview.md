@@ -99,7 +99,7 @@ and the security rules refuse anything else.
 
 - **Registered companies**, **Active subscriptions** (active, renewal due and grace), **Trials**,
   **Read-only (suspended/expired)**, **Expiring in 30 days**, **Companies without a plan**,
-  **Sites (all tenants)** and **Staff logins (all tenants)** — counted from company, subscription and
+  **Business Centers (all tenants)** and **Staff logins (all tenants)** — counted from company, subscription and
   usage-counter records.
 - **Plan distribution** — how many subscriptions use each plan.
 - **Recurring revenue** — MRR and ARR per currency, computed **only** from invoices marked paid whose

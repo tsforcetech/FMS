@@ -323,7 +323,7 @@ try {
     .click();
   await ap
     .getByRole('dialog')
-    .getByLabel(/^Add site/)
+    .getByLabel(/^Add business center/)
     .click();
   await ap
     .locator('.picker-panel [role=option]', { hasText: 'Marina Tower' })

@@ -76,6 +76,6 @@ problems were found during work, and open each one directly.
 - **The numbers look out of date:** the page reads data when it opens. Use the refresh button or
   reload the page.
 - **A submission waits for a long time:** reviewers cannot approve their own work. Ask another owner,
-  admin or site supervisor to review it (see [Approve or return submitted work](article:tasks.approvals)).
-- **For trends over a period** (on-time rate, rework, completion by site) use the
+  admin or business center supervisor to review it (see [Approve or return submitted work](article:tasks.approvals)).
+- **For trends over a period** (on-time rate, rework, completion by business center) use the
   [management dashboard and reports](article:reports.dashboard) instead.

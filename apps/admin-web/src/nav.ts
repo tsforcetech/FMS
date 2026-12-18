@@ -1,7 +1,6 @@
 import {
   LayoutDashboard,
   Building2,
-  MapPin,
   Waves,
   Shapes,
   Handshake,
@@ -51,6 +50,7 @@ import {
   TrendingUp,
   UserRound,
   MapPinned,
+  Grid2x2,
   Coins,
   PackageSearch,
   Fingerprint,
@@ -145,11 +145,16 @@ export const groups: Group[] = [
     id: 'property',
     label: 'Property',
     pages: [
-      { id: 'sites', label: 'Sites', icon: Building2, kinds: ['sites'] },
+      {
+        id: 'sites',
+        label: 'Business Centers',
+        icon: Building2,
+        kinds: ['sites'],
+      },
       {
         id: 'locations',
-        label: 'Locations',
-        icon: MapPin,
+        label: 'Areas',
+        icon: Grid2x2,
         kinds: ['locations'],
       },
       {
@@ -160,7 +165,7 @@ export const groups: Group[] = [
       },
       {
         id: 'facility-types',
-        label: 'Facility types',
+        label: 'Facility categories',
         icon: Shapes,
         kinds: ['facilityTypes'],
       },
@@ -339,7 +344,7 @@ export const groups: Group[] = [
       },
       {
         id: 'site-team-view',
-        label: 'Site & team view',
+        label: 'Business Center & team view',
         icon: LayoutGrid,
         screen: 'groupedWorkload',
       },
@@ -495,7 +500,7 @@ export const groups: Group[] = [
       },
       {
         id: 'report-sites',
-        label: 'Site performance',
+        label: 'Business Center performance',
         icon: MapPinned,
         screen: 'siteReport',
       },

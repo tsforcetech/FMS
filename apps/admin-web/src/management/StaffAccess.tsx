@@ -68,9 +68,10 @@ export function StaffAccessPage({ context }: { context: Context }) {
       <Banner tone="blue" title="How staff sign in">
         1) The trusted operator creates the person’s login and company
         membership with a staff role (<code>scripts/provision-staff.mjs</code>).
-        2) Link that login to the employee here and choose their sites. Staff
-        then use the staff portal at <strong>/staff/</strong>. Staff never
-        choose their own identity, and linking never grants admin access.
+        2) Link that login to the employee here and choose their business
+        centers. Staff then use the staff portal at <strong>/staff/</strong>.
+        Staff never choose their own identity, and linking never grants admin
+        access.
       </Banner>
       <section className="card card-pad rise">
         <div className="toolbar">
@@ -107,7 +108,7 @@ export function StaffAccessPage({ context }: { context: Context }) {
                   <th>Employee</th>
                   <th>Login</th>
                   <th>Role</th>
-                  <th>Sites</th>
+                  <th>Business Centers</th>
                   <th>Updated</th>
                   <th>Status</th>
                   <th aria-label="Actions" />
@@ -131,7 +132,7 @@ export function StaffAccessPage({ context }: { context: Context }) {
                     </td>
                     <td className="small">
                       {l.allSites
-                        ? 'All sites'
+                        ? 'All business centers'
                         : l.siteIds.map((s, i) => (
                             <span key={s}>
                               {i ? ', ' : ''}
@@ -300,7 +301,7 @@ function LinkDrawer({
   return (
     <Drawer
       title={link ? 'Staff scope' : 'Link a login to an employee'}
-      subtitle="Staff see only tasks assigned to them; supervisors and site managers also see work in these sites."
+      subtitle="Staff see only tasks assigned to them; supervisors and business center managers also see work in these business centers."
       icon={<IconCircle icon={Link2} tone="blue" />}
       onClose={() => !busy && onClose(false)}
       footer={
@@ -377,11 +378,11 @@ function LinkDrawer({
             checked={allSites}
             onChange={(e) => setAllSites(e.target.checked)}
           />
-          All sites of the company
+          All business centers of the company
         </label>
         {!allSites && (
           <div className="field wide">
-            <span className="field-label">Sites (up to 10)</span>
+            <span className="field-label">Business Centers (up to 10)</span>
             <div className="chips">
               {siteIds.map((s) => (
                 <span key={s} className="pill tone-blue">
@@ -389,7 +390,7 @@ function LinkDrawer({
                   <button
                     type="button"
                     className="chip-x"
-                    aria-label="Remove site"
+                    aria-label="Remove business center"
                     onClick={() => setSiteIds(siteIds.filter((x) => x !== s))}
                   >
                     ×
@@ -401,7 +402,7 @@ function LinkDrawer({
               <Picker
                 context={context}
                 kind="sites"
-                label="Add site"
+                label="Add business center"
                 value={pick}
                 onChange={(x) => {
                   if (x && !siteIds.includes(x)) setSiteIds([...siteIds, x]);

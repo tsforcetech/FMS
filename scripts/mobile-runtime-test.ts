@@ -476,9 +476,7 @@ try {
     .getByLabel('Or type the code')
     .fill(`https://x/#/assets?open=${foreign}`);
   await p.getByRole('button', { name: 'Open' }).click();
-  await p
-    .getByText('You are not authorized for this asset or location.')
-    .waitFor();
+  await p.getByText('You are not authorized for this asset or area.').waitFor();
   await p.getByRole('button', { name: 'Scan QR code' }).click();
   await p.getByLabel('Or type the code').fill('WIFI:S:guest;P:secret;;');
   await p.getByRole('button', { name: 'Open' }).click();

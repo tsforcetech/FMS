@@ -234,9 +234,9 @@ function CaseList({
           <Picker
             context={context}
             kind="sites"
-            label="Site"
+            label="Business Center"
             value={siteId}
-            placeholder="All sites"
+            placeholder="All business centers"
             onChange={setSiteId}
           />
         </div>
@@ -291,7 +291,7 @@ function CaseList({
             <thead>
               <tr>
                 <th>{def.singular[0].toUpperCase() + def.singular.slice(1)}</th>
-                <th>Site</th>
+                <th>Business Center</th>
                 <th>Priority</th>
                 <th>SLA</th>
                 <th>Created</th>
@@ -579,22 +579,22 @@ export function NewCaseDrawer({
       <section className="form-section">
         <h3>Where</h3>
         <div className="form-grid">
-          <Field label="Site" required>
+          <Field label="Business Center" required>
             <Picker
               context={context}
               kind="sites"
-              label="Site"
+              label="Business Center"
               value={v.siteId}
               onChange={(x) =>
                 set({ siteId: x, locationId: '', facilityId: '', assetId: '' })
               }
             />
           </Field>
-          <Field label="Location">
+          <Field label="Area">
             <Picker
               context={context}
               kind="locations"
-              label="Location"
+              label="Area"
               value={v.locationId}
               disabled={!v.siteId}
               filter={{ key: 'siteId', value: v.siteId }}
@@ -844,11 +844,11 @@ function CaseDetail({
             )}
         </div>
         <dl className="facts" style={{ marginTop: 18 }}>
-          <Fact label="Site">
+          <Fact label="Business Center">
             <Name context={context} kind="sites" id={r.siteId} />
           </Fact>
           {r.locationId && (
-            <Fact label="Location">
+            <Fact label="Area">
               <Name context={context} kind="locations" id={r.locationId} />
             </Fact>
           )}
@@ -1894,10 +1894,10 @@ export function SlaMonitor({ context }: { context: Context }) {
         </section>
       </div>
       <Banner tone="blue" title="How SLA status is decided">
-        Targets are calculated from the matching SLA policy (calendar or site
-        business hours, skipping holidays) and stored when the record is
-        created. A record is breached only when it is still open after its
-        stored resolution target. Notifications for breaches are sent by the
+        Targets are calculated from the matching SLA policy (calendar or
+        business center business hours, skipping holidays) and stored when the
+        record is created. A record is breached only when it is still open after
+        its stored resolution target. Notifications for breaches are sent by the
         scheduler.
       </Banner>
     </>

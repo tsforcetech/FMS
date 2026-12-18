@@ -240,7 +240,7 @@ export async function recordEvidence(
 ) {
   if (e.type === 'qr' && !qrMatchesTask(task, e.target))
     throw new UserError(
-      'This code does not belong to this task’s asset or location.',
+      'This code does not belong to this task’s asset or area.',
     );
   const id = evidenceId(task.id, task.attempt, questionId);
   await runTransaction(db, async (tx) => {

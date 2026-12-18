@@ -176,8 +176,8 @@ const c2 = (
 export const taskRegisterColumns: Col[] = [
   c2('reference', 'Reference'),
   c2('title', 'Task'),
-  c2('site', 'Site'),
-  c2('location', 'Location', 'text', { optional: true }),
+  c2('site', 'Business Center'),
+  c2('location', 'Area', 'text', { optional: true }),
   c2('status', 'Status', 'status'),
   c2('priority', 'Priority'),
   c2('dueAt', 'Due', 'datetime'),
@@ -273,7 +273,7 @@ import { boundedFetch } from './reportsStore';
 export const caseColumns: Col[] = [
   c2('number', 'Number'),
   c2('title', 'Title'),
-  c2('site', 'Site'),
+  c2('site', 'Business Center'),
   c2('category', 'Category', 'text', { optional: true }),
   c2('priority', 'Priority'),
   c2('status', 'Status', 'status'),
@@ -325,7 +325,7 @@ export function caseListDataset(
             },
           ]
         : []),
-      ...(f.siteId ? [{ label: 'Site', value: f.siteId }] : []),
+      ...(f.siteId ? [{ label: 'Business Center', value: f.siteId }] : []),
     ],
     pageCount: rows.length,
     pageRows: () => caseListRows(context, rows),
@@ -505,7 +505,7 @@ export function schedulesDataset(
     columns: [
       c2('code', 'Code'),
       c2('name', 'Name'),
-      c2('site', 'Site'),
+      c2('site', 'Business Center'),
       c2('recurrence', 'Recurrence'),
       c2('localTime', 'Time'),
       c2('startDate', 'Starts', 'date'),
@@ -552,8 +552,8 @@ export function requestsDataset(
     columns: [
       c2('reference', 'Reference'),
       c2('createdAt', 'Raised', 'datetime'),
-      c2('site', 'Site'),
-      c2('location', 'Location'),
+      c2('site', 'Business Center'),
+      c2('location', 'Area'),
       c2('category', 'Category'),
       c2('priority', 'Priority'),
       c2('status', 'Status', 'status'),

@@ -21,7 +21,7 @@ roles:
 version: '0.8'
 reviewed: '2026-11-15'
 owner: Security
-description: How FacilityOS decides who can do what — company roles, the admin app, staff links with site scope, supervisors, customer links and Sharaco platform roles.
+description: How FacilityOS decides who can do what — company roles, the admin app, staff links with business center scope, supervisors, customer links and Sharaco platform roles.
 routes: [/roles, /access]
 helpIds: [setup.roles]
 permissions:
@@ -71,7 +71,7 @@ keywords:
 ---
 
 Every person in a company has a **membership** with one role. What a person can see and change is
-decided by that role **and** by links that give them a scope (sites for staff, places for
+decided by that role **and** by links that give them a scope (business centers for staff, places for
 customers). Every check is enforced by the database security rules, not only by the screen, so
 hiding or showing a button never grants access.
 
@@ -94,14 +94,14 @@ Use these rules to work out what a person can do.
    manage the whole company. Neither can change roles from the browser: on
    **People & teams → Roles & permissions** the _User access & roles_ column shows
    _View (trusted changes)_.
-2. **Staff roles — staff link plus site scope.** `staff`, `technician`, `supervisor`,
+2. **Staff roles — staff link plus business center scope.** `staff`, `technician`, `supervisor`,
    `site_manager` and `department_manager` work in the staff portal and mobile app. A login
-   becomes useful only after an administrator links it to an employee and chooses its sites in
-   **Administration → Staff access** (up to 10 sites, or _All sites of the company_). Staff and
+   becomes useful only after an administrator links it to an employee and chooses its business centers in
+   **Administration → Staff access** (up to 10 business centers, or _All business centers of the company_). Staff and
    technicians see the tasks and work orders assigned to them.
 3. **Supervisor-type roles see in-scope work and approve.** `supervisor`, `site_manager` and
-   `department_manager` also see work in their linked sites and can approve or send back
-   submitted tasks. Their scope is still limited to the sites on their staff link.
+   `department_manager` also see work in their linked business centers and can approve or send back
+   submitted tasks. Their scope is still limited to the business centers on their staff link.
 4. **Customers — customer link.** A `customer` login sees only the customer portal, and only the
    places on its link: one client and, optionally, specific allocations (set in
    **Administration → Customer access**). An email address alone never grants access.
@@ -127,37 +127,37 @@ Use these rules to work out what a person can do.
 
 You can say for any person which app they use and what they see:
 
-| Role                                         | App                               | Scope                               |
-| -------------------------------------------- | --------------------------------- | ----------------------------------- |
-| Owner, Admin                                 | Admin app                         | Whole company                       |
-| Site manager, Department manager, Supervisor | Staff portal / mobile             | Linked sites; approve in-scope work |
-| Technician, Staff                            | Staff portal / mobile             | Own assigned work in linked sites   |
-| Viewer                                       | Not the admin app (prepared role) | Planned read-only access            |
-| Customer                                     | Customer portal                   | Linked client and places            |
-| Platform                                     | Sharaco platform console          | Platform administration only        |
+| Role                                                    | App                               | Scope                                          |
+| ------------------------------------------------------- | --------------------------------- | ---------------------------------------------- |
+| Owner, Admin                                            | Admin app                         | Whole company                                  |
+| Business Center manager, Department manager, Supervisor | Staff portal / mobile             | Linked business centers; approve in-scope work |
+| Technician, Staff                                       | Staff portal / mobile             | Own assigned work in linked business centers   |
+| Viewer                                                  | Not the admin app (prepared role) | Planned read-only access                       |
+| Customer                                                | Customer portal                   | Linked client and places                       |
+| Platform                                                | Sharaco platform console          | Platform administration only                   |
 
 > **Note:** On **Roles & permissions**, owner and admin are marked _Active_. The other rows are
 > marked _Prepared_: they describe the planned admin-app permissions for those roles, which stay
 > without admin-app access until released. Their staff-portal and customer-portal access works
 > today through the links described above.
 
-![Linking a staff login to an employee and sites](screens/phase5-01-admin-link-login.png)
+![Linking a staff login to an employee and business centers](screens/phase5-01-admin-link-login.png)
 
 ![Linking a customer login to a client](screens/phase7-01-admin-link-customer.png)
 
 ## Common errors
 
-| Message                                                                                                                         | Why                                                                                                                       | What to do                                                                                               |
-| ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| _Access denied_ in the admin app                                                                                                | The role is not owner or admin, or the membership is not active.                                                          | Staff use the staff portal. Ask the owner to check the membership.                                       |
-| _This change was not allowed. A linked record may have changed, or your access was updated. Refresh and try again._ (admin app) | The security rules refused a change in the admin app.                                                                     | Refresh. If it continues, ask the owner to check your membership.                                        |
-| _Access is no longer available. Contact your company owner or refresh your access._                                             | The security rules refused the request — the link was revoked, the scope does not include that site, or the role changed. | Ask an administrator to check the staff or customer link. See [Access denied](article:ts.access-denied). |
-| _This login is not an active member of the company. Provision the membership first._                                            | An admin tried to link a login that has no active membership.                                                             | Invite the person or provision the membership first.                                                     |
+| Message                                                                                                                         | Why                                                                                                                                  | What to do                                                                                               |
+| ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------- |
+| _Access denied_ in the admin app                                                                                                | The role is not owner or admin, or the membership is not active.                                                                     | Staff use the staff portal. Ask the owner to check the membership.                                       |
+| _This change was not allowed. A linked record may have changed, or your access was updated. Refresh and try again._ (admin app) | The security rules refused a change in the admin app.                                                                                | Refresh. If it continues, ask the owner to check your membership.                                        |
+| _Access is no longer available. Contact your company owner or refresh your access._                                             | The security rules refused the request — the link was revoked, the scope does not include that business center, or the role changed. | Ask an administrator to check the staff or customer link. See [Access denied](article:ts.access-denied). |
+| _This login is not an active member of the company. Provision the membership first._                                            | An admin tried to link a login that has no active membership.                                                                        | Invite the person or provision the membership first.                                                     |
 
 ## Troubleshooting
 
-- **A supervisor cannot see a site's tasks:** add that site to their staff link in
-  **Staff access**, or choose _All sites of the company_.
+- **A supervisor cannot see a business center's tasks:** add that business center to their staff link in
+  **Staff access**, or choose _All business centers of the company_.
 - **Someone asks to be made admin:** only the owner can invite an admin. Never share an owner or
   admin login.
 - **An access error appears:** fix the membership or link. Never weaken the database security

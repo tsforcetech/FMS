@@ -32,7 +32,7 @@ keywords:
 
 1. Sign in to the FacilityOS customer portal with the account your facility provider set up.
 2. Select **New service request**.
-3. Choose the **Location** (only your own locations are listed).
+3. Choose the **Area** (only your own areas are listed).
 4. Choose **What is it about?** and write **Describe the problem**.
 5. Choose **How urgent?** — _Low — when convenient_, _Normal_, _Urgent — affects our work_ or
    _Emergency — safety risk or flooding_.

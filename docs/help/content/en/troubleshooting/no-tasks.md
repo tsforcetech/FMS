@@ -46,7 +46,7 @@ keywords:
 
 1. Recurring tasks were not generated yet because the scheduler has not run.
 2. The task was created but left **unassigned** (nobody eligible) or assigned to someone else.
-3. The task is at a site not linked to your login.
+3. The task is at a business center not linked to your login.
 4. You are on approved leave or have no shift that day, so the scheduler skipped you.
 5. In the mobile app offline: the phone has not synced since the task was assigned.
 
@@ -55,7 +55,7 @@ keywords:
 1. Staff: check **My tasks → Upcoming** and clear search and filters.
 2. Mobile: open **Sync status** and select **Sync now** while online.
 3. Supervisor or admin: open **Task management → Task register** and search for the task — check
-   its assignee and site.
+   its assignee and business center.
 4. Admin: open **Administration → Scheduler monitor** and look for _No server run recorded yet_.
 
 ![Scheduler monitor](screens/phase4-17-scheduler-monitor.png)
@@ -65,11 +65,11 @@ keywords:
 - Scheduler not run → see [Scheduler not activated](article:ts.scheduler-not-active).
 - Unassigned → assign it in **Task management → Task assignments**; see
   [No eligible staff](article:ts.no-eligible-staff).
-- Wrong site → see [Wrong site](article:ts.wrong-site).
+- Wrong business center → see [Wrong business center](article:ts.wrong-site).
 
 ## Who can fix it
 
-**Supervisor** (assignment), **admin** or **owner** (scheduler, site links).
+**Supervisor** (assignment), **admin** or **owner** (scheduler, business center links).
 
 ## Related
 

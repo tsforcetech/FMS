@@ -41,31 +41,31 @@ keywords:
 
 If your company rents or uses space managed by a facility provider that uses FacilityOS, you may be
 given a **customer portal** login (role `customer`). The portal shows only **your organisation's**
-locations and requests. You never see the provider's staff records, other customers or internal
+areas and requests. You never see the provider's staff records, other customers or internal
 notes.
 
 ## What you can access
 
-| Page                                   | Use                                                                           |
-| -------------------------------------- | ----------------------------------------------------------------------------- |
-| **Overview**                           | Requests that need attention, recent requests, requests **To confirm**        |
-| **My locations**                       | The locations covered for your organisation (active, ended or starting later) |
-| **Requests** / **New service request** | Raise and follow requests, add messages                                       |
-| **Service history**                    | Completed requests; export (if enabled)                                       |
-| **Updates**                            | Progress messages from the service team                                       |
-| **Profile**                            | Your organisation, contact and account                                        |
+| Page                                   | Use                                                                       |
+| -------------------------------------- | ------------------------------------------------------------------------- |
+| **Overview**                           | Requests that need attention, recent requests, requests **To confirm**    |
+| **My areas**                           | The areas covered for your organisation (active, ended or starting later) |
+| **Requests** / **New service request** | Raise and follow requests, add messages                                   |
+| **Service history**                    | Completed requests; export (if enabled)                                   |
+| **Updates**                            | Progress messages from the service team                                   |
+| **Profile**                            | Your organisation, contact and account                                    |
 
 ![Customer overview](screens/phase7-02-customer-overview.png)
 
 ## Responsibilities
 
-- Raise requests with a clear location, description and the right urgency.
+- Raise requests with a clear area, description and the right urgency.
 - Reply to questions from the service team.
 - Confirm resolved requests, or ask to reopen with what is still wrong.
 
 ## Typical workflow
 
-1. **New service request** → choose **Location**, **What is it about?**, **Describe the problem**,
+1. **New service request** → choose **Area**, **What is it about?**, **Describe the problem**,
    **How urgent?** → **Submit request** ([Quick start](article:train.customer-request)).
 2. Follow progress under **Requests** and **Updates**.
 3. When the provider resolves it, it appears **To confirm**: select **Yes, confirm** or **Ask to

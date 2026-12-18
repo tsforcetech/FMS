@@ -220,7 +220,7 @@ export function TaskRun() {
       if (!target) return setError(t('invalidCode'));
       if (!qrMatchesTask(task!, target))
         return setError(
-          'This code does not belong to this task’s asset or location.',
+          'This code does not belong to this task’s asset or area.',
         );
       await m.enqueue({
         id: `ev_${task!.id}_${task!.attempt}_${q.id}`,

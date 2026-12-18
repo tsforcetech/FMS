@@ -12,7 +12,7 @@ owner: Staff Experience
 description: Start a task, answer the checklist step by step, review your answers and submit.
 routes: [/task/:id]
 prerequisites:
-  - The task is assigned to you and is at one of your sites
+  - The task is assigned to you and is at one of your business centers
 screenshots: [phase5-06-checklist-step.png, phase5-07-review.png]
 diagrams: [wf-27, wf-28]
 related:

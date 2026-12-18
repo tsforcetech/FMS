@@ -13,7 +13,10 @@ manuals:
     sections:
       - { title: Getting started, modules: [Getting Started] }
       - { title: Company setup, modules: [Company Setup] }
-      - { title: Sites and locations, modules: [Sites & Locations] }
+      - {
+          title: Business centers and areas,
+          modules: [Business Centers & Areas],
+        }
       - { title: Clients and contracts, modules: [Clients & Contracts] }
       - { title: Employees and teams, modules: [Employees & Teams] }
       - { title: Assets and inventory, modules: [Assets & Inventory] }
@@ -52,7 +55,10 @@ manuals:
     sections:
       - { title: Getting started, modules: [Getting Started] }
       - { title: Company setup, modules: [Company Setup] }
-      - { title: Sites and locations, modules: [Sites & Locations] }
+      - {
+          title: Business centers and areas,
+          modules: [Business Centers & Areas],
+        }
       - { title: Clients and contracts, modules: [Clients & Contracts] }
       - { title: Employees and teams, modules: [Employees & Teams] }
       - { title: Assets and inventory, modules: [Assets & Inventory] }

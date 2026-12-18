@@ -9,7 +9,7 @@ roles: [owner, admin]
 version: '0.4'
 reviewed: '2026-11-15'
 owner: Task Management
-description: See tasks by day, week, month, agenda, staff or site, filter them, drag to reschedule or reassign, and create a task in an empty slot.
+description: See tasks by day, week, month, agenda, staff or business center, filter them, drag to reschedule or reassign, and create a task in an empty slot.
 routes: [/task-calendar, /maintenance-calendar]
 permissions:
   - Company owner or admin
@@ -69,8 +69,8 @@ the same calendar showing only preventive maintenance.
 
 1. Open **Task management → Task calendar**.
 2. Choose a view: **Day**, **Week**, **Month**, **Agenda**, **Staff** (one row per employee, plus the
-   _Unassigned queue_) or **Sites** (one row per site). Use the arrows to move between periods.
-3. Filter by **Site**, **Department**, **Employee** and source — **All sources**, **Manual tasks**,
+   _Unassigned queue_) or **Business Centers** (one row per business center). Use the arrows to move between periods.
+3. Filter by **Business Center**, **Department**, **Employee** and source — **All sources**, **Manual tasks**,
    **Recurring tasks** or **Preventive maintenance**.
 4. Select a task to open it.
 5. To create a task, click an empty slot. The new-task form opens with that date and time.

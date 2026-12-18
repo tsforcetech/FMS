@@ -175,8 +175,9 @@ export function OnboardingWizard({ context }: { context: Context }) {
               <h2>Welcome to FacilityOS</h2>
               <p>
                 Work through the steps on the left. A client or contract is not
-                needed to create a site — physical sites, floors and rooms come
-                first; commercial links can be added later.
+                needed to create a business center — physical business centers,
+                floors and rooms come first; commercial links can be added
+                later.
               </p>
               <button
                 type="button"

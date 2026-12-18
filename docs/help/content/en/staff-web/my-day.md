@@ -89,5 +89,5 @@ and your shift. It is the first screen after you sign in, on the staff web and i
 ## Troubleshooting
 
 - **Counts look old:** pull to refresh or reopen **Home**.
-- **Task at another site:** you only see tasks for the sites linked to your account; see
-  [Wrong site](article:ts.wrong-site).
+- **Task at another business center:** you only see tasks for the business centers linked to your account; see
+  [Wrong business center](article:ts.wrong-site).

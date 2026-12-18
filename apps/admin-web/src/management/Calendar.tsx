@@ -64,7 +64,7 @@ const viewOptions: { value: CalendarView; label: string }[] = [
   { value: 'month', label: 'Month' },
   { value: 'agenda', label: 'Agenda' },
   { value: 'staff', label: 'Staff' },
-  { value: 'site', label: 'Sites' },
+  { value: 'site', label: 'Business Centers' },
 ];
 const dayNames = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const tone: Record<string, Tone> = {
@@ -310,9 +310,9 @@ export function TaskCalendar({
           <Picker
             context={context}
             kind="sites"
-            label="Site"
+            label="Business Center"
             value={filters.siteId}
-            placeholder="All sites"
+            placeholder="All business centers"
             onChange={(x) => setFilters({ ...filters, siteId: x })}
           />
         </div>
@@ -702,7 +702,7 @@ function Timeline({
       <table className="data cal-timeline">
         <thead>
           <tr>
-            <th>{by === 'site' ? 'Site' : 'Employee'}</th>
+            <th>{by === 'site' ? 'Business Center' : 'Employee'}</th>
             {days.map((d) => (
               <th key={d} className={d === today ? 'today' : ''}>
                 {dayNames[weekday(d)]} {+d.slice(8)}
@@ -1358,7 +1358,7 @@ export function GroupedWorkload({ context }: { context: Context }) {
           value={by}
           onChange={setBy}
           options={[
-            { value: 'site', label: 'Site' },
+            { value: 'site', label: 'Business Center' },
             { value: 'department', label: 'Department' },
             { value: 'team', label: 'Team' },
           ]}

@@ -78,5 +78,5 @@ photos and offline work. You do not have the admin app or Approvals.
 ## FAQs
 
 - **Who closes my work order?** A supervisor or admin verifies the fix and closes it in the admin app.
-- **The QR code says I am not authorized.** The asset is on a site not linked to your login — ask the
-  admin ([Wrong site](article:ts.wrong-site)).
+- **The QR code says I am not authorized.** The asset is on a business center not linked to your login — ask the
+  admin ([Wrong business center](article:ts.wrong-site)).

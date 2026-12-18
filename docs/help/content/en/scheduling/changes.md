@@ -64,7 +64,7 @@ or changed; only future occurrences that have not started are replaced.
 
 1. Open **Task management → Recurring tasks** (or **Maintenance → Preventive plans**), open the
    schedule and select **Edit**.
-2. Change what you need and select **Save changes** (_Schedule updated._). The code, template and site
+2. Change what you need and select **Save changes** (_Schedule updated._). The code, template and business center
    of an existing schedule stay the same.
 3. If you changed the **timing** — repeat rule, start or end date, time, duration, time zone, working
    days or holiday rule — the schedule gets a new **rule version** (shown as _Rule vN_). From the next

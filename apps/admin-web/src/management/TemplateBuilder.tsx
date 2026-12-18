@@ -636,7 +636,7 @@ function InfoStep({ context, content, set }: StepProps & { context: Context }) {
         />
       </div>
       <div className="field wide">
-        <span className="field-label">Applicable site types</span>
+        <span className="field-label">Applicable business center types</span>
         <div className="chips">
           {siteTypes.map((t) => (
             <button
@@ -656,12 +656,14 @@ function InfoStep({ context, content, set }: StepProps & { context: Context }) {
             </button>
           ))}
         </div>
-        <span className="help">Leave empty to allow every site type.</span>
+        <span className="help">
+          Leave empty to allow every business center type.
+        </span>
       </div>
       <RefList
         context={context}
         kind="facilityTypes"
-        label="Applicable facility types"
+        label="Applicable facility categories"
         ids={content.facilityTypeIds}
         onChange={(ids) => set({ facilityTypeIds: ids })}
       />
@@ -1386,8 +1388,8 @@ function RaciRow({
         <Picker
           context={context}
           kind="sites"
-          label="Site scope"
-          placeholder="All sites"
+          label="Business Center scope"
+          placeholder="All business centers"
           value={entry.siteId}
           onChange={(v) => update({ siteId: v })}
         />
@@ -1518,12 +1520,12 @@ function AssignmentStep({
         )}
         {a.mode !== 'site' && a.mode !== 'manual' && (
           <div className="field">
-            <span className="field-label">Limit to site</span>
+            <span className="field-label">Limit to business center</span>
             <Picker
               context={context}
               kind="sites"
-              label="Site"
-              placeholder="Any site"
+              label="Business Center"
+              placeholder="Any business center"
               value={a.siteId}
               onChange={(v) => set({ assignment: { ...a, siteId: v } })}
             />

@@ -9,7 +9,7 @@ roles: [owner, admin]
 version: '0.8'
 reviewed: '2026-11-15'
 owner: Training
-description: Use the Import Center template to bring in sites, employees, assets or other master data safely.
+description: Use the Import Center template to bring in business centers, employees, assets or other master data safely.
 routes: [/import]
 permissions:
   - Company owner or admin; the plan must include Bulk import and the subscription must not be read-only

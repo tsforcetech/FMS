@@ -364,7 +364,7 @@ function Login({ services }: { services: FirebaseServices }) {
           </div>
         </div>
         <div>
-          <h1>Every site, asset and team. One calm workspace.</h1>
+          <h1>Every business center, asset and team. One calm workspace.</h1>
           <p>
             Manage properties, people, equipment and stock for every company you
             serve, with security built into every record.

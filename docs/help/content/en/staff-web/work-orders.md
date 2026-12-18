@@ -40,7 +40,7 @@ one is assigned to you it appears under **My work orders**.
 
 1. Open **My work orders** (from **Home** or the menu). If the list is empty you see _No work
    orders for you_.
-2. Open a work order to see its site, location, asset, priority and history.
+2. Open a work order to see its business center, area, asset, priority and history.
 3. Select **Start work** when you begin.
 4. Use **Add update** to write what you did or found. Use **Request assistance** if you need
    another person or a supervisor.
@@ -64,10 +64,10 @@ Every step is kept in the history.
 
 ## Common errors
 
-| Message                                                     | Why                                                                      | What to do           |
-| ----------------------------------------------------------- | ------------------------------------------------------------------------ | -------------------- |
-| _No work orders for you_                                    | Nothing is assigned to you.                                              | Ask your supervisor. |
-| _You do not have permission for this. Ask your supervisor._ | The work order is at a site you are not linked to, or it was reassigned. | Ask your supervisor. |
+| Message                                                     | Why                                                                                 | What to do           |
+| ----------------------------------------------------------- | ----------------------------------------------------------------------------------- | -------------------- |
+| _No work orders for you_                                    | Nothing is assigned to you.                                                         | Ask your supervisor. |
+| _You do not have permission for this. Ask your supervisor._ | The work order is at a business center you are not linked to, or it was reassigned. | Ask your supervisor. |
 
 ## Troubleshooting
 

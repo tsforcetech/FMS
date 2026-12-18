@@ -34,7 +34,7 @@ keywords:
 ---
 
 1. Open **People & teams → Employees** and select **Add employee**.
-2. Enter **Code**, **Name**, **Work email**, **Department**, **Designation**, **Primary site** and
+2. Enter **Code**, **Name**, **Work email**, **Department**, **Designation**, **Primary business center** and
    **Joining date**, then save.
 3. Open **Administration → Invitations** and select **Invite someone**.
 4. Enter the same email, choose the **Role** (for example _Staff_ or _Technician_) and select
@@ -43,7 +43,7 @@ keywords:
 6. The person opens the link, signs in or creates an account with that email, verifies it and
    accepts.
 7. Open **Administration → Staff access** → **Link a login to an employee**: choose the login and
-   the **Employee**, set the **Sites (up to 10)** or **All sites**, and select **Link login**.
+   the **Employee**, set the **Business Centers (up to 10)** or **All business centers**, and select **Link login**.
 8. The person signs in to the Staff app and sees **My Day**.
 
 ![Employee form](screens/phase4-03-employee-form.png)

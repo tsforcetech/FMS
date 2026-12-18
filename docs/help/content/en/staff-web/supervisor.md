@@ -9,10 +9,10 @@ roles: [supervisor, site_manager]
 version: '0.5'
 reviewed: '2026-11-15'
 owner: Staff Experience
-description: Approve submitted tasks, return them for correction or reject them, and follow work orders at your sites.
+description: Approve submitted tasks, return them for correction or reject them, and follow work orders at your business centers.
 routes: [/approvals, /task/:id]
 permissions:
-  - Supervisor linked to the site of the task
+  - Supervisor linked to the business center of the task
 screenshots: [phase5-07-review.png, phase5-11-rework.png]
 diagrams: [wf-29, wf-30]
 related: [tasks.approvals, staff.rework, staff.work-orders, role.supervisor]
@@ -33,11 +33,11 @@ keywords:
   ]
 ---
 
-Supervisors see an **Approvals** list with every task _Waiting for approval_ at their sites.
+Supervisors see an **Approvals** list with every task _Waiting for approval_ at their business centers.
 
 ## Before you start
 
-Your login must be linked as a supervisor for the site. You only see tasks at your linked sites.
+Your login must be linked as a supervisor for the business center. You only see tasks at your linked business centers.
 
 ## Steps
 
@@ -64,11 +64,11 @@ The task leaves your **Approvals** list. A returned task shows the reason to the
 
 ## Common errors
 
-| Message                                                                    | Why                                   | What to do                                     |
-| -------------------------------------------------------------------------- | ------------------------------------- | ---------------------------------------------- |
-| _Enter a reason so the team knows what to correct._                        | No reason for return or reject.       | Write a reason.                                |
-| _You submitted this work, so another authorised reviewer must approve it._ | You cannot approve your own work.     | Ask another supervisor or a manager.           |
-| _You do not have permission for this. Ask your supervisor._                | The task's site is not linked to you. | Ask an administrator to check your site links. |
+| Message                                                                    | Why                                              | What to do                                                |
+| -------------------------------------------------------------------------- | ------------------------------------------------ | --------------------------------------------------------- |
+| _Enter a reason so the team knows what to correct._                        | No reason for return or reject.                  | Write a reason.                                           |
+| _You submitted this work, so another authorised reviewer must approve it._ | You cannot approve your own work.                | Ask another supervisor or a manager.                      |
+| _You do not have permission for this. Ask your supervisor._                | The task's business center is not linked to you. | Ask an administrator to check your business center links. |
 
 ## Troubleshooting
 

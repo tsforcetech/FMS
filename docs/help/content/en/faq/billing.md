@@ -39,7 +39,7 @@ status and how much of each limit you use. See [Plan and usage](article:saas.pla
 
 ## What do plans limit?
 
-The number of **Sites**, **Employees**, **Assets**, **Recurring schedules** and **Staff logins**,
+The number of **Business Centers**, **Employees**, **Assets**, **Recurring schedules** and **Staff logins**,
 and whether the **Customer portal**, **Mobile app**, **Advanced reports**, **Excel/PDF export** and
 **Bulk import** are included.
 

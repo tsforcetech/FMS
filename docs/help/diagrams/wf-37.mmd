@@ -9,7 +9,7 @@ flowchart TD
   C --> D{"Valid FacilityOS code?"}
   D -- No --> E2["Invalid code"]:::stop --> X
   D -- Yes --> P{"Where scanned?"}
-  P -- Scan tab --> L{"Record exists and<br/>in your site scope?"}
+  P -- Scan tab --> L{"Record exists and<br/>in your business center scope?"}
   L -- No --> E4["Unknown or<br/>not authorised"]:::stop --> X
   L -- Yes --> M["Show record and my<br/>open tasks there"]:::staff --> X
   P -- Task question --> E{"Matches the task's<br/>asset/location/facility?"}

@@ -66,7 +66,7 @@ task created from it asks the same questions. The checklist is built as a **vers
    **New draft from vN** if versions already exist).
 3. **Template information** — set the title, **Estimated duration (minutes)**, **Priority**,
    **Instructions for staff**, whether **Approval required** is on, and (optional) the **Applicable
-   site types**, **facility types** and **asset categories**.
+   business center types**, **facility categories** and **asset categories**.
 4. **Checklist** — add questions, grouped into sections (**New section**, move or remove sections).
    For each question set:
    - the **label** (required) and optional **Help text**;
@@ -83,7 +83,7 @@ task created from it asks the same questions. The checklist is built as a **vers
 5. **Evidence** — choose per question whether photo, QR or GPS proof is wanted (see the note below).
 6. **Responsibilities** — build the RACI matrix (see [RACI responsibilities](article:templates.raci)).
 7. **Assignment defaults** — choose **Assign by** (_Choose per task_, employee, department, team,
-   shift or site) to pre-fill assignees when a task is created.
+   shift or business center) to pre-fill assignees when a task is created.
 8. Use the **staff checklist preview** to check what staff will see, then **Save draft**
    (_Draft saved._).
 

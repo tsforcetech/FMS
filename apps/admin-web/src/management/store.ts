@@ -253,10 +253,12 @@ export async function saveRecord(
       throw new UserError('New records cannot start archived.');
     if (old && kind === 'locations' && old.values.siteId !== v.siteId)
       throw new UserError(
-        'Locations cannot move between sites. Create a new location instead.',
+        'Areas cannot move between business centers. Create a new area instead.',
       );
     if (old && kind === 'facilities' && old.values.siteId !== v.siteId)
-      throw new UserError('A facility cannot be moved to another site.');
+      throw new UserError(
+        'A facility cannot be moved to another business center.',
+      );
     if (
       old &&
       kind === 'assets' &&
@@ -341,20 +343,20 @@ export async function saveRecord(
       kind === 'facilities' &&
       parents.find((p) => p.id === v.locationId)?.data()?.siteId !== v.siteId
     )
-      throw new UserError('Choose a location in this site.');
+      throw new UserError('Choose an area in this business center.');
     if (
       ['assets', 'stores'].includes(kind) &&
       v.locationId &&
       holdsReferences(kind, v) &&
       parentData('locationId')?.siteId !== v.siteId
     )
-      throw new UserError('Choose a location in the selected site.');
+      throw new UserError('Choose an area in the selected business center.');
     if (
       kind === 'assets' &&
       v.facilityId &&
       informational.facilityId?.siteId !== v.siteId
     )
-      throw new UserError('Choose a facility in the selected site.');
+      throw new UserError('Choose a facility in the selected business center.');
     if (
       ['departments', 'assetCategories'].includes(kind) &&
       v.parentId &&
@@ -371,12 +373,12 @@ export async function saveRecord(
       while (parent) {
         if (seen.has(parent))
           throw new UserError(
-            'A location cannot be placed beneath itself or a descendant.',
+            'An area cannot be placed beneath itself or a descendant.',
           );
         seen.add(parent);
         if (++depth > 4)
           throw new UserError(
-            'Choose a parent within four levels of the site root.',
+            'Choose a parent within four levels of the business center root.',
           );
         const s = await tx.get(
           doc(db, 'companies', company, 'locations', parent),
@@ -386,7 +388,9 @@ export async function saveRecord(
           s.data().siteId !== v.siteId ||
           s.data().status === 'archived'
         )
-          throw new UserError('Choose an active parent in this site.');
+          throw new UserError(
+            'Choose an active parent in this business center.',
+          );
         parent = s.data().parentId;
       }
     }
@@ -430,7 +434,7 @@ export async function saveRecord(
           doc(db, 'companies', company, 'locations', v.locationId),
         );
         if (!loc.exists() || loc.data().siteId !== v.siteId)
-          throw new UserError('Choose a location in this site.');
+          throw new UserError('Choose an area in this business center.');
       }
       const activation =
         v.status === 'active' && (!old || old.values.status === 'draft');
@@ -586,7 +590,7 @@ export async function transferAsset(
   const transfer = doc(transfers);
   const target = doc(db, 'companies', company, 'assets', asset.id);
   if (!input.toLocationId || !input.toSiteId)
-    throw new UserError('Choose the destination site and location.');
+    throw new UserError('Choose the destination business center and area.');
   if (!/^\d{4}-\d{2}-\d{2}$/.test(input.transferDate))
     throw new UserError('Enter the transfer date.');
   if (!input.reason.trim())
@@ -601,7 +605,7 @@ export async function transferAsset(
     if (!holdsReferences('assets', old.values))
       throw new UserError('Archived assets cannot be transferred.');
     if (old.values.locationId === input.toLocationId)
-      throw new UserError('Choose a different destination location.');
+      throw new UserError('Choose a different destination area.');
     const fromLocation = doc(
       db,
       'companies',
@@ -621,9 +625,11 @@ export async function transferAsset(
       tx.get(toLocation),
     ]);
     if (!from.exists() || !to.exists())
-      throw new UserError('A location no longer exists.');
+      throw new UserError('An area no longer exists.');
     if (to.data().status === 'archived' || to.data().siteId !== input.toSiteId)
-      throw new UserError('Choose an active location in the destination site.');
+      throw new UserError(
+        'Choose an active area in the destination business center.',
+      );
     if (input.receivedById) {
       const e = await tx.get(
         doc(db, 'companies', company, 'employees', input.receivedById),

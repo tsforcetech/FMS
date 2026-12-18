@@ -2,7 +2,7 @@
 %% articles: cases.sla,reports.sla
 %% sources: packages/shared/src/schedule.ts,packages/shared/src/reports.ts,apps/admin-web/src/management/casesStore.ts,apps/admin-web/src/management/scheduling.ts,apps/admin-web/src/management/Cases.tsx
 flowchart TD
-  S([Start]) --> A["Case created: active policy matched<br/>by priority, kind, site, dept"]:::system
+  S([Start]) --> A["Case created: active policy matched<br/>by priority, kind, business center, dept"]:::system
   A --> P{"Policy matched?"}
   P -- No --> N["No SLA targets"]:::system --> X([End])
   P -- Yes --> B["Response and resolution<br/>due times stored<br/>(calendar or business hours)"]:::system

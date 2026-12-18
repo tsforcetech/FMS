@@ -56,9 +56,9 @@ const en = {
   search: 'Search tasks',
   priority: 'Priority',
   anyPriority: 'Any priority',
-  site: 'Site',
-  allSites: 'All my sites',
-  location: 'Location',
+  site: 'Business Center',
+  allSites: 'All my business centers',
+  location: 'Area',
   asset: 'Asset',
   due: 'Due',
   scheduled: 'Scheduled',
@@ -131,7 +131,7 @@ const en = {
   company: 'Company',
   role: 'Role',
   employeeId: 'Employee ID',
-  sites: 'Sites',
+  sites: 'Business Centers',
   offline:
     'You are offline. Your answers stay on this screen; save when the connection returns.',
   retry: 'Try again',
@@ -160,11 +160,11 @@ const en = {
     'Check-in/check-out and location attendance are planned for the mobile app and are not active.',
   scan: 'Scan',
   scanQr: 'Scan QR code',
-  scanHelp: 'Point the camera at the QR label on the asset or location.',
+  scanHelp: 'Point the camera at the QR label on the asset or area.',
   enterCode: 'Or type the code',
   invalidCode: 'This is not a FacilityOS code.',
   unknownCode: 'This code does not match any record you can access.',
-  notAuthorizedCode: 'You are not authorized for this asset or location.',
+  notAuthorizedCode: 'You are not authorized for this asset or area.',
   myOpenTasksHere: 'My open tasks here',
   verifyForTask: 'Verify for task',
   verified: 'Verified',
@@ -207,6 +207,10 @@ const en = {
 export type Key = keyof typeof en;
 type Dict = Partial<Record<Key, string>>;
 const ml: Dict = {
+  location: 'ഏരിയ',
+  site: 'ബിസിനസ് സെന്റർ',
+  allSites: 'എന്റെ എല്ലാ ബിസിനസ് സെന്ററുകളും',
+  sites: 'ബിസിനസ് സെന്ററുകൾ',
   help: 'സഹായം',
   scan: 'സ്കാൻ',
   issues: 'പ്രശ്നങ്ങൾ',
@@ -260,6 +264,10 @@ const ml: Dict = {
   myShift: 'എന്റെ ഷിഫ്റ്റ്',
 };
 const hi: Dict = {
+  location: 'क्षेत्र',
+  site: 'बिज़नेस सेंटर',
+  allSites: 'मेरे सभी बिज़नेस सेंटर',
+  sites: 'बिज़नेस सेंटर',
   help: 'सहायता',
   scan: 'स्कैन',
   issues: 'समस्याएँ',
@@ -313,6 +321,10 @@ const hi: Dict = {
   myShift: 'मेरी शिफ़्ट',
 };
 const ar: Dict = {
+  location: 'المنطقة',
+  site: 'مركز الأعمال',
+  allSites: 'كل مراكز الأعمال الخاصة بي',
+  sites: 'مراكز الأعمال',
   help: 'مساعدة',
   scan: 'مسح',
   issues: 'المشكلات',

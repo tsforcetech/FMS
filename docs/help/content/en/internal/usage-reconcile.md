@@ -9,7 +9,7 @@ roles: [platform]
 version: '0.8'
 reviewed: '2026-11-15'
 owner: Platform Operations
-description: Recount each company's active sites, employees, assets, recurring schedules and staff logins and write the plan usage counters.
+description: Recount each company's active business centers, employees, assets, recurring schedules and staff logins and write the plan usage counters.
 routes: []
 screenshots: [phase8-08-platform-company.png]
 prerequisites:
@@ -43,7 +43,7 @@ keywords:
 Creating a quota-limited record in the apps bumps `companies/{company}/usage/counters` in the same
 transaction, and the security rules check the plan limit there. Archiving does **not** lower the
 counter. `scripts/usage-reconcile.ts` recounts **active** records (excluding statuses _archived_,
-_revoked_, _resigned_ and _terminated_) for sites, employees, assets, recurring schedules and staff
+_revoked_, _resigned_ and _terminated_) for business centers, employees, assets, recurring schedules and staff
 links, and writes the counters. It is a **dry run unless `--apply`** is given.
 
 > **Note:** Automatic reconciliation needs a trusted scheduled backend, which the Spark plan does not

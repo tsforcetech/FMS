@@ -49,8 +49,8 @@ For security, staff can never pick or claim an employee record themselves.
 
 ## Resolution
 
-1. In **Administration → Staff access**, link the login to the correct employee, choose the sites
-   (or all sites) and whether the person is a supervisor.
+1. In **Administration → Staff access**, link the login to the correct employee, choose the business centers
+   (or all business centers) and whether the person is a supervisor.
 2. Make sure the employee record is active.
 3. The staff member signs out and signs in again.
 

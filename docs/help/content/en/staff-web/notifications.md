@@ -41,7 +41,7 @@ _Rework required_ or _Work order assigned_. **Profile** shows your details and s
 1. Select **Alerts** in the bottom bar. New alerts are highlighted. Select one to open the task or
    work order.
 2. Select **Mark all read** to clear the badge. With nothing new you see _You are all caught up_.
-3. Select **Profile** to see your **Employee ID**, company, sites, **My shift**, **Working days**
+3. Select **Profile** to see your **Employee ID**, company, business centers, **My shift**, **Working days**
    and upcoming **Leave**.
 4. Under **Notifications** switch alert types on or off and save.
 5. Under **Language** choose your language (see [Change language](article:mobile.language)).

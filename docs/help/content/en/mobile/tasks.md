@@ -49,7 +49,7 @@ can keep working without a connection.
 3. Answer each step and select **Next**. For questions that need evidence, an **Evidence** card
    appears:
    - **Take photo** (**Before** / **After**) — see [Photos](article:mobile.photos).
-   - **Scan QR code** — scan the label on the asset or location; see [QR scanning](article:mobile.qr).
+   - **Scan QR code** — scan the label on the asset or area; see [QR scanning](article:mobile.qr).
    - **Capture location** — records GPS once; see [GPS](article:mobile.gps).
 4. Select **Review answers**, then **Submit for approval** or **Mark as completed**.
 

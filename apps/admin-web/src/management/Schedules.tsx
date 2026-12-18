@@ -80,7 +80,7 @@ const poolLabels: Record<string, string> = {
   designation: 'Designation',
   team: 'Team',
   shift: 'Shift',
-  site: 'Site staff',
+  site: 'Business Center staff',
 };
 const poolKind = {
   department: 'departments',
@@ -571,11 +571,11 @@ export function ScheduleEditor({
           <span className="num">2</span>Where
         </h3>
         <div className="form-grid">
-          <Field label="Site" required>
+          <Field label="Business Center" required>
             <Picker
               context={context}
               kind="sites"
-              label="Site"
+              label="Business Center"
               value={v.siteId}
               disabled={!!existing}
               onChange={(x) =>
@@ -583,11 +583,11 @@ export function ScheduleEditor({
               }
             />
           </Field>
-          <Field label="Location">
+          <Field label="Area">
             <Picker
               context={context}
               kind="locations"
-              label="Location"
+              label="Area"
               value={v.locationId}
               disabled={!v.siteId}
               filter={{ key: 'siteId', value: v.siteId }}
@@ -802,7 +802,9 @@ export function ScheduleEditor({
                   kind={poolKind[a.pool]}
                   label={poolLabels[a.pool]}
                   value={a.refId}
-                  placeholder={a.pool === 'site' ? 'Schedule site' : undefined}
+                  placeholder={
+                    a.pool === 'site' ? 'Schedule business center' : undefined
+                  }
                   onChange={(x) => setA({ refId: x })}
                 />
               </Field>
@@ -834,7 +836,7 @@ export function ScheduleEditor({
                 checked={a.siteOnly}
                 onChange={(e) => setA({ siteOnly: e.target.checked })}
               />
-              Only employees assigned to this site
+              Only employees assigned to this business center
             </label>
           )}
         </div>
@@ -1043,7 +1045,7 @@ function ScheduleList({
               <tr>
                 <th>Schedule</th>
                 <th>Repeats</th>
-                <th>Site</th>
+                <th>Business Center</th>
                 <th>Assignment</th>
                 <th>Last run</th>
                 <th>Status</th>
@@ -1333,7 +1335,7 @@ function ScheduleDetail({
             {s.startDate} → {s.endDate || 'no end'}
           </Fact>
           <Fact label="Holidays">{holidayLabels[s.holidayPolicy]}</Fact>
-          <Fact label="Site">
+          <Fact label="Business Center">
             <Name context={context} kind="sites" id={s.siteId} />
           </Fact>
           {s.assetId && (

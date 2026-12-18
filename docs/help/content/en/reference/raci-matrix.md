@@ -83,10 +83,10 @@ publish:
 
 > **Warning:** These letters document **who should** do and own the work. They do **not** grant or
 > restrict access. What a person can actually do is decided by their **role** and their login's
-> **site scope**:
+> **business center scope**:
 >
 > - Only **owners and admins** can use the admin app.
-> - **Approvals** in the Staff/mobile app are available to supervisors, site managers, department
+> - **Approvals** in the Staff/mobile app are available to supervisors, business center managers, department
 >   supervisors, admins and owners — whether or not they are named _Accountable_.
 > - Tasks are assigned by the schedule's assignment rule or by hand, not by the R letter.
 
@@ -98,13 +98,13 @@ publish:
 
 This is a starting point for a typical facility management company. Adapt it to your contracts and
 record it on your templates. Columns: **Own** = Company owner, **Adm** = Company admin, **FM/SM** =
-Facility / site manager, **Sup** = Department supervisor or team leader, **Tech** = Technician,
+Facility / business center manager, **Sup** = Department supervisor or team leader, **Tech** = Technician,
 **Staff** = Housekeeping / security staff, **Cust** = Customer, **Sharaco** = Sharaco platform team.
 
 | Activity                                   | Own | Adm | FM/SM | Sup | Tech | Staff | Cust | Sharaco |
 | ------------------------------------------ | --- | --- | ----- | --- | ---- | ----- | ---- | ------- |
 | Company setup                              | A   | R   | C     | –   | –    | –     | –    | C       |
-| Site setup                                 | A   | R   | C     | I   | –    | –     | I    | –       |
+| Business Center setup                      | A   | R   | C     | I   | –    | –     | I    | –       |
 | Employee provisioning (invite, link login) | A   | R   | C     | C   | –    | I     | –    | –       |
 | Task template approval (publish)           | I   | A/R | C     | C   | C    | –     | –    | –       |
 | Task assignment                            | I   | A   | R     | R   | I    | I     | –    | –       |
@@ -118,19 +118,19 @@ Facility / site manager, **Sup** = Department supervisor or team leader, **Tech*
 
 ## What the system enforces for each activity
 
-| Activity                  | Who can do it in FacilityOS today                                                                    |
-| ------------------------- | ---------------------------------------------------------------------------------------------------- |
-| Company setup, site setup | Owner, admin (admin app)                                                                             |
-| Employee provisioning     | Owner, admin (owners alone invite admins); operators via trusted scripts                             |
-| Template publish          | Owner, admin                                                                                         |
-| Task assignment           | Owner, admin; automatic by schedules                                                                 |
-| Daily inspection          | The assigned, linked employee (Staff/mobile app)                                                     |
-| Supervisor approval       | Supervisor, site manager, department supervisor (Staff/mobile, for their linked sites), owner, admin |
-| Work order                | Owner/admin create, assign, verify, close; assigned employees start, update, resolve                 |
-| Escalation                | Owner, admin                                                                                         |
-| Customer request          | Customer raises and confirms; owner/admin handle; assigned staff work it                             |
-| Inventory issue           | Owner, admin post stock transactions                                                                 |
-| Subscription              | Sharaco billing/owner platform roles only; the company sees **Plan & usage**                         |
+| Activity                             | Who can do it in FacilityOS today                                                                                          |
+| ------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- |
+| Company setup, business center setup | Owner, admin (admin app)                                                                                                   |
+| Employee provisioning                | Owner, admin (owners alone invite admins); operators via trusted scripts                                                   |
+| Template publish                     | Owner, admin                                                                                                               |
+| Task assignment                      | Owner, admin; automatic by schedules                                                                                       |
+| Daily inspection                     | The assigned, linked employee (Staff/mobile app)                                                                           |
+| Supervisor approval                  | Supervisor, business center manager, department supervisor (Staff/mobile, for their linked business centers), owner, admin |
+| Work order                           | Owner/admin create, assign, verify, close; assigned employees start, update, resolve                                       |
+| Escalation                           | Owner, admin                                                                                                               |
+| Customer request                     | Customer raises and confirms; owner/admin handle; assigned staff work it                                                   |
+| Inventory issue                      | Owner, admin post stock transactions                                                                                       |
+| Subscription                         | Sharaco billing/owner platform roles only; the company sees **Plan & usage**                                               |
 
 ## FAQs
 

@@ -42,7 +42,7 @@ assignments** and on the dashboard.
 
 ## Likely cause
 
-- **No employees match the assignment rule:** the pool (department, designation, team, shift, site or
+- **No employees match the assignment rule:** the pool (department, designation, team, shift, business center or
   selected people) is empty.
 - **No eligible employee:** people match, but on that day all are inactive, on approved leave, or
   without a shift covering that weekday.

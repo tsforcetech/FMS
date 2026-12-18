@@ -32,7 +32,7 @@ keywords: [first day, how to start, Start task, Mark as completed, My Day]
 
 1. Open the FacilityOS Staff app and sign in with the email and password your supervisor gave you.
 2. On **Home** (My Day) find today's tasks, ordered by due time.
-3. Tap a task to open it. Read **Instructions**, **Location** and **Due**.
+3. Tap a task to open it. Read **Instructions**, **Area** and **Due**.
 4. Tap **Start task** when you begin the work.
 5. Tap **Open checklist** and answer each question (see
    [Your first checklist](article:train.first-checklist)).

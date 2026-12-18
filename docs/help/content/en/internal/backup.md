@@ -15,7 +15,7 @@ screenshots: [admin-backup.png]
 prerequisites:
   - Operator Application Default Credentials for the project
   - Node.js and repository dependencies (npm ci)
-  - An encrypted location for backup files
+  - An encrypted area for backup files
 permissions:
   - Sharaco operator with project credentials
 related: [setup.backup, ops.release, platform.audit]

@@ -43,7 +43,7 @@ keywords:
 
 FacilityOS is released from the `main` branch. Firestore rules and indexes are deployed by an
 operator; the web apps (admin `/FMS/`, staff `/FMS/staff/`, customer `/FMS/customer/`, platform
-`/FMS/platform/`) are built and published by the **Publish admin test site** workflow on every push
+`/FMS/platform/`) are built and published by the **Publish admin test business center** workflow on every push
 to `main`; the Android debug app is built by the **Android app** workflow.
 
 > **Warning:** Nothing is merged, deployed or published without explicit authorisation. Paid
@@ -83,7 +83,7 @@ to `main`; the Android debug app is built by the **Android app** workflow.
    ```
 
 2. Confirm the live ruleset matches `firebase/firestore.rules` and that indexes are READY.
-3. Merge to `main` (fast-forward). Watch the **FacilityOS checks**, **Publish admin test site** and
+3. Merge to `main` (fast-forward). Watch the **FacilityOS checks**, **Publish admin test business center** and
    **Android app** workflows until they succeed.
 
 ## 3. After the release

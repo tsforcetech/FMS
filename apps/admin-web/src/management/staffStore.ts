@@ -46,7 +46,7 @@ export const supervisorRoles = [
 export const staffRoleLabels: Record<string, string> = {
   owner: 'Company owner',
   admin: 'Company admin',
-  site_manager: 'Site / facility manager',
+  site_manager: 'Business Center / facility manager',
   department_manager: 'Department supervisor',
   supervisor: 'Supervisor / team leader',
   technician: 'Technician',
@@ -93,9 +93,13 @@ export async function linkStaff(
     throw new UserError('Choose a login account.');
   if (!input.employeeId) throw new UserError('Choose the employee.');
   if (!input.allSites && !input.siteIds.length)
-    throw new UserError('Choose at least one site, or allow all sites.');
+    throw new UserError(
+      'Choose at least one business center, or allow all business centers.',
+    );
   if (input.siteIds.length > 10)
-    throw new UserError('Choose at most 10 sites, or allow all sites.');
+    throw new UserError(
+      'Choose at most 10 business centers, or allow all business centers.',
+    );
   await runTransaction(db, async (tx) => {
     const [m, e, existing, claim] = await Promise.all([
       tx.get(ref(db, c, 'members', uid)),
@@ -185,7 +189,7 @@ export async function updateStaffScope(
     const siteIds = allSites ? [] : (patch.siteIds ?? l.siteIds).slice(0, 10);
     if ((patch.status ?? l.status) === 'active' && !allSites && !siteIds.length)
       throw new UserError(
-        'Keep at least one site, or revoke the access instead.',
+        'Keep at least one business center, or revoke the access instead.',
       );
     tx.update(s.ref, {
       siteIds,

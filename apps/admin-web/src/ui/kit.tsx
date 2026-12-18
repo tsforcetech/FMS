@@ -34,7 +34,10 @@ const special: Record<string, string> = {
 export function humanize(v: string) {
   if (!v) return '';
   if (special[v]) return special[v];
-  const s = v.replaceAll('_', ' ');
+  const s = v
+    .replaceAll('_', ' ')
+    .replace(/\bsites\b/g, 'business centers')
+    .replace(/\bsite\b/g, 'business center');
   return s.charAt(0).toUpperCase() + s.slice(1);
 }
 export type Tone = 'green' | 'amber' | 'red' | 'blue' | 'violet' | 'gray';

@@ -40,7 +40,7 @@ keywords:
 2. The **Report a problem** form opens.
 3. Under **Problem type** tap **HVAC** (other choices include _Electrical_, _Plumbing_, _Cleaning_,
    _Security_ and _Other_).
-4. Choose the **Site**, **Location** and, if you know it, the **Asset** (the AC unit).
+4. Choose the **Business Center**, **Area** and, if you know it, the **Asset** (the AC unit).
 5. Set **How serious?** — _Needs attention_ or _Urgent / unsafe_ (water near electrics is urgent).
 6. Describe it in **What is the problem?** — for example "Room 204 AC blowing warm air, dripping".
 7. Tick **Also request a repair (work order)** so maintenance gets a job straight away.

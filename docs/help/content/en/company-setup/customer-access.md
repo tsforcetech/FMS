@@ -94,13 +94,13 @@ portal, they see only those places:
 | _Choose a customer login._ / _Choose the client._                                                                                      | A required choice is empty.                      | Select both.                                                 |
 | _This login is not a customer membership. Customer logins are provisioned separately; staff and admins cannot be linked as customers._ | The login has a staff or admin role.             | Invite the customer with the role _Customer_.                |
 | _Choose an active client._                                                                                                             | The client is archived.                          | Choose an active client.                                     |
-| _This client has no allocations to show. Allocate a site or space to one of its contracts first._                                      | No allocations exist for the client's contracts. | Create a [contract allocation](article:clients.allocations). |
+| _This client has no allocations to show. Allocate a business center or space to one of its contracts first._                           | No allocations exist for the client's contracts. | Create a [contract allocation](article:clients.allocations). |
 | _Choose at most 10 allocations, or leave empty for all of the client’s allocations._                                                   | More than ten places were ticked.                | Untick some, or untick all to allow every allocation.        |
 | _This login is linked to another client. Revoke it and provision a new login for the other client._                                    | One login can serve only one client.             | Use a separate login for each client.                        |
 
 ## Troubleshooting
 
-- **The form shows _This client has no contract allocations yet._**: allocate a site or space to
+- **The form shows _This client has no contract allocations yet._**: allocate a business center or space to
   one of the client's contracts first.
 - **A customer still sees an old place:** places come from allocations. Remove the allocation from
   the link, or close the allocation.

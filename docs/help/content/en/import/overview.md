@@ -9,10 +9,10 @@ roles: [owner, admin]
 version: '0.8'
 reviewed: '2026-11-15'
 owner: Data & Imports
-description: Load sites, locations, employees, assets, materials and other master data from a spreadsheet, with a full preview before anything is saved.
+description: Load business centers, areas, employees, assets, materials and other master data from a spreadsheet, with a full preview before anything is saved.
 routes: [/import]
 prerequisites:
-  - Records that the file refers to by code (for example the site of a location) already exist
+  - Records that the file refers to by code (for example the business center of an area) already exist
   - Your plan includes Bulk import and the subscription is not read-only
 permissions:
   - Company owner or admin
@@ -49,7 +49,7 @@ keywords:
 The **Import Center** (**Administration → Import data**) loads master data from an Excel (.xlsx)
 or CSV file. Nothing is saved until you have reviewed a full preview and confirmed.
 
-You can import: **Clients**, **Sites**, **Locations** (buildings, floors, rooms), **Facility
+You can import: **Clients**, **Business Centers**, **Areas** (buildings, floors, rooms), **Facility
 types**, **Facilities**, **Departments**, **Designations**, **Employees**, **Teams**, **Asset
 categories**, **Assets** (including furniture and equipment), **Suppliers**, **Material
 categories**, **Materials**, **Stores**, **Task categories** and **Opening stock**.
@@ -104,7 +104,7 @@ given as codes and must exist already.
 | _Upload an Excel (.xlsx) or CSV (.csv) file. Old .xls files are not supported._ | Wrong file type                            | Save as .xlsx or CSV                        |
 | _The file is larger than 5 MB._ / _Import at most 2,000 rows per file._         | File too big                               | Split the file                              |
 | _Missing column: …_                                                             | A required column is not mapped            | Map it, or add it to the file               |
-| _Site (code): no site with code "…"_                                            | The referenced record does not exist       | Create or import it first                   |
+| _Site (code): no business center with code "…"_                                 | The referenced record does not exist       | Create or import it first                   |
 | _Code … appears earlier in this file_                                           | The same code twice                        | Keep one row                                |
 | _…: formulas are not accepted — paste values only_                              | A cell contains a formula                  | Copy and _Paste values_ in Excel            |
 | _Your plan allows …_                                                            | A plan limit was reached during the import | See [Plan & usage](article:saas.plan-usage) |

@@ -66,7 +66,7 @@ manually, from a [reported issue](article:cases.reported-issues), from a
 1. Open **Maintenance → Work orders** and select **New work order**.
 2. Enter the **Title** and **Description**, choose **Priority**, **Severity**, **Problem category**
    (for example _HVAC_, _Electrical_, _Plumbing_) and **Reported by**.
-3. Under **Where**, choose the **Site** (required) and optionally the **Location**, **Facility**,
+3. Under **Where**, choose the **Business Center** (required) and optionally the **Area**, **Facility**,
    **Asset** and **Department**, and a **Planned date**.
 4. Select **Create**. The toast _Work order created._ confirms it.
 
@@ -116,15 +116,15 @@ stay searchable and appear in [Asset maintenance history](article:maintenance.as
 
 ## Common errors
 
-| Message                                                          | Why                                                 | What to do             |
-| ---------------------------------------------------------------- | --------------------------------------------------- | ---------------------- |
-| _Enter a title._                                                 | Title missing.                                      | Add a short title.     |
-| _Choose a site._ / _Choose an active site._                      | No or inactive site.                                | Choose an active site. |
-| _Enter a reason or resolution note._                             | Hold, resolve, reopen, update and cancel need text. | Type the note.         |
-| _Choose at least one employee._                                  | **Assign** without people.                          | Select employees.      |
-| _Choose a material and a store._                                 | Material issue form incomplete.                     | Choose both.           |
-| _Enter a quantity greater than zero._                            | Quantity is zero or empty.                          | Enter the quantity.    |
-| _This record was updated by someone else. Reload and try again._ | Concurrent change.                                  | Reload and repeat.     |
+| Message                                                           | Why                                                 | What to do                        |
+| ----------------------------------------------------------------- | --------------------------------------------------- | --------------------------------- |
+| _Enter a title._                                                  | Title missing.                                      | Add a short title.                |
+| _Choose a business center._ / _Choose an active business center._ | No or inactive business center.                     | Choose an active business center. |
+| _Enter a reason or resolution note._                              | Hold, resolve, reopen, update and cancel need text. | Type the note.                    |
+| _Choose at least one employee._                                   | **Assign** without people.                          | Select employees.                 |
+| _Choose a material and a store._                                  | Material issue form incomplete.                     | Choose both.                      |
+| _Enter a quantity greater than zero._                             | Quantity is zero or empty.                          | Enter the quantity.               |
+| _This record was updated by someone else. Reload and try again._  | Concurrent change.                                  | Reload and repeat.                |
 
 ## Troubleshooting
 

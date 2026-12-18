@@ -71,7 +71,7 @@ You can show an auditor or client the complete service record of the asset.
 
 ## Troubleshooting
 
-- Only tasks and work orders that **name the asset** appear. Work recorded against the location only is
+- Only tasks and work orders that **name the asset** appear. Work recorded against the area only is
   not linked to the asset.
 - For counts and costs per asset use **Reports & analytics → Asset performance** (see
   [Maintenance reports](article:reports.maintenance)).

@@ -30,7 +30,7 @@ keywords:
 ---
 
 1. Tap **More → My work orders** and open the job.
-2. Read the description, location, asset and resolution due time.
+2. Read the description, area, asset and resolution due time.
 3. Tap **Start work** when you arrive.
 4. Tap **Add update** to record what you found or did (for example "Replaced capacitor").
 5. Waiting for parts? Tap **Put on hold** with a note, then **Resume** later.

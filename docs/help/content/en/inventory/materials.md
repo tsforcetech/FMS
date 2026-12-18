@@ -9,10 +9,10 @@ roles: [owner, admin]
 version: '0.8'
 reviewed: '2026-11-15'
 owner: Inventory
-description: Create material categories, materials with an exact unit of measure and reorder level, suppliers, and the stores that hold stock at each site.
+description: Create material categories, materials with an exact unit of measure and reorder level, suppliers, and the stores that hold stock at each business center.
 routes: [/materials, /material-categories, /suppliers, /stores]
 prerequisites:
-  - A site (and location) for each store
+  - A business center (and area) for each store
 permissions:
   - Company owner or admin
 screenshots:
@@ -54,7 +54,7 @@ keywords:
 ---
 
 **Materials** are consumables you count — cleaning chemicals, filters, bulbs, paper. Stock is held
-in **stores** at a site and changes only through posted
+in **stores** at a business center and changes only through posted
 [stock transactions](article:inventory.movements). This article covers the master data you need
 first.
 
@@ -68,7 +68,7 @@ first.
   quantities stay exact. Available units: Each, Box, Pack, Carton, Pair, Set, Roll, Bottle and Gram
   (whole numbers only); Kilogram and Litre (up to 3 decimals); Millilitre (whole numbers); Metre and
   Square metre (up to 2 decimals).
-- Each store belongs to one site, which cannot change later.
+- Each store belongs to one business center, which cannot change later.
 
 ## Steps
 
@@ -84,7 +84,7 @@ first.
    (_Balances at or below this level are flagged for reorder._), the **Preferred supplier** and a
    **Description**. Select **Save material**.
 4. **Stores:** open **Stores** and select **Add store**. Enter the **Code** and **Name**, choose
-   the **Site**, optionally the **Location** and **Store keeper**, and save.
+   the **Business Center**, optionally the **Area** and **Store keeper**, and save.
 5. Record the opening stock of each material in each store — see
    [Stock transactions](article:inventory.movements), or import it with
    [Opening stock import](article:import.opening-stock).
@@ -105,7 +105,7 @@ first.
 | Message                                                                      | Why                                                       | What to do                                                           |
 | ---------------------------------------------------------------------------- | --------------------------------------------------------- | -------------------------------------------------------------------- |
 | _Unit of measure cannot change after creation. Create a new record instead._ | You changed the unit of a saved material.                 | Create a new material with the correct unit and archive the old one. |
-| _Site cannot change after creation. Create a new record instead._            | You changed the site of a saved store.                    | Create a new store at the other site.                                |
+| _Site cannot change after creation. Create a new record instead._            | You changed the business center of a saved store.         | Create a new store at the other business center.                     |
 | _This code is already reserved. Choose another code._                        | The code is already used.                                 | Choose another code.                                                 |
 | _Archive or reassign active linked records first._                           | A category or supplier is still used by active materials. | Change or archive those materials first.                             |
 

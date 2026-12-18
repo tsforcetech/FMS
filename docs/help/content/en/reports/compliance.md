@@ -46,7 +46,7 @@ expiry dates.
 ## Steps
 
 1. Open **Reports & analytics → Compliance & inspections** and select **Add record**.
-2. Enter the **Title**, choose the **Category** and **Site**, and optionally the **Asset (optional)**.
+2. Enter the **Title**, choose the **Category** and **Business Center**, and optionally the **Asset (optional)**.
 3. Fill in **Issuer / inspector**, **Certificate / report no.**, **Issued** and **Expires**.
 4. Enter the **Evidence reference** (document location, link or certificate number). Do not paste
    personal data or passwords.
@@ -70,13 +70,13 @@ sorted by expiry date so the next renewals come first.
 
 ## Common errors
 
-| Message                                         | Why               | What to do             |
-| ----------------------------------------------- | ----------------- | ---------------------- |
-| _Enter a title._                                | Title missing.    | Add a title.           |
-| _Choose a category._                            | Category missing. | Choose one.            |
-| _Choose the site._                              | Site missing.     | Choose the site.       |
-| _The expiry date must be after the issue date._ | Dates reversed.   | Correct the dates.     |
-| _No compliance records yet_                     | Nothing recorded. | Select **Add record**. |
+| Message                                         | Why                      | What to do                  |
+| ----------------------------------------------- | ------------------------ | --------------------------- |
+| _Enter a title._                                | Title missing.           | Add a title.                |
+| _Choose a category._                            | Category missing.        | Choose one.                 |
+| _Choose the business center._                   | Business Center missing. | Choose the business center. |
+| _The expiry date must be after the issue date._ | Dates reversed.          | Correct the dates.          |
+| _No compliance records yet_                     | Nothing recorded.        | Select **Add record**.      |
 
 ## Troubleshooting
 

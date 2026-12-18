@@ -52,7 +52,7 @@ maintenance team._
 3. Choose **How serious?**: _Needs attention_ or _Urgent / unsafe_.
 4. Describe it under **What is the problem?**.
 5. From a task, the **Related task** is filled in. Tick **Also request a repair (work order)** if
-   it needs a repair. Without a task, choose the site and, if you know it, the location or asset.
+   it needs a repair. Without a task, choose the business center and, if you know it, the area or asset.
 6. Select **Send report**.
 
 ![The Report a problem form](screens/phase5-08-report-issue.png)
@@ -67,7 +67,7 @@ under **My reported problems**.
 
 ![Confirmation with the reference number](screens/phase5-09-issue-confirmation.png)
 
-> **Warning:** For danger to people (fire, electric shock, flooding) follow your site emergency
+> **Warning:** For danger to people (fire, electric shock, flooding) follow your business center emergency
 > procedure first, then report.
 
 > **Note:** In the mobile app a report made from a task can be sent offline; it shows _Saved on this
@@ -76,10 +76,10 @@ under **My reported problems**.
 
 ## Common errors
 
-| Message                                                      | Why                           | What to do                    |
-| ------------------------------------------------------------ | ----------------------------- | ----------------------------- |
-| _Problem type_ / _What is the problem?_ / _Site_ highlighted | The field is required.        | Fill it in and send again.    |
-| _You do not have permission for this. Ask your supervisor._  | The site is not one of yours. | Report it to your supervisor. |
+| Message                                                      | Why                                      | What to do                    |
+| ------------------------------------------------------------ | ---------------------------------------- | ----------------------------- |
+| _Problem type_ / _What is the problem?_ / _Site_ highlighted | The field is required.                   | Fill it in and send again.    |
+| _You do not have permission for this. Ask your supervisor._  | The business center is not one of yours. | Report it to your supervisor. |
 
 ## Troubleshooting
 

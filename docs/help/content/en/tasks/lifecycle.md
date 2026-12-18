@@ -77,21 +77,21 @@ _Completed_, _Rejected_ and _Cancelled_ are **final**: nothing can change them.
 
 ## Actions
 
-| Action (timeline label)             | From                                                    | To                                                           | Who                                                   |
-| ----------------------------------- | ------------------------------------------------------- | ------------------------------------------------------------ | ----------------------------------------------------- |
-| Assign (_Assigned_)                 | Pending, Assigned, Paused                               | Assigned                                                     | Owner, admin, or a supervisor role in the task's site |
-| Start (_Started_)                   | Assigned                                                | In progress                                                  | An assignee (or owner/admin)                          |
-| Pause (_Paused_)                    | In progress                                             | Paused                                                       | An assignee (or owner/admin)                          |
-| Resume (_Resumed_)                  | Paused                                                  | In progress                                                  | An assignee (or owner/admin)                          |
-| Submit (_Submitted_)                | In progress                                             | Awaiting approval, or Completed when no approval is required | An assignee (or owner/admin)                          |
-| Approve (_Approved_)                | Awaiting approval                                       | Completed                                                    | A reviewer who did **not** submit the work            |
-| Request rework (_Rework requested_) | Awaiting approval                                       | Rework required                                              | A reviewer, with a reason                             |
-| Reject (_Rejected_)                 | Awaiting approval                                       | Rejected                                                     | A reviewer, with a reason                             |
-| Start rework (_Rework started_)     | Rework required                                         | In progress                                                  | An assignee (or owner/admin)                          |
-| Cancel (_Cancelled_)                | Pending, Assigned, In progress, Paused, Rework required | Cancelled                                                    | Owner or admin, with a reason                         |
+| Action (timeline label)             | From                                                    | To                                                           | Who                                                              |
+| ----------------------------------- | ------------------------------------------------------- | ------------------------------------------------------------ | ---------------------------------------------------------------- |
+| Assign (_Assigned_)                 | Pending, Assigned, Paused                               | Assigned                                                     | Owner, admin, or a supervisor role in the task's business center |
+| Start (_Started_)                   | Assigned                                                | In progress                                                  | An assignee (or owner/admin)                                     |
+| Pause (_Paused_)                    | In progress                                             | Paused                                                       | An assignee (or owner/admin)                                     |
+| Resume (_Resumed_)                  | Paused                                                  | In progress                                                  | An assignee (or owner/admin)                                     |
+| Submit (_Submitted_)                | In progress                                             | Awaiting approval, or Completed when no approval is required | An assignee (or owner/admin)                                     |
+| Approve (_Approved_)                | Awaiting approval                                       | Completed                                                    | A reviewer who did **not** submit the work                       |
+| Request rework (_Rework requested_) | Awaiting approval                                       | Rework required                                              | A reviewer, with a reason                                        |
+| Reject (_Rejected_)                 | Awaiting approval                                       | Rejected                                                     | A reviewer, with a reason                                        |
+| Start rework (_Rework started_)     | Rework required                                         | In progress                                                  | An assignee (or owner/admin)                                     |
+| Cancel (_Cancelled_)                | Pending, Assigned, In progress, Paused, Rework required | Cancelled                                                    | Owner or admin, with a reason                                    |
 
 Supervisor roles are _supervisor_, _site manager_ and _department manager_; they act only on tasks in
-the sites they are assigned to. A task can also be **rescheduled** (_Rescheduled_) while it is
+the business centers they are assigned to. A task can also be **rescheduled** (_Rescheduled_) while it is
 _Pending_, _Assigned_, _Paused_ or _Rework required_.
 
 ![A completed task on its second attempt, with the timeline and reviews tabs](screens/phase4-task-desktop.png)

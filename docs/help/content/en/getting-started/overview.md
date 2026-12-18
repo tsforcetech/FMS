@@ -75,9 +75,9 @@ Use this overview to find the right app and the right part of the Help Center.
 
 2. **Learn the building blocks.** Almost everything in the admin app is a record with a
    permanent **Code**, a **Status** and a history:
-   - _Property_: **Sites** → **Locations** (building, floor, zone, room…) → **Facilities**.
+   - _Property_: **Business Centers** → **Areas** (building, floor, zone, room…) → **Facilities**.
    - _Clients & contracts_: **Clients**, **Contracts** and **Contract allocations**, which connect a
-     contract to a site or a space. Sites never need a client.
+     contract to a business center or a space. Business Centers never need a client.
    - _People & teams_: **Employees**, **Departments**, **Designations**, **Teams**, **Shifts** and
      **Leave & holidays**.
    - _Assets_ and _Materials & inventory_: the asset register with QR labels and transfers, and a
@@ -115,7 +115,7 @@ _My Day_:
 ## Troubleshooting
 
 - **I can sign in but see no tasks:** staff logins must be linked to an employee record with
-  sites before work appears. An administrator does this in
+  business centers before work appears. An administrator does this in
   [Staff access](article:setup.staff-access).
 - **A menu item I expected is missing:** the admin app shows the same menu to every owner and
   admin. If a page says _Module pending activation_, that part of the system is not switched on

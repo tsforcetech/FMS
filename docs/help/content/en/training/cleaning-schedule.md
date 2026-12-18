@@ -37,7 +37,7 @@ keywords: [daily cleaning, recurring, rota, housekeeping schedule]
 1. Make sure the cleaning checklist is **published** (**Task management → Task templates**).
 2. Open **Task management → Recurring tasks** → **New recurring task**.
 3. Enter a **Schedule name** and choose the **Task template**.
-4. Choose the **Site** and the **Location** (for example _Ground floor lobby_).
+4. Choose the **Business Center** and the **Area** (for example _Ground floor lobby_).
 5. Under **Repeats** choose _Every day_; set **Start date**, **Start time** and **Duration (minutes)**.
 6. Choose the holiday rule, for example _Skip the occurrence_.
 7. Under **Assignment** choose _Round-robin rotation_ with **Pool** _Team_ (your housekeeping team).

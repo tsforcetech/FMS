@@ -58,7 +58,7 @@ and sent when you reconnect. Attendance, approvals and work orders need a connec
 Not yet. Photos are kept encrypted on your phone because cloud upload is not activated. See
 [Photos](article:mobile.photos).
 
-## Is the app tracking my location?
+## Is the app tracking my area?
 
 No. The app reads your location only when you press **Capture location**, **Check in** or **Check
 out**.

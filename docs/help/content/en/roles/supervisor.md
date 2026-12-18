@@ -53,7 +53,7 @@ Department-scoped rights shown on **Roles & permissions** are planned, not enfor
 ## What you can access
 
 - Your own tasks, checklists, work orders, calendar and history.
-- **More → Approvals** for submitted tasks on the sites linked to your login.
+- **More → Approvals** for submitted tasks on the business centers linked to your login.
 - **Report** problems; on mobile: QR, photos, GPS, attendance and offline work.
 
 ## Responsibilities
@@ -81,16 +81,16 @@ Department-scoped rights shown on **Roles & permissions** are planned, not enfor
 
 ## Escalation
 
-| Situation                                       | Action                                                         |
-| ----------------------------------------------- | -------------------------------------------------------------- |
-| Worker cannot complete (no access, no material) | Help; if blocked, report a problem and inform the site manager |
-| Unsafe condition                                | _Urgent / unsafe_ report, make safe, phone the site manager    |
-| Task never appears or is unassigned             | Ask the admin ([No tasks](article:ts.no-tasks))                |
-| Disagreement on standards                       | Site manager / facility manager                                |
+| Situation                                       | Action                                                                    |
+| ----------------------------------------------- | ------------------------------------------------------------------------- |
+| Worker cannot complete (no access, no material) | Help; if blocked, report a problem and inform the business center manager |
+| Unsafe condition                                | _Urgent / unsafe_ report, make safe, phone the business center manager    |
+| Task never appears or is unassigned             | Ask the admin ([No tasks](article:ts.no-tasks))                           |
+| Disagreement on standards                       | Business Center manager / facility manager                                |
 
 ## FAQs
 
 - **Do I approve because I am "Accountable" on the template?** No. RACI letters are business
   labels; approval rights come from your role ([RACI matrix](article:ref.raci-matrix)).
-- **Can I approve tasks from another department?** Approvals are filtered by site, not department.
+- **Can I approve tasks from another department?** Approvals are filtered by business center, not department.
   Agree with your manager which tasks you review.

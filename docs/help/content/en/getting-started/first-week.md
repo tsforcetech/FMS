@@ -51,7 +51,7 @@ the twelve steps of **Administration → Company setup**, grouped into five work
 
 ![The Administration → Company settings screen](screens/admin-company.png)
 
-![The Property → Sites screen](screens/admin-sites.png)
+![The Property → Business Centers screen](screens/admin-sites.png)
 
 ![The People & teams → Employees screen](screens/admin-employees.png)
 
@@ -60,7 +60,7 @@ the twelve steps of **Administration → Company setup**, grouped into five work
 ## Before you start
 
 - Sign in as the company owner (or an admin the owner invited).
-- Collect: the company time zone and contacts, your logo, the list of sites with their
+- Collect: the company time zone and contacts, your logo, the list of business centers with their
   buildings/floors/rooms, departments and job titles, employees, and the checklists you use
   today. Large lists can be imported from Excel (see [Bulk import](article:import.overview)).
 
@@ -69,9 +69,9 @@ the twelve steps of **Administration → Company setup**, grouped into five work
 1. **Day 1 — Company.** Open **Administration → Company setup**. Complete _Company information_
    ([Company settings](article:setup.company-settings)) and _Logo & preferences_
    ([Branding](article:setup.branding)).
-2. **Day 1 — Property.** Add the first site ([Create a site](article:sites.create)), then its
-   buildings, floors and rooms ([Locations](article:sites.locations)). Add clients, contracts and
-   allocations only if you serve clients at the site
+2. **Day 1 — Property.** Add the first business center ([Create a business center](article:sites.create)), then its
+   buildings, floors and rooms ([Areas](article:sites.locations)). Add clients, contracts and
+   allocations only if you serve clients at the business center
    ([Contract allocations](article:clients.allocations)).
 3. **Day 2 — People.** Create departments and designations
    ([Departments](article:people.departments)), then employees
@@ -84,7 +84,7 @@ the twelve steps of **Administration → Company setup**, grouped into five work
    drafts), adjust and publish them ([Publish a template](article:templates.publish)), then create
    recurring schedules ([Recurring tasks](article:scheduling.recurring)).
 6. **Day 5 — Staff access and go-live.** Invite staff
-   ([Invitations](article:setup.invitations)), link their logins to employees and sites
+   ([Invitations](article:setup.invitations)), link their logins to employees and business centers
    ([Staff access](article:setup.staff-access)), run the scheduler from
    **Administration → Scheduler monitor**, and check that tasks appear in _My Day_. Finally open
    _Review & activate_ and select **Mark setup complete**.
@@ -103,11 +103,11 @@ the twelve steps of **Administration → Company setup**, grouped into five work
 
 ## Common errors
 
-| Message                                                                                                                | Why                                                                            | What to do                                                                                                             |
-| ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
-| _Your plan allows N sites. Archive unused records or ask Sharaco to upgrade your plan. Existing data stays available._ | The plan limit was reached (the same message exists for employees and assets). | Archive unused records or ask Sharaco about a larger plan.                                                             |
-| _Choose a published template version._                                                                                 | You tried to schedule a template that is still a draft.                        | Publish the template first.                                                                                            |
-| No tasks appear on day 5                                                                                               | The scheduler has not run.                                                     | Select **Run scheduler now** on **Scheduler monitor**. See [Scheduler not activated](article:ts.scheduler-not-active). |
+| Message                                                                                                                           | Why                                                                            | What to do                                                                                                             |
+| --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
+| _Your plan allows N business centers. Archive unused records or ask Sharaco to upgrade your plan. Existing data stays available._ | The plan limit was reached (the same message exists for employees and assets). | Archive unused records or ask Sharaco about a larger plan.                                                             |
+| _Choose a published template version._                                                                                            | You tried to schedule a template that is still a draft.                        | Publish the template first.                                                                                            |
+| No tasks appear on day 5                                                                                                          | The scheduler has not run.                                                     | Select **Run scheduler now** on **Scheduler monitor**. See [Scheduler not activated](article:ts.scheduler-not-active). |
 
 ## Troubleshooting
 

@@ -144,36 +144,37 @@ try {
   checks.push('Login error, sign-in, dashboard and refresh persistence');
 
   // ---------------------------------------------------------- property
-  await nav('Sites');
-  await add('site');
+  await nav('Business Centers');
+  await add('business center');
   await basic('SITE001', 'Marina Campus');
   assert.equal(await drawer().getByLabel('Client', { exact: true }).count(), 0);
   await button('Mon').click();
   await button('Tue').click();
   await shoot('02-site-form');
-  await save('site');
+  await save('business center');
   checks.push('Site created with no client or contract field');
-  await nav('Locations');
-  await add('location');
+  await nav('Areas');
+  await add('area');
   await basic('LOC001', 'Tower A');
-  await pick('Site', 'Marina Campus');
-  await save('location');
-  await open('Tower A');
-  await button('Add child location').click();
+  await pick('Business Center', 'Marina Campus');
+  await save('area');
+  // A new area opens on its own page, with its Facilities section first.
+  await page.getByRole('heading', { level: 1, name: 'Tower A' }).waitFor();
+  await button('Add child area').click();
   await basic('LOC002', 'First floor');
-  await select('Location type', 'Floor');
-  await save('location');
-  await back('locations');
-  await nav('Facility types');
-  await add('facility type');
+  await select('Area type', 'Floor');
+  await save('area');
+  await back('areas');
+  await nav('Facility categories');
+  await add('facility category');
   await basic('POOL', 'Swimming pool');
-  await save('facility type');
+  await save('facility category');
   await nav('Facilities');
   await add('facility');
   await basic('FAC001', 'Main pool');
-  await pick('Site', 'Marina Campus');
-  await pick('Location', 'First floor');
-  await pick('Facility type', 'Swimming pool');
+  await pick('Business Center', 'Marina Campus');
+  await pick('Area', 'First floor');
+  await pick('Facility category', 'Swimming pool');
   await save('facility');
   await page
     .getByRole('button', { name: 'Edit Main pool', exact: true })
@@ -210,7 +211,7 @@ try {
   await pick('Contract', 'Annual services');
   await drawer().getByText('Client taken from the contract').waitFor();
   await drawer().getByText('Northstar Services').waitFor();
-  await pick('Site', 'Marina Campus');
+  await pick('Business Center', 'Marina Campus');
   await drawer().getByLabel('Start date').fill('2026-01-01');
   await drawer().getByLabel('End date').fill('2026-12-31');
   await save('allocation');
@@ -234,13 +235,13 @@ try {
   await drawer().getByLabel('Joining date').fill('2026-01-05');
   await pick('Department', 'Operations');
   await pick('Designation', 'Technician');
-  await pick('Primary site', 'Marina Campus');
+  await pick('Primary business center', 'Marina Campus');
   await shoot('03-employee-form');
   await save('employee');
   await nav('Shifts');
   await add('shift');
   await basic('NIGHT', 'Night shift');
-  await pick('Site', 'Marina Campus');
+  await pick('Business Center', 'Marina Campus');
   await drawer().getByLabel('Start time').fill('22:00');
   await drawer().getByLabel('End time').fill('06:00');
   await button('Sun').click();
@@ -286,8 +287,8 @@ try {
   await basic('AC-001', 'Chiller unit');
   await pick('Category', 'HVAC');
   await drawer().getByLabel('Serial number').fill('SN-77812');
-  await pick('Site', 'Marina Campus');
-  await pick('Location', 'Tower A');
+  await pick('Business Center', 'Marina Campus');
+  await pick('Area', 'Tower A');
   await drawer().getByLabel('Purchase cost').fill('12500.00');
   await save('asset');
   await nav('Furniture & fixtures');
@@ -296,14 +297,14 @@ try {
   await pick('Category', 'HVAC');
   await select('Tracking', 'batch');
   await drawer().getByLabel('Quantity').fill('40');
-  await pick('Site', 'Marina Campus');
-  await pick('Location', 'First floor');
+  await pick('Business Center', 'Marina Campus');
+  await pick('Area', 'First floor');
   await save('asset');
   await page.getByText('Lobby chairs').waitFor();
   await nav('Asset register');
   await open('Chiller unit');
   await button('Transfer').click();
-  await pick('Destination location', 'First floor');
+  await pick('Destination area', 'First floor');
   await drawer().getByLabel('Reason').fill('Moved to plant room');
   await button('Confirm transfer').click();
   await page.getByText('Chiller unit transferred.').waitFor();
@@ -336,7 +337,7 @@ try {
   ]) {
     await add('store');
     await basic(code, name);
-    await pick('Site', 'Marina Campus');
+    await pick('Business Center', 'Marina Campus');
     await save('store');
   }
   await nav('Stock transactions');
@@ -475,8 +476,8 @@ try {
   await button('New task').click();
   await pick('Task template', 'Daily AC inspection');
   await drawer().getByText('Using version 1').waitFor();
-  await pick('Site', 'Marina Campus');
-  await pick('Location', 'Tower A');
+  await pick('Business Center', 'Marina Campus');
+  await pick('Area', 'Tower A');
   await pick('Employee', 'Asha Rao');
   await button('Create task').click();
   await page.getByText('Task created.').first().waitFor();
@@ -584,7 +585,7 @@ try {
   await drawer().getByText('Version 1').first().waitFor();
   await drawer().getByLabel('Code').fill('AC-ROUND');
   await drawer().getByLabel('Schedule name').fill('Morning AC round');
-  await pick('Site', 'Marina Campus');
+  await pick('Business Center', 'Marina Campus');
   await drawer().getByLabel('Start time').fill('08:30');
   await drawer().getByLabel('Repeat').selectOption('weekdays');
   await drawer()
@@ -609,7 +610,7 @@ try {
   await nav('Task calendar');
   await page.locator('.cal-chip').first().waitFor();
   await shoot('12-calendar-week');
-  for (const v of ['Month', 'Day', 'Agenda', 'Staff', 'Sites']) {
+  for (const v of ['Month', 'Day', 'Agenda', 'Staff', 'Business Centers']) {
     await page
       .getByRole('radio', { name: v, exact: true })
       .or(button(v))
@@ -653,14 +654,14 @@ try {
   await nav('Staff workload');
   await page.getByText('Planned work').first().waitFor();
   await shoot('15-staff-workload');
-  await nav('Site & team view');
+  await nav('Business Center & team view');
   await page.getByText('Completion').first().waitFor();
   checks.push('Staff workload and site/department/team views');
 
   await nav('Work orders');
   await button('New work order').click();
   await drawer().getByLabel('Title').fill('Chiller tripping');
-  await pick('Site', 'Marina Campus');
+  await pick('Business Center', 'Marina Campus');
   await drawer().getByLabel('Priority').selectOption('high');
   await button('Create').click();
   await page
@@ -707,7 +708,7 @@ try {
   await nav('Complaints');
   await button('Register complaint').click();
   await drawer().getByLabel('Title').fill('Lobby too warm');
-  await pick('Site', 'Marina Campus');
+  await pick('Business Center', 'Marina Campus');
   await button('Create').click();
   await page
     .getByRole('heading', { level: 1, name: 'Lobby too warm' })
@@ -799,7 +800,7 @@ try {
   await page.goto(origin + '/sites');
   await page.getByText('Marina Campus').first().waitFor();
   await page.getByLabel('Current company').selectOption('local-company-b');
-  await page.getByText('No sites yet').waitFor();
+  await page.getByText('No business centers yet').waitFor();
   assert.equal(await button('Marina Campus').count(), 0);
   checks.push('Company switching without tenant data leakage');
   await page.getByLabel('Profile menu').click();

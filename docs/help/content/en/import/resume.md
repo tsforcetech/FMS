@@ -56,7 +56,7 @@ the cause and run the file again.
 
 Imported records are normal records — there is no separate "import copy". To undo:
 
-- **Master records** (sites, employees, assets…): archive them from their list.
+- **Master records** (business centers, employees, assets…): archive them from their list.
 - **Opening stock**: post a reversal of the opening transaction.
 
 > **Warning:** One-click rollback is deliberately not offered. Within minutes imported records can

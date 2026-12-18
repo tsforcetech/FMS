@@ -73,7 +73,7 @@ builder and scheduler as [recurring tasks](article:scheduling.recurring), but is
 1. Open **Maintenance → Preventive plans** and select **New PM plan**. The form is titled _New preventive
    maintenance plan_.
 2. Enter the name and choose the published **Task template**.
-3. Choose the **Site** and the **Asset (recommended)**, or a location or facility.
+3. Choose the **Business Center** and the **Asset (recommended)**, or an area or facility.
 4. Under **Repeats** choose the cycle — for example _Monthly (date)_, _Quarterly_ or _Half-yearly_ —
    and set the start date, time and duration.
 5. Choose the holiday rule and the **Assignment** — usually _Fixed employee(s)_ or a _Least workload_

@@ -38,7 +38,7 @@ A task returned for correction appears in the **Rework** tile on Home and the **
 2. Read the banner **Work returned for correction** and the **Reason from your supervisor**.
 3. Select **Start correction**. You start a new attempt; your **Previous answers** are shown so you
    can see what you answered before.
-4. Fix the work on site, answer the checklist again and select **Review answers**.
+4. Fix the work on business center, answer the checklist again and select **Review answers**.
 5. Submit the task again.
 
 ![A task returned for correction with the supervisor's reason](screens/phase5-11-rework.png)

@@ -9,7 +9,7 @@ roles: [owner, admin]
 version: '0.8'
 reviewed: '2026-11-15'
 owner: Support
-description: Saving a site, employee, asset or other record fails because its code is already used.
+description: Saving a business center, employee, asset or other record fails because its code is already used.
 routes: []
 screenshots: [phase4-02-site-form.png]
 related: [sites.create, import.overview, ts.import-failed]
@@ -33,7 +33,7 @@ Saving a record shows _This code is already reserved. Choose another code._
 
 ## Likely cause
 
-Codes are unique within your company for each kind of record (for example all site codes). Another
+Codes are unique within your company for each kind of record (for example all business center codes). Another
 record of the same kind already holds the code — possibly one hidden by your list filters, such as an
 archived or inactive record. Codes are reserved on the server, so two people saving the same code at
 the same time cannot both succeed.
@@ -53,4 +53,4 @@ Company **owner** or **admin**.
 
 ## Related
 
-[Create a site](article:sites.create) · [Import failed](article:ts.import-failed)
+[Create a business center](article:sites.create) · [Import failed](article:ts.import-failed)

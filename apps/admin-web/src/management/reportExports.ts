@@ -40,8 +40,8 @@ const EXPORT_MAX = 100000;
 const period = (s: ReportScope) => `${s.r.fromDate} – ${s.r.toDate}`;
 const filters = (s: ReportScope) =>
   s.siteId
-    ? [{ label: 'Site', value: s.siteName || s.siteId }]
-    : [{ label: 'Site', value: 'All sites' }];
+    ? [{ label: 'Business Center', value: s.siteName || s.siteId }]
+    : [{ label: 'Business Center', value: 'All business centers' }];
 const bySite = <T extends { siteId: string }>(rows: T[], siteId: string) =>
   siteId ? rows.filter((x) => x.siteId === siteId) : rows;
 
@@ -71,7 +71,7 @@ const col = (
 /* ------------------------------------------------------------------ tasks */
 const taskCols = [
   col('title', 'Task'),
-  col('site', 'Site'),
+  col('site', 'Business Center'),
   col('status', 'Status', 'status'),
   col('priority', 'Priority'),
   col('dueAt', 'Due', 'datetime'),
@@ -217,9 +217,9 @@ export function siteDataset(
   };
   return {
     report: 'reports.sites',
-    title: 'Site performance',
+    title: 'Business Center performance',
     columns: [
-      col('site', 'Site'),
+      col('site', 'Business Center'),
       col('tasks', 'Tasks', 'number', { total: true }),
       col('completed', 'Completed', 'number', { total: true }),
       col('overdue', 'Overdue', 'number', { total: true }),
@@ -266,7 +266,7 @@ const caseCols = [
   col('type', 'Type'),
   col('number', 'Number'),
   col('title', 'Title'),
-  col('site', 'Site'),
+  col('site', 'Business Center'),
   col('priority', 'Priority'),
   col('status', 'Status', 'status'),
   col('createdAt', 'Raised', 'datetime'),
@@ -381,7 +381,7 @@ export function costsDataset(
     title: 'Maintenance costs',
     columns: [
       col('date', 'Date', 'date'),
-      col('site', 'Site'),
+      col('site', 'Business Center'),
       col('asset', 'Asset'),
       col('type', 'Type'),
       col('description', 'Description'),
@@ -516,7 +516,7 @@ export function attendanceDataset(
     columns: [
       col('date', 'Date', 'date'),
       col('employee', 'Employee'),
-      col('site', 'Site'),
+      col('site', 'Business Center'),
       col('checkIn', 'Check-in', 'datetime'),
       col('checkOut', 'Check-out', 'datetime'),
       col('lateMinutes', 'Late minutes', 'minutes', { total: true }),
@@ -569,7 +569,7 @@ export function complianceDataset(context: Context): Dataset {
     columns: [
       col('title', 'Record'),
       col('category', 'Category'),
-      col('site', 'Site'),
+      col('site', 'Business Center'),
       col('issuer', 'Issuer'),
       col('reference', 'Reference'),
       col('issuedDate', 'Issued', 'date'),

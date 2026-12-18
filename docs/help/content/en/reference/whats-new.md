@@ -55,6 +55,10 @@ keywords: [release notes, changelog, new features, version, update]
 - **PDF manuals** (complete system, administrator, staff web, mobile app, customer portal, workflow
   reference and quick starts) generated from the same articles.
 - Clearer in-app texts on assignment, evidence capture, reports and retention.
+- New names: **Sites** are now **Business Centers**, **Locations** are **Areas** (with a new icon) and
+  **Facility types** are **Facility categories**. A new area opens on its own page with its
+  **Facilities** first, so you add facilities straight after the area.
+- One FacilityOS logo in every app, the mobile launcher icon and the splash screen.
 
 ## 0.8 — 15 November 2026
 
@@ -103,7 +107,7 @@ People and teams, assets and transfers, materials, stores and the stock ledger.
 
 ## 0.1
 
-Company profile, clients, contracts, sites, locations and facilities ([Create a site](article:sites.create)).
+Company profile, clients, contracts, business centers, areas and facilities ([Create a business center](article:sites.create)).
 
 ## Still pending activation
 

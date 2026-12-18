@@ -102,7 +102,7 @@ export const definitions: Record<Kind, Definition> = {
     title: 'Clients',
     singular: 'client',
     description:
-      'Organisations and individuals your company serves. Clients connect to sites only through contract allocations.',
+      'Organisations and individuals your company serves. Clients connect to business centers only through contract allocations.',
     columns: ['clientType', 'contactPerson', 'phone'],
     fields: [
       {
@@ -129,7 +129,7 @@ export const definitions: Record<Kind, Definition> = {
     title: 'Contracts',
     singular: 'contract',
     description:
-      'Commercial agreements with a client. Allocations link a contract to the sites or spaces it covers.',
+      'Commercial agreements with a client. Allocations link a contract to the business centers or spaces it covers.',
     columns: ['clientId', 'startDate', 'endDate'],
     fields: [
       {
@@ -162,10 +162,10 @@ export const definitions: Record<Kind, Definition> = {
     ],
   },
   sites: {
-    title: 'Sites',
-    singular: 'site',
+    title: 'Business Centers',
+    singular: 'business center',
     description:
-      'Physical properties your company manages. Sites exist independently of clients and contracts.',
+      'Physical properties your company manages. Business Centers exist independently of clients and contracts.',
     columns: ['propertyType', 'city', 'timeZone'],
     fields: [
       {
@@ -227,30 +227,30 @@ export const definitions: Record<Kind, Definition> = {
     ],
   },
   locations: {
-    title: 'Locations',
-    singular: 'location',
+    title: 'Areas',
+    singular: 'area',
     description:
-      'Buildings, floors, rooms and outdoor areas inside a site, arranged as a flexible tree.',
+      'Buildings, floors, rooms and outdoor areas inside a business center, arranged as a flexible tree.',
     columns: ['siteId', 'locationType', 'floorNumber'],
     fields: [
       {
         key: 'siteId',
-        label: 'Site',
+        label: 'Business Center',
         required: true,
         reference: 'sites',
         section: 'Placement',
       },
       {
         key: 'parentId',
-        label: 'Parent location',
+        label: 'Parent area',
         reference: 'locations',
         scopedBy: 'siteId',
         section: 'Placement',
-        help: 'Leave empty for a top-level location in the site.',
+        help: 'Leave empty for a top-level area in the business center.',
       },
       {
         key: 'locationType',
-        label: 'Location type',
+        label: 'Area type',
         required: true,
         section: 'General',
         options: [
@@ -278,7 +278,7 @@ export const definitions: Record<Kind, Definition> = {
     title: 'Contract allocations',
     singular: 'allocation',
     description:
-      'Connect a contract to an existing site or space. The client is always taken from the contract.',
+      'Connect a contract to an existing business center or space. The client is always taken from the contract.',
     columns: ['contractId', 'siteId', 'allocationType', 'startDate', 'endDate'],
     fields: [
       {
@@ -290,7 +290,7 @@ export const definitions: Record<Kind, Definition> = {
       },
       {
         key: 'siteId',
-        label: 'Site',
+        label: 'Business Center',
         required: true,
         reference: 'sites',
         section: 'Allocation',
@@ -336,8 +336,8 @@ export const definitions: Record<Kind, Definition> = {
     ],
   },
   facilityTypes: {
-    title: 'Facility types',
-    singular: 'facility type',
+    title: 'Facility categories',
+    singular: 'facility category',
     description: 'Company-defined categories such as pools, kitchens or lifts.',
     columns: ['description'],
     fields: [
@@ -358,14 +358,14 @@ export const definitions: Record<Kind, Definition> = {
     fields: [
       {
         key: 'siteId',
-        label: 'Site',
+        label: 'Business Center',
         required: true,
         reference: 'sites',
         section: 'Placement',
       },
       {
         key: 'locationId',
-        label: 'Location',
+        label: 'Area',
         required: true,
         reference: 'locations',
         scopedBy: 'siteId',
@@ -373,7 +373,7 @@ export const definitions: Record<Kind, Definition> = {
       },
       {
         key: 'typeId',
-        label: 'Facility type',
+        label: 'Facility category',
         required: true,
         reference: 'facilityTypes',
         section: 'General',
@@ -398,7 +398,7 @@ export const definitions: Record<Kind, Definition> = {
     title: 'Departments',
     singular: 'department',
     description:
-      'Organisational units. Leave the site empty for a company-wide department. Hierarchy supports one parent level.',
+      'Organisational units. Leave the business center empty for a company-wide department. Hierarchy supports one parent level.',
     columns: ['parentId', 'siteId', 'managerId'],
     fields: [
       {
@@ -411,7 +411,7 @@ export const definitions: Record<Kind, Definition> = {
       },
       {
         key: 'siteId',
-        label: 'Site',
+        label: 'Business Center',
         reference: 'sites',
         section: 'Structure',
         help: 'Leave empty for a company-wide department.',
@@ -504,11 +504,11 @@ export const definitions: Record<Kind, Definition> = {
       },
       {
         key: 'primarySiteId',
-        label: 'Primary site',
+        label: 'Primary business center',
         reference: 'sites',
         counted: false,
         section: 'Organisation',
-        help: 'Additional sites, teams and shifts are assigned from the employee page.',
+        help: 'Additional business centers, teams and shifts are assigned from the employee page.',
       },
       {
         key: 'linkedUid',
@@ -522,7 +522,8 @@ export const definitions: Record<Kind, Definition> = {
   teams: {
     title: 'Teams',
     singular: 'team',
-    description: 'Working teams with a leader, department and home site.',
+    description:
+      'Working teams with a leader, department and home business center.',
     columns: ['departmentId', 'siteId', 'leaderId'],
     fields: [
       {
@@ -533,7 +534,7 @@ export const definitions: Record<Kind, Definition> = {
       },
       {
         key: 'siteId',
-        label: 'Home site',
+        label: 'Home business center',
         reference: 'sites',
         counted: false,
         section: 'General',
@@ -595,9 +596,10 @@ export const definitions: Record<Kind, Definition> = {
     ],
   },
   siteAssignments: {
-    title: 'Site assignments',
-    singular: 'site assignment',
-    description: 'Effective-dated assignment of an employee to a site.',
+    title: 'Business Center assignments',
+    singular: 'business center assignment',
+    description:
+      'Effective-dated assignment of an employee to a business center.',
     autoCode: 'SA',
     columns: ['employeeId', 'siteId', 'assignmentRole', 'startDate', 'endDate'],
     fields: [
@@ -611,7 +613,7 @@ export const definitions: Record<Kind, Definition> = {
       },
       {
         key: 'siteId',
-        label: 'Site',
+        label: 'Business Center',
         required: true,
         reference: 'sites',
         immutable: true,
@@ -638,17 +640,17 @@ export const definitions: Record<Kind, Definition> = {
     title: 'Shifts',
     singular: 'shift',
     description:
-      'Working-time patterns in the site time zone. An end time earlier than the start time is an overnight shift.',
+      'Working-time patterns in the business center time zone. An end time earlier than the start time is an overnight shift.',
     columns: ['siteId', 'startTime', 'endTime', 'workingDays'],
     fields: [
       {
         key: 'siteId',
-        label: 'Site',
+        label: 'Business Center',
         required: true,
         reference: 'sites',
         immutable: true,
         section: 'General',
-        help: 'Shift times use this site’s time zone.',
+        help: 'Shift times use this business center’s time zone.',
       },
       {
         key: 'startTime',
@@ -723,7 +725,7 @@ export const definitions: Record<Kind, Definition> = {
     title: 'Holidays',
     singular: 'holiday',
     description:
-      'Public and company holidays. Leave the site empty for a company-wide holiday.',
+      'Public and company holidays. Leave the business center empty for a company-wide holiday.',
     columns: ['holidayDate', 'siteId'],
     fields: [
       {
@@ -735,11 +737,11 @@ export const definitions: Record<Kind, Definition> = {
       },
       {
         key: 'siteId',
-        label: 'Site',
+        label: 'Business Center',
         reference: 'sites',
         counted: false,
         section: 'General',
-        help: 'Leave empty to apply to all sites.',
+        help: 'Leave empty to apply to all business centers.',
       },
       {
         key: 'description',
@@ -916,19 +918,19 @@ export const definitions: Record<Kind, Definition> = {
       { key: 'model', label: 'Model', section: 'Identification' },
       {
         key: 'siteId',
-        label: 'Site',
+        label: 'Business Center',
         required: true,
         reference: 'sites',
         counted: false,
-        section: 'Location',
+        section: 'Area',
       },
       {
         key: 'locationId',
-        label: 'Location',
+        label: 'Area',
         required: true,
         reference: 'locations',
         scopedBy: 'siteId',
-        section: 'Location',
+        section: 'Area',
         help: 'After creation, use Transfer to move the asset.',
       },
       {
@@ -937,7 +939,7 @@ export const definitions: Record<Kind, Definition> = {
         reference: 'facilities',
         counted: false,
         scopedBy: 'siteId',
-        section: 'Location',
+        section: 'Area',
       },
       {
         key: 'condition',
@@ -1056,12 +1058,12 @@ export const definitions: Record<Kind, Definition> = {
   stores: {
     title: 'Stores',
     singular: 'store',
-    description: 'Stock locations at a physical site.',
+    description: 'Stock locations at a physical business center.',
     columns: ['siteId', 'locationId', 'storeKeeperId'],
     fields: [
       {
         key: 'siteId',
-        label: 'Site',
+        label: 'Business Center',
         required: true,
         reference: 'sites',
         immutable: true,
@@ -1069,7 +1071,7 @@ export const definitions: Record<Kind, Definition> = {
       },
       {
         key: 'locationId',
-        label: 'Location',
+        label: 'Area',
         reference: 'locations',
         scopedBy: 'siteId',
         section: 'Placement',
@@ -1160,7 +1162,7 @@ export const definitions: Record<Kind, Definition> = {
     title: 'SLA policies',
     singular: 'SLA policy',
     description:
-      'Response and resolution targets by priority. The most specific policy (site and department) wins.',
+      'Response and resolution targets by priority. The most specific policy (business center and department) wins.',
     columns: ['priority', 'appliesTo', 'responseMinutes', 'resolutionMinutes'],
     fields: [
       {
@@ -1201,15 +1203,15 @@ export const definitions: Record<Kind, Definition> = {
         required: true,
         options: ['calendar', 'business'],
         section: 'Targets',
-        help: 'Business hours follow the site working days and opening hours, skipping holidays.',
+        help: 'Business hours follow the business center working days and opening hours, skipping holidays.',
       },
       {
         key: 'siteId',
-        label: 'Site',
+        label: 'Business Center',
         reference: 'sites',
         counted: false,
         section: 'Scope',
-        help: 'Leave empty for every site.',
+        help: 'Leave empty for every business center.',
       },
       {
         key: 'departmentId',

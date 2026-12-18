@@ -35,16 +35,17 @@ sources:
   - apps/admin-web/src/data.ts
   - apps/admin-web/src/management/staffStore.ts
   - packages/shared/src/inventory.ts
-keywords: [facility manager, FM, operations manager, site manager, admin]
+keywords:
+  [facility manager, FM, operations manager, business center manager, admin]
 ---
 
 _Facility manager_ is a job title, not a separate permission. In FacilityOS it maps to one of two
 roles — choose based on what the person must do:
 
-| If the facility manager must…                                                       | Give the role                                | Apps                                          |
-| ----------------------------------------------------------------------------------- | -------------------------------------------- | --------------------------------------------- |
-| Set up sites, people, templates, schedules, run reports and exports                 | **Company admin** (`admin`)                  | Admin app + Staff/mobile                      |
-| Supervise work on site, approve tasks, work on jobs, without changing company setup | **Site / facility manager** (`site_manager`) | Staff web and mobile app (with **Approvals**) |
+| If the facility manager must…                                                                  | Give the role                                           | Apps                                          |
+| ---------------------------------------------------------------------------------------------- | ------------------------------------------------------- | --------------------------------------------- |
+| Set up business centers, people, templates, schedules, run reports and exports                 | **Company admin** (`admin`)                             | Admin app + Staff/mobile                      |
+| Supervise work on business center, approve tasks, work on jobs, without changing company setup | **Business Center / facility manager** (`site_manager`) | Staff web and mobile app (with **Approvals**) |
 
 > **Note:** A `site_manager` cannot open the admin app. The site-scoped admin permissions shown in
 > **Roles & permissions** are prepared but **not enforced yet**, so today only owners and admins
@@ -73,7 +74,7 @@ with emphasis on:
 2. **Issues & escalations → SLA monitoring**: act on items close to breach ([SLA](article:cases.sla)).
 3. **Reports & analytics → SLA performance** weekly ([SLA report](article:reports.sla)).
 
-**As site/facility manager** — follow the [Site manager guide](article:role.site-manager).
+**As site/facility manager** — follow the [Business Center manager guide](article:role.site-manager).
 
 ![Work order in the admin app](screens/phase4-16-work-order.png)
 
@@ -92,4 +93,4 @@ with emphasis on:
 
 - **Should every facility manager be admin?** Only if they must change setup. Fewer admins means
   fewer accidental changes; every admin change is in **Audit history**.
-- **Can I limit an admin to certain sites?** Not yet.
+- **Can I limit an admin to certain business centers?** Not yet.

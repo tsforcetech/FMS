@@ -40,7 +40,7 @@ The **Responsibilities** step of the template builder records a RACI matrix for 
 - **I · Informed** — is kept up to date.
 
 Each entry points to a **designation**, **department**, **team** or **employee**, optionally limited
-to one **site**.
+to one **business center**.
 
 > **Note:** RACI describes responsibility, not access. Approval rights are always checked against
 > company membership and security rules, so naming someone _Accountable_ does not let them approve.
@@ -54,7 +54,7 @@ to one **site**.
 1. Open the template's draft and go to **Responsibilities**.
 2. Select **Add responsibility** (up to 30 entries).
 3. Choose the **Responsibility** letter, the kind (designation, department, team or employee) and the
-   record. Optionally choose a site to limit the entry to that site.
+   record. Optionally choose a business center to limit the entry to that business center.
 4. Repeat for each party. The matrix at the top counts entries per letter (_None_ when empty).
 5. Save the draft and [publish](article:templates.publish) it.
 

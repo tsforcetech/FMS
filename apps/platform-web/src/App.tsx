@@ -417,7 +417,7 @@ function Overview({ s }: { s: Session }) {
             label="Companies without a plan"
             value={data.companies.filter((c) => !c.plan).length}
           />
-          <Stat label="Sites (all tenants)" value={sum('sites')} />
+          <Stat label="Business Centers (all tenants)" value={sum('sites')} />
           <Stat label="Staff logins (all tenants)" value={sum('staffLinks')} />
         </div>
       </section>

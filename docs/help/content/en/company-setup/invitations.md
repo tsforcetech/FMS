@@ -60,7 +60,7 @@ link alone grants nothing.
 
 ## Before you start
 
-- Decide the role: Admin (owner only), Site manager, Department manager, Supervisor, Technician,
+- Decide the role: Admin (owner only), Business Center manager, Department manager, Supervisor, Technician,
   Staff, Viewer or Customer. See [Roles and permissions](article:gs.roles).
 - Check the person's exact email address. It must match the account they will sign in with.
 

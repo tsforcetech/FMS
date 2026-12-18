@@ -30,7 +30,7 @@ keywords:
 
 ## How do I get access?
 
-Your facility provider creates your login and links it to your organisation and locations. Contact
+Your facility provider creates your login and links it to your organisation and areas. Contact
 them if you do not have one.
 
 ## Can I see who is working on my request?
@@ -40,13 +40,13 @@ and costs are not shown in the portal.
 
 ## Can other tenants see my requests?
 
-No. You see only your own organisation's requests and the locations shared with your login. This is
+No. You see only your own organisation's requests and the areas shared with your login. This is
 enforced by the server.
 
-## A location is missing or shows "Ended".
+## An area is missing or shows "Ended".
 
-The service period for that location is not active, or it is not shared with your login. Contact
-your facility team. See [Location period ended](article:ts.allocation-expired).
+The service period for that area is not active, or it is not shared with your login. Contact
+your facility team. See [Area period ended](article:ts.allocation-expired).
 
 ## What should I do in an emergency?
 
@@ -55,7 +55,7 @@ emergency line.
 
 ## Why was my request refused as a duplicate?
 
-You already have an open request for the same location, category and description. Open that request
+You already have an open request for the same area, category and description. Open that request
 and add a message instead.
 
 ## The problem is back after I confirmed it.

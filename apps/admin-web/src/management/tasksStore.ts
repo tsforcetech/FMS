@@ -310,7 +310,7 @@ export async function createTask(
   input: NewTask,
 ) {
   if (!input.title.trim()) throw new UserError('Enter a task title.');
-  if (!input.siteId) throw new UserError('Choose a site.');
+  if (!input.siteId) throw new UserError('Choose a business center.');
   if (input.assigneeIds.length > 10)
     throw new UserError('Assign at most 10 employees.');
   const dueAt = toTimestamp(input.dueAt);
@@ -326,7 +326,7 @@ export async function createTask(
       throw new UserError('Choose a published template version.');
     const site = await tx.get(ref(db, c, 'sites', input.siteId));
     if (!site.exists() || site.data().status === 'archived')
-      throw new UserError('Choose an active site.');
+      throw new UserError('Choose an active business center.');
     for (const [kind, key] of [
       ['locations', 'locationId'],
       ['facilities', 'facilityId'],
@@ -341,7 +341,7 @@ export async function createTask(
         s.data().status === 'archived'
       )
         throw new UserError(
-          `The selected ${kind.slice(0, -1)} must be active and in this site.`,
+          `The selected ${kind.slice(0, -1)} must be active and in this business center.`,
         );
     }
     for (const e of input.assigneeIds) {

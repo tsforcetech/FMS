@@ -3,7 +3,7 @@
 %% sources: apps/admin-web/src/management/store.ts,packages/shared/src/allocations.ts,packages/shared/src/operations.ts,firebase/firestore.rules
 flowchart TD
   S([Start]) --> A["[Admin] Contract allocations<br/>Add allocation"]:::admin
-  A --> B["Contract, site, optional space,<br/>type, start and end dates"]:::admin
+  A --> B["Contract, business center, optional space,<br/>type, start and end dates"]:::admin
   B --> C{"Contract active and<br/>dates inside it?"}
   C -- No --> E1["Choose an active contract<br/>and dates within it"]:::stop --> B
   C -- Yes --> T{"Allocation type?"}

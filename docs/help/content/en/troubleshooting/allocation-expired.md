@@ -1,6 +1,6 @@
 ---
 id: ts.allocation-expired
-title: 'This location’s service period has ended'
+title: 'This area’s service period has ended'
 module: Troubleshooting
 category: customer-portal
 audience: public
@@ -9,7 +9,7 @@ roles: [customer, owner, admin]
 version: '0.7'
 reviewed: '2026-11-15'
 owner: Support
-description: A customer cannot raise a request for a location whose contract allocation has ended or not started.
+description: A customer cannot raise a request for an area whose contract allocation has ended or not started.
 routes: []
 screenshots: [customer-locations.png, phase7-03-customer-new-request.png]
 related:
@@ -34,16 +34,16 @@ keywords:
 
 ## Symptom
 
-- Submitting a request shows _This location’s service period has ended. Contact your facility team._
+- Submitting a request shows _This area’s service period has ended. Contact your facility team._
 - **New service request** shows _None of your locations is currently active. Contact your facility
   team._
-- **My locations** shows the place as **Ended** or **Starts later**.
+- **My areas** shows the place as **Ended** or **Starts later**.
 
-![My locations with status](screens/customer-locations.png)
+![My areas with status](screens/customer-locations.png)
 
 ## Likely cause
 
-Each location is shared with the customer through a contract allocation with a start and end date.
+Each area is shared with the customer through a contract allocation with a start and end date.
 Outside those dates, new requests are not accepted for it. Existing requests stay visible.
 
 ## How to check

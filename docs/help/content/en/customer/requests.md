@@ -46,7 +46,7 @@ air conditioning is not working in your office.
 ## Steps
 
 1. Select **New** in the bottom bar (or **New service request** on Overview).
-2. Choose the **Location**.
+2. Choose the **Area**.
 3. Choose **What is it about?**: Cleaning, Air conditioning, Electrical, Plumbing, Furniture, Pest
    control, Access / keys, Internet / IT or Other.
 4. Choose **How urgent?**: _Low — when convenient_, _Normal_, _Urgent — affects our work_ or
@@ -78,12 +78,12 @@ _In progress_, _Resolved_, _Closed_, _Reopen requested_ and _Cancelled_.
 
 ## Common errors
 
-| Message                                                                 | Why                                                         | What to do                                                  |
-| ----------------------------------------------------------------------- | ----------------------------------------------------------- | ----------------------------------------------------------- |
-| _You already have an open request for this (SR-…)._                     | Same location, category and description as an open request. | Open that request and add a message instead.                |
-| _This location’s service period has ended. Contact your facility team._ | The location is not active.                                 | See [Location period ended](article:ts.allocation-expired). |
-| _Describe the problem in a few words._                                  | The description is too short.                               | Write a little more.                                        |
-| _Choose a category._                                                    | No category chosen.                                         | Choose one.                                                 |
+| Message                                                             | Why                                                     | What to do                                              |
+| ------------------------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------- |
+| _You already have an open request for this (SR-…)._                 | Same area, category and description as an open request. | Open that request and add a message instead.            |
+| _This area’s service period has ended. Contact your facility team._ | The area is not active.                                 | See [Area period ended](article:ts.allocation-expired). |
+| _Describe the problem in a few words._                              | The description is too short.                           | Write a little more.                                    |
+| _Choose a category._                                                | No category chosen.                                     | Choose one.                                             |
 
 ## Troubleshooting
 

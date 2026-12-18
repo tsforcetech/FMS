@@ -9,11 +9,11 @@ roles: [owner, admin]
 version: '0.8'
 reviewed: '2026-11-15'
 owner: Assets
-description: Record equipment, tools, IT, vehicles, furniture and fixtures in the asset register — individually or as batches — with location, condition, custodian and purchase details.
+description: Record equipment, tools, IT, vehicles, furniture and fixtures in the asset register — individually or as batches — with area, condition, custodian and purchase details.
 routes: [/assets, /asset-categories, /furniture, /equipment, /suppliers]
 helpIds: [setup.assets]
 prerequisites:
-  - A site with locations
+  - A business center with areas
   - Asset categories (and suppliers, if you record purchases)
 permissions:
   - Company owner or admin
@@ -63,7 +63,7 @@ keywords:
 
 The **asset register** holds the things you maintain or track: equipment, tools, IT equipment,
 vehicles, furniture and fixtures. Each asset has a permanent **Asset code** (used on its QR label),
-lives at a physical location — never "at a client" — and keeps a history of condition changes and
+lives at a physical area — never "at a client" — and keeps a history of condition changes and
 transfers.
 
 ![The Assets → Furniture & fixtures screen](screens/admin-furniture.png)
@@ -90,7 +90,7 @@ transfers.
    (Equipment, Furniture, Fixture, Tool, IT equipment, Vehicle or Other) and **Category**; choose
    **Tracking** (cannot change later); set **Quantity** (1 for individual, up to 100,000 for a
    batch); add **Serial number** (individual only), **Brand** and **Model**.
-4. **Location:** choose the **Site**, the **Location** and optionally a **Related facility**.
+4. **Area:** choose the **Business Center**, the **Area** and optionally a **Related facility**.
 5. **Condition and responsibility:** choose the **Condition** (Excellent, Good, Fair, Poor,
    Critical), the **Custodian** (employee) and the **Responsible department**.
 6. **Purchase:** optionally the **Supplier**, **Purchase date**, **Purchase cost** (in the
@@ -104,7 +104,7 @@ transfers.
 
 ## Expected result
 
-- The asset appears in the register with its code, location and status (_In service_,
+- The asset appears in the register with its code, area and status (_In service_,
   _In storage_, _Under maintenance_, _Out of service_, _Disposed_ or _Archived_).
 - The asset page offers **QR label** and **Transfer**, and tabs **Overview**, **History** and
   **Transfers**.
@@ -113,15 +113,15 @@ transfers.
 
 ## Common errors
 
-| Message                                                                                                                 | Why                                                | What to do                                                    |
-| ----------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- | ------------------------------------------------------------- |
-| _Individually tracked assets have quantity 1_                                                                           | Tracking is individual but quantity is not 1.      | Set quantity 1, or use batch tracking.                        |
-| _Batches are not serialised. Track serialised items individually._                                                      | A batch has a serial number.                       | Remove the serial number, or register each item individually. |
-| _Warranty must end after purchase_                                                                                      | The warranty end date is before the purchase date. | Correct the dates.                                            |
-| _Use Transfer to move an asset so its movement history is recorded._                                                    | You changed the site or location in the edit form. | Close the form and use **Transfer**.                          |
-| _Tracking cannot change after creation. Create a new record instead._                                                   | You changed individual/batch on a saved asset.     | Create a new asset with the right tracking.                   |
-| _This code is already reserved. Choose another code._                                                                   | The asset code is used by another asset.           | Choose another code.                                          |
-| _Your plan allows N assets. Archive unused records or ask Sharaco to upgrade your plan. Existing data stays available._ | The plan's asset limit is reached.                 | Archive disposed assets or ask about a larger plan.           |
+| Message                                                                                                                 | Why                                                       | What to do                                                    |
+| ----------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- | ------------------------------------------------------------- |
+| _Individually tracked assets have quantity 1_                                                                           | Tracking is individual but quantity is not 1.             | Set quantity 1, or use batch tracking.                        |
+| _Batches are not serialised. Track serialised items individually._                                                      | A batch has a serial number.                              | Remove the serial number, or register each item individually. |
+| _Warranty must end after purchase_                                                                                      | The warranty end date is before the purchase date.        | Correct the dates.                                            |
+| _Use Transfer to move an asset so its movement history is recorded._                                                    | You changed the business center or area in the edit form. | Close the form and use **Transfer**.                          |
+| _Tracking cannot change after creation. Create a new record instead._                                                   | You changed individual/batch on a saved asset.            | Create a new asset with the right tracking.                   |
+| _This code is already reserved. Choose another code._                                                                   | The asset code is used by another asset.                  | Choose another code.                                          |
+| _Your plan allows N assets. Archive unused records or ask Sharaco to upgrade your plan. Existing data stays available._ | The plan's asset limit is reached.                        | Archive disposed assets or ask about a larger plan.           |
 
 ## Troubleshooting
 

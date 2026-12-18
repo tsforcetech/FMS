@@ -15,7 +15,7 @@ prerequisites:
   - A task on a template that requires approval has been submitted
 permissions:
   - Admin app — company owner or admin
-  - Staff web — supervisor, site manager or department manager for the task's site
+  - Staff web — supervisor, business center manager or department manager for the task's business center
   - Nobody may approve work they submitted themselves
 screenshots: [phase4-task-desktop.png, admin-approvals.png]
 diagrams: [wf-29, wf-30]
@@ -50,14 +50,14 @@ When a template has **Approval required** switched on, a submitted task waits as
 until a reviewer decides. Every decision is **permanent** and is kept with the submission it belongs to.
 
 > **Note:** RACI on the template describes who is _accountable_; it does not grant approval rights.
-> Who may approve is decided by company role and site scope, checked by the security rules.
+> Who may approve is decided by company role and business center scope, checked by the security rules.
 
 ![The Task management → Pending approvals screen](screens/admin-approvals.png)
 
 ## Before you start
 
 - In the admin app, reviewers must be company **owners** or **admins**.
-- Supervisors, site managers and department managers review in the **staff web portal** for the sites
+- Supervisors, business center managers and department managers review in the **staff web portal** for the business centers
   they are assigned to (see [Supervisor tools](article:staff.supervisor)).
 - You **cannot approve work you submitted** — another authorised reviewer must do it.
 
@@ -89,18 +89,18 @@ until a reviewer decides. Every decision is **permanent** and is kept with the s
 
 ## Common errors
 
-| Message                                                                    | Why                                   | What to do                                   |
-| -------------------------------------------------------------------------- | ------------------------------------- | -------------------------------------------- |
-| _You submitted this work, so another authorised reviewer must approve it._ | Self-approval is blocked.             | Ask another owner, admin or site supervisor. |
-| _Enter a reason so the team knows what to correct._                        | Rework or rejection needs a reason.   | Type the reason.                             |
-| _A decision was already recorded for this attempt._                        | Another reviewer decided first.       | Reload; the existing decision stands.        |
-| _This task is not awaiting approval._                                      | The task changed since you opened it. | Reload the task.                             |
+| Message                                                                    | Why                                   | What to do                                              |
+| -------------------------------------------------------------------------- | ------------------------------------- | ------------------------------------------------------- |
+| _You submitted this work, so another authorised reviewer must approve it._ | Self-approval is blocked.             | Ask another owner, admin or business center supervisor. |
+| _Enter a reason so the team knows what to correct._                        | Rework or rejection needs a reason.   | Type the reason.                                        |
+| _A decision was already recorded for this attempt._                        | Another reviewer decided first.       | Reload; the existing decision stands.                   |
+| _This task is not awaiting approval._                                      | The task changed since you opened it. | Reload the task.                                        |
 
 ## Troubleshooting
 
 - **A supervisor cannot see the submission:** the supervisor's employee record must be linked to their
-  login and assigned to the task's site. Do not widen their role or the security rules — assign the
-  site instead (see [Access denied](article:ts.access-denied)).
+  login and assigned to the task's business center. Do not widen their role or the security rules — assign the
+  business center instead (see [Access denied](article:ts.access-denied)).
 - **Approval is not needed for this kind of work:** create a new template version with **Approval
   required** switched off (see [Publish a checklist version](article:templates.publish)). Tasks already
   created keep the version they were created with.

@@ -48,8 +48,8 @@ Look at the row count in the export dialog and the filters on the list.
 
 ## Resolution
 
-- PDF too large: choose **Excel**, or filter (date range, site, status).
-- Over 100,000 rows: export in parts, for example one month or one site at a time.
+- PDF too large: choose **Excel**, or filter (date range, business center, status).
+- Over 100,000 rows: export in parts, for example one month or one business center at a time.
 - Not in plan: the owner checks **Administration → Plan & usage** and contacts Sharaco.
 
 {{diagram wf-44}}

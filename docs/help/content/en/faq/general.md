@@ -50,7 +50,7 @@ keywords:
 
 ## What is FacilityOS?
 
-A facility management system by Sharaco Technologies. Companies use it to manage sites, assets,
+A facility management system by Sharaco Technologies. Companies use it to manage business centers, assets,
 inventory, staff, checklist tasks, maintenance work orders, complaints and customer requests. See
 [What is FacilityOS](article:gs.overview).
 
@@ -66,7 +66,7 @@ inventory, staff, checklist tasks, maintenance work orders, complaints and custo
 ## Can I create my own account?
 
 No. Staff logins are linked to an employee record by an administrator, and customer logins are
-linked to locations by the facility provider. Company owners and admins can invite people with
+linked to areas by the facility provider. Company owners and admins can invite people with
 **Administration → Invitations**.
 
 ## Which languages are available?
@@ -78,8 +78,8 @@ English.
 ## Can other companies see our data?
 
 No. Every company's data is separated on the server by security rules, and every request is checked
-against your role, company and — for staff — your sites. Customers see only their own requests and
-locations.
+against your role, company and — for staff — your business centers. Customers see only their own requests and
+areas.
 
 ## Something is not working. Where do I start?
 

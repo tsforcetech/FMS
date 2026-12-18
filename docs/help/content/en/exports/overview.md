@@ -51,13 +51,13 @@ workbook, a branded PDF or a CSV file.
 
 Where you find it:
 
-- **Master lists** — sites, locations, facilities, clients, contracts, allocations, employees,
+- **Master lists** — business centers, areas, facilities, clients, contracts, allocations, employees,
   departments, designations, teams, shifts, leave, assets, furniture, equipment, materials,
   suppliers, stores, task categories, task templates, SLA policies.
 - **Operational registers** — **Task register**, **Recurring tasks**, **Preventive plans**,
   **Work orders**, **Complaints**, **Escalations**, **Stock balance**, **Stock transactions**,
   **Customer requests** and **Audit history**.
-- **Reports & analytics** — management summary, task performance, staff productivity, site
+- **Reports & analytics** — management summary, task performance, staff productivity, business center
   performance, work orders and maintenance costs, asset performance, inventory reconciliation,
   attendance, SLA performance and the compliance register.
 - **Customer portal** — **Service history** (customer-safe columns only).
@@ -74,7 +74,7 @@ Where you find it:
 
 ## Steps
 
-1. Open the list or report and set the filters you want (status, site, period, search…).
+1. Open the list or report and set the filters you want (status, business center, period, search…).
 2. Select **Export**. The export panel opens.
 3. Choose the **Format**: _Excel (.xlsx)_, _PDF_ or _CSV_.
 4. Choose the **Scope**:

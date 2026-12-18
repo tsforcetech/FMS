@@ -51,7 +51,7 @@ keywords:
   ]
 ---
 
-Customers raise **service requests** in the customer portal for the locations their client is allocated.
+Customers raise **service requests** in the customer portal for the areas their client is allocated.
 Each request becomes a normal **complaint** with SLA targets, so your team works it like any other
 complaint. Customers see only the status, a short timeline, your replies and the resolution summary —
 never internal notes, assignees or costs.
@@ -113,7 +113,7 @@ then reopen the linked complaint from **Complaints** with a reason.
 
 ## Troubleshooting
 
-- **Customer cannot pick a location:** their client has no active allocation to that place (see
+- **Customer cannot pick an area:** their client has no active allocation to that place (see
   [Allocation expired](article:ts.allocation-expired)).
 - The customer's side is described in [Customer service requests](article:customer.requests).
 

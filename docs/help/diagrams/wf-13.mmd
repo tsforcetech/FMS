@@ -11,8 +11,8 @@ flowchart TD
   E -- Yes --> F
   D --> F{"Plan employee limit?"}
   F -- Reached --> E2["Refused: limit"]:::stop --> X([End])
-  F -- OK --> G["Employee saved<br/>(status, department, primary site)"]:::system
-  G --> H["Add site assignments,<br/>shift assignments, teams"]:::admin
+  F -- OK --> G["Employee saved<br/>(status, department, primary business center)"]:::system
+  G --> H["Add business center assignments,<br/>shift assignments, teams"]:::admin
   H --> I["Optional: invite and link<br/>login (Staff access)"]:::admin --> X
   classDef admin fill:#e8f0fe,stroke:#1d4ed8,color:#0f172a
   classDef staff fill:#ecfdf5,stroke:#047857,color:#0f172a

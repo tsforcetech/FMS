@@ -1,6 +1,6 @@
 ---
 id: reports.tasks
-title: Task, staff and site performance reports
+title: Task, staff and business center performance reports
 module: Reports & Analytics
 category: reports
 audience: public
@@ -9,7 +9,7 @@ roles: [owner, admin]
 version: '0.7'
 reviewed: '2026-11-15'
 owner: Reporting
-description: Measure generated, completed, overdue and on-time work, rework and exceptions by template, employee and site.
+description: Measure generated, completed, overdue and on-time work, rework and exceptions by template, employee and business center.
 routes: [/report-tasks, /report-staff, /report-sites]
 permissions:
   - Company owner or admin
@@ -53,18 +53,18 @@ Three reports cover task work for a period (tasks are counted by **due date**):
 
 - **Task performance** — totals and a breakdown **By checklist template**;
 - **Staff productivity** — one row per employee;
-- **Site performance** — one row per site, with work orders and complaints.
+- **Business Center performance** — one row per business center, with work orders and complaints.
 
 ![The Reports & analytics → Task performance screen](screens/admin-report-tasks.png)
 
 ![The Reports & analytics → Staff productivity screen](screens/admin-report-staff.png)
 
-![The Reports & analytics → Site performance screen](screens/admin-report-sites.png)
+![The Reports & analytics → Business Center performance screen](screens/admin-report-sites.png)
 
 ## Steps
 
-1. Open **Reports & analytics → Task performance** (or **Staff productivity**, **Site performance**).
-2. Choose the period (**7 days**, **30 days**, **This month**, **Custom**) and optionally a **Site**.
+1. Open **Reports & analytics → Task performance** (or **Staff productivity**, **Business Center performance**).
+2. Choose the period (**7 days**, **30 days**, **This month**, **Custom**) and optionally a **Business Center**.
 3. Read the figures:
    - **Task performance:** **Generated**, **Assigned**, **Completed**, **Pending**, **Overdue**,
      **Rejected**, **Rework**, **Exceptions**, **Avg completion**, **On-time rate**, **Approval rate** and
@@ -72,11 +72,11 @@ Three reports cover task work for a period (tasks are counted by **due date**):
      **Rework**.
    - **Staff productivity:** **Assigned**, **Completed**, **Pending**, **Overdue**, **Rework**, **On
      time**, **Planned** and **Recorded** minutes.
-   - **Site performance:** **Tasks**, **Completed**, **Overdue**, **On time**, **Work orders**,
+   - **Business Center performance:** **Tasks**, **Completed**, **Overdue**, **On time**, **Work orders**,
      **Complaints**.
 4. Select **Export** for an Excel or PDF file of the same data.
 
-![Management reporting with period and site filters](screens/phase7-07-admin-management-dashboard.png)
+![Management reporting with period and business center filters](screens/phase7-07-admin-management-dashboard.png)
 
 {{diagram wf-43}}
 
@@ -98,10 +98,10 @@ Three reports cover task work for a period (tasks are counted by **due date**):
 
 ## Common errors
 
-| Message                        | Why                                                    | What to do                                                               |
-| ------------------------------ | ------------------------------------------------------ | ------------------------------------------------------------------------ |
-| _Partial period_               | More than 3,000 records in the period.                 | Narrow the period or choose a site, or export (exports read everything). |
-| Avg completion shows few tasks | Tasks completed without a recorded start are left out. | Ask staff to use **Start task** before answering.                        |
+| Message                        | Why                                                    | What to do                                                                          |
+| ------------------------------ | ------------------------------------------------------ | ----------------------------------------------------------------------------------- |
+| _Partial period_               | More than 3,000 records in the period.                 | Narrow the period or choose a business center, or export (exports read everything). |
+| Avg completion shows few tasks | Tasks completed without a recorded start are left out. | Ask staff to use **Start task** before answering.                                   |
 
 ## Troubleshooting
 

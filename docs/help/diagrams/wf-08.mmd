@@ -1,19 +1,19 @@
-%% title: Site and location creation
+%% title: Business Center and area creation
 %% articles: sites.create,sites.locations,sites.facilities,train.first-site
 %% sources: apps/admin-web/src/management/store.ts,packages/shared/src/operations.ts,firebase/firestore.rules
 flowchart TD
-  S([Start]) --> A["[Admin] Property > Sites<br/>Add site"]:::admin
+  S([Start]) --> A["[Admin] Property > Business Centers<br/>Add business center"]:::admin
   A --> B{"Code unique and<br/>fields valid?"}
   B -- No --> E1["Fix form errors"]:::stop --> A
-  B -- Yes --> Q{"Plan site limit reached?"}
-  Q -- Yes --> E2["Refused: upgrade or<br/>archive unused sites"]:::stop --> X([End])
-  Q -- No --> C["Site saved<br/>(no client or contract needed)"]:::system
-  C --> D["[Admin] Locations: add building"]:::admin
-  D --> F["Add floors and rooms<br/>with parent location"]:::admin
-  F --> G{"Parent in same site<br/>and depth allowed?"}
+  B -- Yes --> Q{"Plan business center limit reached?"}
+  Q -- Yes --> E2["Refused: upgrade or<br/>archive unused business centers"]:::stop --> X([End])
+  Q -- No --> C["Business Center saved<br/>(no client or contract needed)"]:::system
+  C --> D["[Admin] Areas: add building"]:::admin
+  D --> F["Add floors and rooms<br/>with parent area"]:::admin
+  F --> G{"Parent in same business center<br/>and depth allowed?"}
   G -- No --> E3["Choose another parent"]:::stop --> F
-  G -- Yes --> H["Location tree saved"]:::system
-  H --> I["[Admin] Facilities: add<br/>facility in a location"]:::admin --> X
+  G -- Yes --> H["Area tree saved"]:::system
+  H --> I["[Admin] Facilities: add<br/>facility in an area"]:::admin --> X
   classDef admin fill:#e8f0fe,stroke:#1d4ed8,color:#0f172a
   classDef staff fill:#ecfdf5,stroke:#047857,color:#0f172a
   classDef customer fill:#fdf4ff,stroke:#a21caf,color:#0f172a

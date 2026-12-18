@@ -14,7 +14,7 @@ routes: [/tasks]
 prerequisites:
   - The task is assigned to you (or you are a company owner or admin)
 permissions:
-  - Assigned staff in the task's site, or company owner or admin
+  - Assigned staff in the task's business center, or company owner or admin
 screenshots:
   [phase4-07-task-execution.png, phase5-06-checklist-step.png, admin-tasks.png]
 diagrams: [wf-27, wf-28]

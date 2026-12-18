@@ -176,16 +176,16 @@ function Filters({
       {site && (
         <div style={{ minWidth: 220 }}>
           <label className="field-label" htmlFor="rf-site">
-            Site
+            Business Center
           </label>
           <Picker
             context={context}
             kind="sites"
-            label="Site"
+            label="Business Center"
             inputId="rf-site"
             value={value.siteId}
             onChange={(siteId) => onChange({ ...value, siteId })}
-            placeholder="All sites"
+            placeholder="All business centers"
           />
         </div>
       )}
@@ -276,8 +276,8 @@ function Truncated({ on }: { on: boolean }) {
   return on ? (
     <Banner tone="amber" title="Partial period">
       This period holds more records than an interactive report reads at once.
-      Narrow the dates or choose a site, or use Export to get every matching
-      record.
+      Narrow the dates or choose a business center, or use Export to get every
+      matching record.
     </Banner>
   ) : null;
 }
@@ -494,9 +494,9 @@ function Management({
         />
       </Card>
       <div className="dash-grid">
-        <Card title="Sites needing attention">
+        <Card title="Business Centers needing attention">
           <Table
-            head={['Site', 'Tasks', 'Completed', 'Overdue', '']}
+            head={['Business Center', 'Tasks', 'Completed', 'Overdue', '']}
             rows={sites.map(([s, v]) => [
               <Name key="n" context={context} kind="sites" id={s} />,
               v[0],
@@ -738,12 +738,12 @@ function SiteReport({ context, r }: { context: Context; r: Range }) {
         }
       />
       <Card
-        title="Site performance"
+        title="Business Center performance"
         note="SLA uses the targets stored on each case when it was raised."
       >
         <Table
           head={[
-            'Site',
+            'Business Center',
             'Tasks',
             'Completed',
             'Overdue',
@@ -905,7 +905,7 @@ function MaintenanceReport({
       ) : (
         <Card title="Recorded costs">
           <Table
-            head={['Date', 'Site', 'Type', 'Description', 'Amount']}
+            head={['Date', 'Business Center', 'Type', 'Description', 'Amount']}
             rows={costs.map((x) => [
               formatDate(x.incurredDate),
               <Name key="n" context={context} kind="sites" id={x.siteId} />,
@@ -1002,12 +1002,12 @@ function CostDrawer({
       <div className="form-grid">
         <div className="field wide">
           <label className="field-label" htmlFor="cost-site">
-            Site
+            Business Center
           </label>
           <Picker
             context={context}
             kind="sites"
-            label="Site"
+            label="Business Center"
             inputId="cost-site"
             value={v.siteId}
             onChange={(siteId) => setV({ ...v, siteId, assetId: '' })}
@@ -1436,7 +1436,7 @@ function Compliance({ context }: { context: Context }) {
             head={[
               'Record',
               'Category',
-              'Site',
+              'Business Center',
               'Reference',
               'Expiry',
               'Status',
@@ -1604,12 +1604,12 @@ function ComplianceDrawer({
         </div>
         <div className="field">
           <label className="field-label" htmlFor="cmp-site">
-            Site
+            Business Center
           </label>
           <Picker
             context={context}
             kind="sites"
-            label="Site"
+            label="Business Center"
             inputId="cmp-site"
             value={v.siteId}
             onChange={(siteId) => setV({ ...v, siteId })}

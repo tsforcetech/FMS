@@ -38,8 +38,8 @@ the company time zone and the contact details. It also shows read-only facts abo
 
 ## Before you start
 
-- Decide the company **Time zone**. Each site has its own time zone as well; schedules use the
-  site's time zone by default.
+- Decide the company **Time zone**. Each business center has its own time zone as well; schedules use the
+  business center's time zone by default.
 
 ## Steps
 
@@ -70,7 +70,7 @@ the company time zone and the contact details. It also shows read-only facts abo
 
 ## Troubleshooting
 
-- **Tasks run at the wrong hour:** schedules use the **site** time zone by default, not the
-  company time zone. Check the site record.
+- **Tasks run at the wrong hour:** schedules use the **business center** time zone by default, not the
+  company time zone. Check the business center record.
 - **The company status cannot be changed:** status and plan are managed by Sharaco. See
   [Plan & usage](article:saas.plan-usage).

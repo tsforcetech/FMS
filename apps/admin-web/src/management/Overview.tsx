@@ -117,13 +117,13 @@ export function Overview({
   const n = (k: keyof Counts) => counts?.[k] ?? 0;
   const steps: Step[] = [
     {
-      title: 'Add your sites',
+      title: 'Add your business centers',
       detail: 'Physical properties you manage',
       kind: 'sites',
       to: '/sites',
     },
     {
-      title: 'Map locations',
+      title: 'Map areas',
       detail: 'Buildings, floors and rooms',
       kind: 'locations',
       to: '/locations',
@@ -174,9 +174,9 @@ export function Overview({
         confidence: 'Data quality',
         title: `${counts.legacySites} site${counts.legacySites === 1 ? '' : 's'} still carry legacy client links`,
         reason:
-          'These sites were created before clients moved to contract allocations. Their links are preserved until the reviewed migration runs.',
+          'These business centers were created before clients moved to contract allocations. Their links are preserved until the reviewed migration runs.',
         to: '/sites',
-        cta: 'Review sites',
+        cta: 'Review business centers',
         icon: Building2,
       });
     if (!n('sites'))
@@ -184,11 +184,11 @@ export function Overview({
         tone: 'red',
         badge: 'Start here',
         confidence: 'Setup',
-        title: 'Add your first physical site',
+        title: 'Add your first physical business center',
         reason:
-          'Sites anchor everything else: locations, facilities, assets, stores and staff assignments.',
+          'Business Centers anchor everything else: areas, facilities, assets, stores and staff assignments.',
         to: '/sites',
-        cta: 'Add a site',
+        cta: 'Add a business center',
         icon: Building2,
       });
     else if (!n('locations'))
@@ -196,11 +196,11 @@ export function Overview({
         tone: 'red',
         badge: 'Next step',
         confidence: 'Setup',
-        title: 'Map the locations inside your sites',
+        title: 'Map the areas inside your business centers',
         reason:
           'Assets, facilities and stores are placed at specific buildings, floors or rooms.',
         to: '/locations',
-        cta: 'Add locations',
+        cta: 'Add areas',
         icon: kindIcons.locations,
       });
     if (counts.employees === 0)
@@ -245,7 +245,7 @@ export function Overview({
         confidence: 'Healthy',
         title: 'Your workspace is fully set up',
         reason:
-          'Sites, people, assets and inventory are all in place. Next, set up recurring tasks so daily work is generated automatically.',
+          'Business Centers, people, assets and inventory are all in place. Next, set up recurring tasks so daily work is generated automatically.',
         to: '/recurring-tasks',
         cta: 'Open recurring tasks',
         icon: Sparkles,
@@ -571,7 +571,7 @@ function QuickActions({ name }: { name: string }) {
       )
     : [];
   const suggestions = [
-    { label: 'Add a new site', to: '/sites' },
+    { label: 'Add a new business center', to: '/sites' },
     { label: 'Register an asset', to: '/assets' },
     { label: 'Post a stock receipt', to: '/stock-transactions' },
     { label: 'Add an employee', to: '/employees' },

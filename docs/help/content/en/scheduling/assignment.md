@@ -74,7 +74,7 @@ task goes to the unassigned queue instead.
 
 For _Round-robin_ and _Least workload_, choose the **Pool**: _Selected employees_, _Department_,
 _Designation_, _Team_, _Shift_ or _Site staff_, and the matching value. Tick **Only employees assigned
-to this site** to keep people from other sites out of the pool.
+to this business center** to keep people from other business centers out of the pool.
 
 ## Who is eligible on a day
 

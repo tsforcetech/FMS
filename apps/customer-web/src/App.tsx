@@ -77,7 +77,7 @@ function historyDataset(
     columns: [
       { key: 'reference', label: 'Reference', type: 'text' },
       { key: 'createdAt', label: 'Raised', type: 'datetime' },
-      { key: 'place', label: 'Location', type: 'text' },
+      { key: 'place', label: 'Area', type: 'text' },
       { key: 'category', label: 'Category', type: 'text' },
       { key: 'priority', label: 'Priority', type: 'text' },
       { key: 'status', label: 'Status', type: 'status' },
@@ -91,10 +91,10 @@ function historyDataset(
     ],
     filters: [
       {
-        label: 'Location',
+        label: 'Area',
         value: place
           ? placeOf(rows[0] || ({ allocationId: place } as ServiceRequest))
-          : 'All my locations',
+          : 'All my areas',
       },
     ],
     pageRows: rows.map((r) => ({
@@ -142,7 +142,7 @@ function fmt(d: Date, tz: string) {
   });
 }
 function placeName(p: CustomerPlace | undefined) {
-  if (!p) return 'Unknown location';
+  if (!p) return 'Unknown area';
   return p.locationName ? `${p.locationName} · ${p.siteName}` : p.siteName;
 }
 function Status({ r }: { r: ServiceRequest }) {
@@ -421,7 +421,7 @@ function Shell() {
           ))}
           <div className="s-rail-sep" />
           <NavLink to="/locations" className="s-rail-link sub">
-            <span>My locations</span>
+            <span>My areas</span>
           </NavLink>
           <NavLink to="/history" className="s-rail-link sub">
             <span>Service history</span>
@@ -520,8 +520,8 @@ function Overview() {
         <p className="s-hero-date">{s.link.contactName || s.email}</p>
         <h1>{s.link.clientName}</h1>
         <p className="s-hero-sub">
-          {active.length} active location{active.length === 1 ? '' : 's'} ·
-          serviced by {s.companyName}
+          {active.length} active area{active.length === 1 ? '' : 's'} · serviced
+          by {s.companyName}
         </p>
       </section>
       {!list ? (
@@ -591,7 +591,7 @@ function Locations() {
   const { list } = useRequests();
   return (
     <div className="s-page">
-      <h1 className="s-title">My locations</h1>
+      <h1 className="s-title">My areas</h1>
       <p className="muted">
         The premises your agreement covers. Contact your facility team if
         something is missing.
@@ -742,7 +742,7 @@ function RequestView({ id }: { id: string }) {
       <h1 className="s-title">{r.category}</h1>
       <dl className="s-facts">
         <div className="s-fact">
-          <dt>Location</dt>
+          <dt>Area</dt>
           <dd>{placeName(place)}</dd>
         </div>
         <div className="s-fact">
@@ -908,8 +908,7 @@ function NewRequest() {
         <h1 className="s-title">New service request</h1>
         <div className="s-empty">
           <p>
-            None of your locations is currently active. Contact your facility
-            team.
+            None of your areas is currently active. Contact your facility team.
           </p>
         </div>
       </div>
@@ -918,7 +917,7 @@ function NewRequest() {
     <div className="s-page">
       <h1 className="s-title">New service request</h1>
       <form className="c-form" onSubmit={submit} noValidate>
-        <label htmlFor="n-place">Location</label>
+        <label htmlFor="n-place">Area</label>
         <select
           id="n-place"
           className="input"
@@ -1014,7 +1013,7 @@ function History() {
         />
       </div>
       <label className="sr-only" htmlFor="h-place">
-        Location
+        Area
       </label>
       <select
         id="h-place"
@@ -1022,7 +1021,7 @@ function History() {
         value={place}
         onChange={(e) => setPlace(e.target.value)}
       >
-        <option value="">All my locations</option>
+        <option value="">All my areas</option>
         {s.link.places.map((p) => (
           <option key={p.allocationId} value={p.allocationId}>
             {placeName(p)}
@@ -1127,8 +1126,8 @@ function Profile() {
         )}
       </dl>
       <p className="muted small">
-        You can see only the locations your facility provider has shared with
-        this login. To change them, contact your facility team.
+        You can see only the areas your facility provider has shared with this
+        login. To change them, contact your facility team.
       </p>
       <ProfileActions />
     </div>

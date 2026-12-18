@@ -58,7 +58,7 @@ complaints (see [Customer requests](article:cases.customer-requests)).
 1. Open **Issues & escalations → Complaints** and select **Register complaint**.
 2. Enter the **Title** and **Description**, choose **Priority**, **Severity**, **Problem category**,
    **Source** (_Admin_, _Staff_, _Client_ or _Inspection_) and **Reported by**.
-3. Under **Where**, choose the **Site** and optionally **Location**, **Facility**, **Asset**,
+3. Under **Where**, choose the **Business Center** and optionally **Area**, **Facility**, **Asset**,
    **Department** and **Client**.
 4. Select **Create** (_Complaint created._). Response and resolution targets come from the matching
    [SLA policy](article:cases.sla) and are stored now.
@@ -95,7 +95,7 @@ _Closed_, _Cancelled_) — never internal notes, assignees or costs.
 | Message                                                          | Why                                       | What to do                  |
 | ---------------------------------------------------------------- | ----------------------------------------- | --------------------------- |
 | _Enter a title._                                                 | Title missing.                            | Add a title.                |
-| _Choose a site._                                                 | No site selected.                         | Choose the site.            |
+| _Choose a business center._                                      | No business center selected.              | Choose the business center. |
 | _Enter a reason or resolution note._                             | Resolve, reopen and cancel need text.     | Type it.                    |
 | _This complaint already has a work order._                       | A work order was already created from it. | Open the linked work order. |
 | _This record was updated by someone else. Reload and try again._ | Concurrent change.                        | Reload.                     |

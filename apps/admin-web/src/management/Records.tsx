@@ -19,7 +19,7 @@ import {
   FolderPlus,
   type LucideIcon,
   Building2,
-  MapPin,
+  Grid2x2,
   Waves,
   Shapes,
   Handshake,
@@ -106,7 +106,7 @@ export const kindIcons: Record<Kind, LucideIcon> = {
   contracts: FileSignature,
   sites: Building2,
   contractAllocations: Link2,
-  locations: MapPin,
+  locations: Grid2x2,
   facilityTypes: Shapes,
   facilities: Waves,
   departments: Network,
@@ -364,7 +364,7 @@ export function RecordEditor({
           disabled={locked(f) || (!!f.scopedBy && !values[f.scopedBy])}
           placeholder={
             f.scopedBy && !values[f.scopedBy]
-              ? 'Choose a site first'
+              ? 'Choose a business center first'
               : undefined
           }
           exclude={record?.id}
@@ -482,23 +482,23 @@ export function RecordEditor({
       >
         {kind === 'sites' && (
           <Banner tone="blue">
-            Sites are physical properties and never need a client or contract.
-            Connect clients later through Contract allocations.
+            Business Centers are physical properties and never need a client or
+            contract. Connect clients later through Contract allocations.
           </Banner>
         )}
         {kind === 'sites' && record?.legacyLinks && (
           <Banner tone="amber" title="Legacy client link preserved">
-            This site was created before the site/contract correction. Its
-            original client link is kept for migration review and is not changed
-            by this edit.
+            This business center was created before the business center/contract
+            correction. Its original client link is kept for migration review
+            and is not changed by this edit.
           </Banner>
         )}
         {kind === 'contractAllocations' && (
           <>
             <Banner tone="blue">
-              Service coverage can cover a whole site. Occupancy needs a
-              specific space and dates within one calendar year. Dates are
-              inclusive and cannot be edited after saving.
+              Service coverage can cover a whole business center. Occupancy
+              needs a specific space and dates within one calendar year. Dates
+              are inclusive and cannot be edited after saving.
             </Banner>
             {values.contractId && (
               <DerivedClient context={context} contractId={values.contractId} />
@@ -508,7 +508,7 @@ export function RecordEditor({
         {kind === 'assets' && record && (
           <Banner tone="blue">
             Use <strong>Transfer</strong> on the asset page to move it to
-            another location. Every move is recorded.
+            another area. Every move is recorded.
           </Banner>
         )}
         {kind === 'designations' && (
@@ -1025,9 +1025,19 @@ export function RecordList({
             ...(assetClass && !editing.record ? { assetClass } : {}),
           }}
           onClose={() => setEditing(null)}
-          onSaved={() => {
+          onSaved={(id) => {
+            const created = !editing.record;
             setEditing(null);
             refresh();
+            // A new area opens straight away on its page, where its facilities
+            // are added next (Business Center → Area → Facility).
+            if (created && kind === 'locations' && !onOpen)
+              void recordById(
+                context.services.db,
+                context.company.companyId,
+                kind,
+                id,
+              ).then((r) => r && setDetail(r));
           }}
         />
       )}
@@ -1069,7 +1079,7 @@ function relatedFor(kind: Kind): Related[] {
   switch (kind) {
     case 'sites':
       return [
-        rel('Locations', 'locations', 'siteId'),
+        rel('Areas', 'locations', 'siteId'),
         rel('Facilities', 'facilities', 'siteId'),
         rel('Assets', 'assets', 'siteId'),
         rel('Stores', 'stores', 'siteId'),
@@ -1079,13 +1089,13 @@ function relatedFor(kind: Kind): Related[] {
       ];
     case 'locations':
       return [
-        rel('Child locations', 'locations', 'parentId', (r) => ({
-          siteId: r.values.siteId,
-          parentId: r.id,
-        })),
         rel('Facilities', 'facilities', 'locationId', (r) => ({
           siteId: r.values.siteId,
           locationId: r.id,
+        })),
+        rel('Child areas', 'locations', 'parentId', (r) => ({
+          siteId: r.values.siteId,
+          parentId: r.id,
         })),
         rel('Assets', 'assets', 'locationId', (r) => ({
           siteId: r.values.siteId,
@@ -1117,7 +1127,7 @@ function relatedFor(kind: Kind): Related[] {
       return [rel('Employees', 'employees', 'designationId')];
     case 'employees':
       return [
-        rel('Sites', 'siteAssignments', 'employeeId'),
+        rel('Business Centers', 'siteAssignments', 'employeeId'),
         rel('Teams', 'teamMembers', 'employeeId'),
         rel('Shifts', 'shiftAssignments', 'employeeId'),
         rel('Leave', 'leaveRecords', 'employeeId'),
@@ -1185,7 +1195,7 @@ export function RecordDetail({
       ? [{ value: 'builder', label: 'Checklist & versions' }]
       : []),
     { value: 'overview', label: 'Overview' },
-    ...(kind === 'sites' ? [{ value: 'tree', label: 'Location tree' }] : []),
+    ...(kind === 'sites' ? [{ value: 'tree', label: 'Area tree' }] : []),
     ...related.map((r) => ({ value: 'rel:' + r.label, label: r.label })),
     ...extraTabs,
   ];
@@ -1450,7 +1460,7 @@ function AddChild({
         onClick={() => setOpen(true)}
       >
         <FolderPlus />
-        Add child location
+        Add child area
       </button>
       {open && (
         <RecordEditor
@@ -1555,8 +1565,8 @@ function LocationTree({
   return (
     <>
       <p className="muted" style={{ marginBottom: 14 }}>
-        Expand a location to see what is inside it. Manage locations from the
-        Locations tab.
+        Expand an area to see what is inside it. Manage areas from the Areas
+        tab.
       </p>
       <TreeLevel context={context} siteId={siteId} parentId="" root />
     </>
@@ -1598,11 +1608,11 @@ function TreeLevel({
   if (!rows) return <Skeleton rows={1} />;
   if (!rows.length)
     return root ? (
-      <Empty icon={MapPin} title="No locations yet">
-        Add buildings, floors and rooms from the Locations tab.
+      <Empty icon={Grid2x2} title="No areas yet">
+        Add buildings, floors and rooms from the Areas tab.
       </Empty>
     ) : (
-      <p className="muted small">No locations inside.</p>
+      <p className="muted small">No areas inside.</p>
     );
   return (
     <ul className={'tree ' + (root ? 'root' : '')}>

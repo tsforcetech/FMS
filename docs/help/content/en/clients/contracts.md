@@ -9,7 +9,7 @@ roles: [owner, admin]
 version: '0.8'
 reviewed: '2026-11-15'
 owner: Commercial
-description: Record a commercial agreement with a client — reference, dates and services — before allocating it to sites or spaces.
+description: Record a commercial agreement with a client — reference, dates and services — before allocating it to business centers or spaces.
 routes: [/contracts]
 prerequisites:
   - An active client
@@ -36,7 +36,7 @@ keywords:
 ---
 
 A **contract** is a commercial agreement with a client. On its own it does not point at any
-property: [contract allocations](article:clients.allocations) link the contract to the sites or
+property: [contract allocations](article:clients.allocations) link the contract to the business centers or
 spaces it covers.
 
 ## Before you start

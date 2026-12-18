@@ -34,7 +34,7 @@ export const onboardingSteps: OnboardingStep[] = [
   },
   {
     id: 'site',
-    title: 'First site',
+    title: 'First business center',
     description:
       'Your first building or premises (no client or contract needed).',
     helpId: 'setup.site',
@@ -43,7 +43,7 @@ export const onboardingSteps: OnboardingStep[] = [
   {
     id: 'locations',
     title: 'Buildings, floors & rooms',
-    description: 'Floors, rooms and common areas inside the site.',
+    description: 'Floors, rooms and common areas inside the business center.',
     helpId: 'setup.locations',
     route: '/locations',
   },

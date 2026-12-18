@@ -61,7 +61,7 @@ check, an out-of-range reading or a poor or critical asset condition, and manual
 1. Open **Issues & escalations → Reported issues**. The list shows **Open** issues; change the status
    filter to **Acknowledged**, **Closed** or **All**.
 2. Each row shows the issue type (for example _Out of range reading_, _Failed check_, _Damage_), the
-   description, when it was detected, the site and an **Open task** link. Critical issues have a red
+   description, when it was detected, the business center and an **Open task** link. Critical issues have a red
    icon, warnings amber.
 3. Choose what to do:
    - **Create work order** — creates a corrective [work order](article:maintenance.work-orders) linked

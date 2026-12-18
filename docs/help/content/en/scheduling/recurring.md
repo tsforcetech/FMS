@@ -13,7 +13,7 @@ description: Set up a schedule that creates a cleaning checklist task for the ri
 routes: [/recurring-tasks]
 helpIds: [setup.schedules]
 prerequisites:
-  - The company time zone and the site are set up
+  - The company time zone and the business center are set up
   - A task template whose checklist has been published
   - Active employees who can do the work (with shifts if you assign by shift)
 permissions:
@@ -70,20 +70,20 @@ normal task with its own due time, assignee, checklist and history.
 - Publish the checklist you want to use: **Task management → Task templates** → open the template →
   publish its draft. Draft templates are not offered when you create a schedule.
 - Make sure the people who will do the work are active employees. If you plan to assign by
-  department, designation, team, shift or site, they must belong to it.
+  department, designation, team, shift or business center, they must belong to it.
 
 ## Steps
 
 1. Open **Task management → Recurring tasks** and select **New recurring task**.
 2. Enter a **Schedule name** and choose the **Task template**. Only templates with a published
    version appear.
-3. Choose the **Site** and, if the work is for a specific place, the **Location**, **Facility** or
+3. Choose the **Business Center** and, if the work is for a specific place, the **Area**, **Facility** or
    **Asset**. The **Responsible department** is optional.
 4. Under **Repeats** pick a pattern — _Every day_, _Alternate days_, _Every N days_, _Every weekday
    (Mon–Fri)_, _Selected weekdays_, _Weekly_, _Every N weeks_, _Monthly (date)_, _Monthly (e.g.
    first Friday)_, _Quarterly_, _Half-yearly_ or _One time_ — and adjust the interval or days.
 5. Set the **Start date**, an optional **End date**, the **Start time** and **Duration (minutes)**.
-   Times use the schedule's **Time zone** (the site's time zone by default), so daylight-saving
+   Times use the schedule's **Time zone** (the business center's time zone by default), so daylight-saving
    changes are handled correctly.
 6. Choose what happens **On holidays and non-working days**: _Skip the occurrence_, _Move to the next
    working day_ or _Generate anyway_. Leave **Working days** empty if every day is a working day.
@@ -136,7 +136,7 @@ assignments** and on the dashboard so a supervisor can assign them by hand.
 
 ## Troubleshooting
 
-- **Wrong time of day:** check the schedule **Time zone**. The company and site time zones are
+- **Wrong time of day:** check the schedule **Time zone**. The company and business center time zones are
   separate settings.
 - **A day is missing:** the day was a holiday or non-working day and the holiday rule is _Skip_, or a
   monthly date such as the 31st does not exist that month (choose what happens under **If the day

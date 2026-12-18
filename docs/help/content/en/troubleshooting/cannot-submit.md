@@ -41,12 +41,12 @@ keywords:
 
 ## Likely cause
 
-| Message or sign                                                                        | Cause                                                                      |
-| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| _Complete the highlighted answers first._                                              | A required answer is missing or invalid.                                   |
-| No submit button                                                                       | The task is paused (select **Resume**), not started, or already submitted. |
-| _You are offline. Your answers stay on this screen; save when the connection returns._ | Staff web without connection.                                              |
-| _You do not have permission for this. Ask your supervisor._                            | Task reassigned, site link removed, or the company is read-only.           |
+| Message or sign                                                                        | Cause                                                                       |
+| -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| _Complete the highlighted answers first._                                              | A required answer is missing or invalid.                                    |
+| No submit button                                                                       | The task is paused (select **Resume**), not started, or already submitted.  |
+| _You are offline. Your answers stay on this screen; save when the connection returns._ | Staff web without connection.                                               |
+| _You do not have permission for this. Ask your supervisor._                            | Task reassigned, business center link removed, or the company is read-only. |
 
 ## How to check
 
